@@ -1,18 +1,8 @@
 # VRAM GPU Desk 1.24
 
-## New in 1.24 — 60-day activation period and offline device activation
+## New in 1.24 — GPU control startup
 
-**Activation follows the application theme.** The reminder and activation window use the application fonts and Graphite/light styling, with a prominent Activate action. The generated 20-character request stays visible in its own row with Copy and Save actions; saving a UTF-8 TXT file is optional. The response field also accepts a 20-character key.
-
-**Protected-state path and control startup fixed.** Activation state now resolves through the canonical Windows machine-wide data folder, including scheduled-task launches with a minimal environment. This prevents a relative-path/permissions error from blocking native GPU control startup. Ownership, access-control and recovery checks remain enabled; this does not give exclusive control over other GPU utilities.
-
-**60 days from the first supported launch on this computer.** The period starts when an activation-enabled edition first runs on the machine, not from older, unverified usage records. Its protected local anchor is retained through ordinary application updates and uninstall/reinstall. Updating alone does not restart the 60 days or stop reminders after expiry.
-
-**Reminders without functional restrictions.** After the period, every feature remains available. A localized, nonmodal reminder appears at least once an hour while the application runs and is kept above ordinary Windows windows. The Activation checkbox becomes visible after the period. Opening or closing the activation dialog does not disable GPU control, cooling, monitoring or process actions.
-
-**20-character offline request and response.** Open Activation, generate a device request and save the 20-character code as a UTF-8 TXT file. The owner uses a private generator to produce a matching 20-character response tied to that device identity. Enter the response in the application; a valid response stops the reminders. If the machine identity changes, a new response may be required; the original trial period is not restarted.
-
-**Local state and a private issuer.** The request is an opaque device-derived code, with no online HWID upload by the activation flow. The generator and owner master-key file are not published. Compact offline verification is not a guarantee against reverse engineering or application tampering. Existing saved settings, temperature/cooling behavior and the System/Graphite input inversion are retained.
+Fixed a protected-data path and permissions issue that could prevent native GPU control from starting when launched through Windows Task Scheduler with a minimal environment. Ownership, access-control and recovery checks remain enabled.
 
 [Windows x64 EXE](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
 

@@ -9,15 +9,13 @@ Current version: **1.24**, Windows x64.
 
 The ZIP contains the same EXE installer, checksum, instructions and license. Java is included. It is an installer bundle; copying the archive does not register the protected Windows control component.
 
-## Activation in 1.24
+## GPU control startup in 1.24
 
-All features remain available during and after the 60-day period. The period begins with the first supported launch of an activation-enabled edition on this computer; it is not inferred from older usage records. After expiry, localized nonmodal reminders appear at least hourly while the application runs, above ordinary Windows windows. The Activation control becomes available after the period. A valid device-bound response stops the reminders without changing monitoring or GPU-control features.
+Fixed a protected-data path and permissions issue that could prevent native GPU control from starting when launched through Windows Task Scheduler with a minimal environment. Ownership, access-control and recovery checks remain enabled.
 
-The activation dialog generates a 20-character device request and can save it as a UTF-8 TXT file. The owner uses a private, separately held generator to produce the matching 20-character offline response. Enter that response in the application. The generator, owner master-key file and application sources are not included in the public distribution.
+Older installer binaries have been removed from the published reachable history. The descriptive release history is retained; archived releases are not offered as downloads. Previously downloaded copies and old GitHub caches are outside this removal's control.
 
-A separate protected, demand-only licensing task stores the local first-launch and activation state. Setup reserves its protected ProgramData folder, but does not start the trial. The first supported application query initializes it. Ordinary updates and uninstall/reinstall preserve the anchor; an update does not restart the period. Hardware-identity changes can require a new response without restarting the original period. The compact offline verifier is not a guarantee against reverse engineering or administrator tampering.
-
-See [Activation privacy and local data](PRIVACY.md). Older installer binaries have been removed from the published reachable history. The descriptive release history is retained; archived releases are not offered as downloads. Previously downloaded copies and old GitHub caches are outside this removal's control.
+See [Local data and privacy](PRIVACY.md).
 
 ## Input design in 1.23
 

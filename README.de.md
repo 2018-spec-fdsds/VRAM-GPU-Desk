@@ -13,8 +13,6 @@
 
 ## Wichtigste Funktionen
 
-- 60 Tage ab dem ersten Start einer aktivierungsfähigen Ausgabe, danach lokalisierte Aktivierungshinweise; alle Funktionen bleiben verfügbar.
-
 - Kompakte horizontale −/+-Felder mit integrierten Einheiten und einheitlichem Hell-/Dunkel-Kontrast; höhere eingestellte Temperaturgrenzen erscheinen rot.
 
 - Fortlaufende Wiederherstellung, ein Anwendungsprotokoll mit Zeitstempeln und eindeutige Anzeigen für maximalen Kontaktstrom oder Anschlussgesamtstrom.
@@ -44,24 +42,9 @@ Kompatibilität: Sensorabfragen mit MSI MPG Ai1300TS an Hardware geprüft; für 
 
 ![VRAM GPU Desk — Graphitdesign](images/dashboard-graphite.png)
 
-## Neu in 1.24 — 60 Tage Aktivierungszeitraum und Offline-Geräteaktivierung
+## Neu in 1.24 — Start der GPU-Steuerung
 
-**Aktivierung im Stil der Anwendung.** Hinweis und Aktivierungsfenster verwenden die Anwendungsschriften und das Graphit-/helle Design mit einer hervorgehobenen Aktivieren-Aktion. Die erzeugte Anfrage mit 20 Zeichen bleibt in einer eigenen Zeile mit Kopieren und Speichern sichtbar; das Speichern als UTF-8-TXT ist optional. Auch das Antwortfeld nimmt einen Schlüssel mit 20 Zeichen an.
-
-**Pfad des geschützten Zustands und Steuerungsstart korrigiert.** Der Aktivierungszustand verwendet jetzt den kanonischen Windows-Ordner für rechnerweite Daten, auch bei geplanten Aufgaben mit minimaler Umgebung. Damit wird ein Fehler bei relativen Pfaden und Berechtigungen behoben, der den Start der nativen GPU-Steuerung blockieren konnte. Eigentümer-, Zugriffs- und Wiederherstellungsprüfungen bleiben aktiv; andere GPU-Werkzeuge werden nicht exklusiv ausgesperrt.
-
-**60 Tage ab dem ersten unterstützten Start auf diesem Computer.** Der Zeitraum beginnt, wenn eine Ausgabe mit Aktivierung erstmals auf dem Gerät läuft, nicht anhand älterer, ungeprüfter Nutzungsdaten. Der geschützte lokale Startzeitpunkt bleibt bei gewöhnlichen Updates sowie Deinstallation und Neuinstallation erhalten. Ein Update allein startet keine neuen 60 Tage und beendet nach Ablauf keine Hinweise.
-
-**Hinweise ohne Funktionseinschränkungen.** Nach Ablauf bleiben sämtliche Funktionen verfügbar. Während die Anwendung läuft, erscheint mindestens einmal pro Stunde ein lokalisierter, nichtmodaler Hinweis über gewöhnlichen Windows-Fenstern. Danach wird das Kontrollkästchen Aktivierung sichtbar. Das Öffnen oder Schließen des Aktivierungsdialogs deaktiviert weder GPU-Steuerung noch Kühlung, Überwachung oder Prozessaktionen.
-
-**Offline-Anfrage und Antwort mit jeweils 20 Zeichen.** Öffnen Sie die Aktivierung, erstellen Sie eine Geräteanfrage und speichern Sie den 20-stelligen Code als UTF-8-TXT-Datei. Der Eigentümer erstellt mit einem privaten Generator einen passenden, an die Geräteidentität gebundenen Antwortschlüssel mit 20 Zeichen. Geben Sie ihn in der Anwendung ein; eine gültige Antwort beendet die Hinweise. Ändert sich die Computeridentität, kann eine neue Antwort erforderlich sein; der ursprüngliche Zeitraum beginnt dabei nicht erneut.
-
-**Lokaler Zustand und privater Aussteller.** Die Anfrage ist ein undurchsichtiger, vom Gerät abgeleiteter Code; der Aktivierungsvorgang lädt keine HWID ins Internet hoch. Generator und Master-Schlüsseldatei des Eigentümers werden nicht veröffentlicht. Die kompakte Offline-Prüfung garantiert keinen Schutz vor Reverse Engineering oder Manipulation der Anwendung. Gespeicherte Einstellungen, Temperatur-/Kühlungsregelung und der Hell-Dunkel-Kontrast von System/Graphite bleiben erhalten.
-
-![Aktivierungshinweis — Demonstration](images/activation-reminder.png)
-
-![Offline-Aktivierungsdialog — Demonstration](images/activation-dialog.png)
-
+Ein Fehler bei geschützten Datenpfaden und Berechtigungen wurde behoben, der den Start der nativen GPU-Steuerung über die Windows-Aufgabenplanung mit minimaler Umgebung verhindern konnte. Eigentümer-, Zugriffs- und Wiederherstellungsprüfungen bleiben aktiv.
 
 ## Neu in 1.23 — kompakte Zahlenfelder und einheitlicher Designkontrast
 
