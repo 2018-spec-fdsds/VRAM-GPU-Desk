@@ -46,6 +46,8 @@ Tương thích: cảm biến MSI MPG Ai1300TS đã được xác minh trên ph�
 
 ## Mới trong 1.24: 60 ngày sử dụng đầy đủ và kích hoạt thiết bị ngoại tuyến
 
+**Kích hoạt theo giao diện ứng dụng.** Lời nhắc và cửa sổ kích hoạt dùng phông chữ ứng dụng cùng giao diện Graphite/sáng, với thao tác Kích hoạt nổi bật. Mã yêu cầu 20 ký tự đã tạo luôn hiển thị trên một hàng riêng có Sao chép và Lưu; lưu TXT UTF-8 là tùy chọn. Ô trả lời cũng nhận khóa 20 ký tự.
+
 **Đã sửa đường dẫn trạng thái được bảo vệ và khởi động điều khiển.** Trạng thái kích hoạt dùng thư mục dữ liệu chung chuẩn của Windows cho toàn máy, kể cả khi chạy bằng tác vụ đã lên lịch với môi trường tối giản. Điều này khắc phục lỗi đường dẫn tương đối và quyền truy cập có thể chặn bộ điều khiển GPU gốc khởi động. Các kiểm tra chủ sở hữu, quyền truy cập và khôi phục vẫn được giữ; không bảo đảm quyền điều khiển độc quyền trước tiện ích GPU khác.
 
 **Tính từ lần chạy đầu trên máy tính này.** Phiên bản có cơ chế kích hoạt bắt đầu thời hạn sử dụng đầy đủ 60 ngày khi được chạy lần đầu trên máy. Mốc bắt đầu cục bộ được bảo vệ và giữ lại qua các lần cập nhật, gỡ cài đặt thông thường. Cập nhật ứng dụng không bắt đầu lại 60 ngày và không tự gỡ lời nhắc kích hoạt.

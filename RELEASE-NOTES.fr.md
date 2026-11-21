@@ -2,6 +2,8 @@
 
 ## Nouveautés de la version 1.24 — période de 60 jours et activation hors ligne de l’appareil
 
+**Activation dans le style de l’application.** Le rappel et la fenêtre d’activation utilisent les polices de l’application et les thèmes Graphite/clair, avec une action Activer bien visible. La demande générée de 20 caractères reste affichée dans sa propre ligne avec Copier et Enregistrer ; l’enregistrement en TXT UTF-8 est facultatif. Le champ de réponse accepte également une clé de 20 caractères.
+
 **Chemin de l’état protégé et démarrage du contrôle corrigés.** L’état d’activation utilise le dossier Windows canonique des données communes à l’ordinateur, même lors du lancement par une tâche planifiée avec un environnement minimal. Cela corrige une erreur de chemin relatif et de droits pouvant bloquer le contrôle natif du GPU. Les vérifications de propriétaire, d’accès et de récupération restent actives ; cela ne donne pas de contrôle exclusif face aux autres utilitaires GPU.
 
 **60 jours à partir du premier lancement pris en charge sur cet ordinateur.** La période débute lorsqu’une édition intégrant l’activation est exécutée pour la première fois sur l’appareil, sans utiliser d’anciens journaux non vérifiés. La date de départ locale protégée est conservée lors des mises à jour ordinaires et des désinstallations/réinstallations. Une mise à jour seule ne relance pas les 60 jours et n’arrête pas les rappels après expiration.

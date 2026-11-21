@@ -2,6 +2,8 @@
 
 ## Novedades de 1.24 — período de 60 días y activación del dispositivo sin conexión
 
+**Activación con el estilo de la aplicación.** El aviso y la ventana de activación usan las fuentes de la aplicación y los temas Grafito/claro, con una acción Activar destacada. La solicitud generada de 20 caracteres permanece visible en su propia fila con Copiar y Guardar; guardar un TXT UTF-8 es opcional. El campo de respuesta también admite una clave de 20 caracteres.
+
 **Corregidos la ruta del estado protegido y el inicio del control.** El estado de activación usa la carpeta canónica de datos de Windows para todo el equipo, también al iniciarse mediante una tarea programada con un entorno mínimo. Se evita así un error de ruta relativa y permisos que podía bloquear el control nativo de la GPU. Se mantienen las comprobaciones de propietario, acceso y recuperación; no se obtiene control exclusivo frente a otras utilidades de GPU.
 
 **60 días desde el primer inicio compatible en este equipo.** El período comienza cuando una edición con activación se ejecuta por primera vez en el dispositivo; no se basa en registros antiguos no verificados. La fecha inicial local protegida se conserva en las actualizaciones normales y al desinstalar y reinstalar. Actualizar por sí solo no reinicia los 60 días ni detiene los avisos tras el vencimiento.

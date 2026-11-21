@@ -2,6 +2,8 @@
 
 ## Novità della versione 1.24 — periodo di 60 giorni e attivazione offline del dispositivo
 
+**Attivazione nello stile dell’applicazione.** Il promemoria e la finestra di attivazione usano i caratteri dell’applicazione e i temi Grafite/chiaro, con un’azione Attiva ben visibile. La richiesta generata di 20 caratteri resta visibile su una riga dedicata con Copia e Salva; il salvataggio in TXT UTF-8 è facoltativo. Anche il campo di risposta accetta una chiave di 20 caratteri.
+
 **Corretti il percorso dello stato protetto e l’avvio del controllo.** Lo stato di attivazione usa la cartella canonica dei dati Windows condivisi dal computer, anche con attività pianificate in un ambiente minimo. Si evita così un errore di percorso relativo e autorizzazioni che poteva bloccare l’avvio del controllo GPU nativo. Restano attive le verifiche di proprietario, accesso e ripristino; non viene garantito il controllo esclusivo rispetto ad altre utilità GPU.
 
 **60 giorni dal primo avvio supportato su questo computer.** Il periodo inizia quando un’edizione con attivazione viene eseguita per la prima volta sul dispositivo, senza utilizzare vecchi registri non verificati. La data iniziale locale protetta viene conservata durante gli aggiornamenti ordinari e la disinstallazione/reinstallazione. Il solo aggiornamento non riavvia i 60 giorni e non interrompe i promemoria dopo la scadenza.

@@ -2,6 +2,8 @@
 
 ## Neu in 1.24 — 60 Tage Aktivierungszeitraum und Offline-Geräteaktivierung
 
+**Aktivierung im Stil der Anwendung.** Hinweis und Aktivierungsfenster verwenden die Anwendungsschriften und das Graphit-/helle Design mit einer hervorgehobenen Aktivieren-Aktion. Die erzeugte Anfrage mit 20 Zeichen bleibt in einer eigenen Zeile mit Kopieren und Speichern sichtbar; das Speichern als UTF-8-TXT ist optional. Auch das Antwortfeld nimmt einen Schlüssel mit 20 Zeichen an.
+
 **Pfad des geschützten Zustands und Steuerungsstart korrigiert.** Der Aktivierungszustand verwendet jetzt den kanonischen Windows-Ordner für rechnerweite Daten, auch bei geplanten Aufgaben mit minimaler Umgebung. Damit wird ein Fehler bei relativen Pfaden und Berechtigungen behoben, der den Start der nativen GPU-Steuerung blockieren konnte. Eigentümer-, Zugriffs- und Wiederherstellungsprüfungen bleiben aktiv; andere GPU-Werkzeuge werden nicht exklusiv ausgesperrt.
 
 **60 Tage ab dem ersten unterstützten Start auf diesem Computer.** Der Zeitraum beginnt, wenn eine Ausgabe mit Aktivierung erstmals auf dem Gerät läuft, nicht anhand älterer, ungeprüfter Nutzungsdaten. Der geschützte lokale Startzeitpunkt bleibt bei gewöhnlichen Updates sowie Deinstallation und Neuinstallation erhalten. Ein Update allein startet keine neuen 60 Tage und beendet nach Ablauf keine Hinweise.

@@ -2,6 +2,8 @@
 
 ## New in 1.24 — 60-day activation period and offline device activation
 
+**Activation follows the application theme.** The reminder and activation window use the application fonts and Graphite/light styling, with a prominent Activate action. The generated 20-character request stays visible in its own row with Copy and Save actions; saving a UTF-8 TXT file is optional. The response field also accepts a 20-character key.
+
 **Protected-state path and control startup fixed.** Activation state now resolves through the canonical Windows machine-wide data folder, including scheduled-task launches with a minimal environment. This prevents a relative-path/permissions error from blocking native GPU control startup. Ownership, access-control and recovery checks remain enabled; this does not give exclusive control over other GPU utilities.
 
 **60 days from the first supported launch on this computer.** The period starts when an activation-enabled edition first runs on the machine, not from older, unverified usage records. Its protected local anchor is retained through ordinary application updates and uninstall/reinstall. Updating alone does not restart the 60 days or stop reminders after expiry.
