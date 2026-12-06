@@ -1,10 +1,28 @@
+# VRAM GPU Desk 1.25
+
+## Mới trong 1.25 — CPU và RAM trên lớp phủ
+
+Lớp phủ trong suốt có năm chỉ báo dạng cốc: VRAM, GPU, TEMP, rồi CPU và RAM sau một khoảng cách nhỏ. Tiêu đề COMP nằm chính giữa phía trên hai chỉ báo mới. CPU có màu xanh ngọc biển, RAM có màu xanh nõn chuối; phông chữ và kích thước cốc GPU được giữ nguyên.
+
+CPU và RAM hiển thị phần trăm sử dụng hệ thống từ cùng dữ liệu đã kiểm tra của bảng điều khiển chính, không hiển thị nhiệt độ CPU. Dữ liệu thiếu hoặc quá cũ được hiển thị bằng — thay vì 0%. Với hai GPU NVIDIA, nhóm COMP dùng chung chỉ xuất hiện một lần cạnh GPU đầu tiên; GPU thứ hai vẫn có ba chỉ báo độc lập và chức năng điều khiển vẫn mang tính thử nghiệm.
+
+Các hình dưới đây dùng số liệu minh họa tổng hợp, không phải kết quả kiểm thử phần cứng.
+
+![Nền tối](images/overlay-cpu-ram-dark.png)
+
+![Nền sáng](images/overlay-cpu-ram-light.png)
+
+![Hai GPU](images/overlay-two-gpus-1.25.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+
 # VRAM GPU Desk 1.24
 
 ## Mới trong 1.24 — khởi động điều khiển GPU
 
 Đã sửa lỗi đường dẫn dữ liệu được bảo vệ và quyền truy cập có thể ngăn bộ điều khiển GPU gốc khởi động khi chạy qua Trình lập lịch tác vụ Windows với môi trường tối giản. Các kiểm tra chủ sở hữu, quyền truy cập và khôi phục vẫn được giữ.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

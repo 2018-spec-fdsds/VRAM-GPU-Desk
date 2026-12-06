@@ -1,13 +1,17 @@
 # Distribution
 
-Current version: **1.24**, Windows x64.
+Current version: **1.25**, Windows x64.
 
-- [EXE installer](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe)
-- [Installer ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+- [EXE installer](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe)
+- [Installer ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 - [SHA-256 index](SHA256SUMS.txt)
 - [Release notes](RELEASE-NOTES.md)
 
 The ZIP contains the same EXE installer, checksum, instructions and license. Java is included. It is an installer bundle; copying the archive does not register the protected Windows control component.
+
+## Overlay in 1.25
+
+CPU and physical RAM usage join VRAM, GPU utilization and GPU temperature in the transparent overlay. COMP is centered over the teal CPU and lime RAM gauges. Computer metrics appear once with two NVIDIA GPU overlays.
 
 ## GPU control startup in 1.24
 

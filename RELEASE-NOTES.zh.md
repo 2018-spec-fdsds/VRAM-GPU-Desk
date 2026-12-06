@@ -1,10 +1,28 @@
+# VRAM GPU Desk 1.25
+
+## 1.25 新增 — 悬浮窗中的 CPU 与 RAM
+
+透明悬浮窗现在包含五个指示杯：VRAM、GPU、TEMP，以及留有小间隔的 CPU 和 RAM。CPU 与 RAM 上方居中显示 COMP。CPU 使用海绿色，RAM 使用黄绿色；GPU 的字体和指示杯尺寸保持不变。
+
+CPU 与 RAM 显示与主面板相同的已验证系统利用率百分比，不显示 CPU 温度。缺失或过期的读数显示 —，不会当作 0%。两块 NVIDIA GPU 时，共享的 COMP 组仅在第一块 GPU 旁显示一次；第二块 GPU 保留独立的三个指示杯，其控制仍属实验性功能。
+
+以下图片使用合成演示值，不代表硬件测试结果。
+
+![深色背景](images/overlay-cpu-ram-dark.png)
+
+![浅色背景](images/overlay-cpu-ram-light.png)
+
+![两块 GPU](images/overlay-two-gpus-1.25.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+
 # VRAM GPU Desk 1.24
 
 ## 1.24 新增内容 — GPU 控制启动
 
 修复受保护数据路径和权限问题：该问题可能导致在最小环境下通过 Windows 任务计划程序启动时，原生 GPU 控制无法启动。所有权、访问权限和恢复检查仍然启用。
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

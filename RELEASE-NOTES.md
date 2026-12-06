@@ -1,10 +1,27 @@
+# VRAM GPU Desk 1.25
+
+## New in 1.25 — CPU and RAM in the transparent overlay
+
+**Five gauges in one compact overlay.** CPU utilization and physical system RAM usage are shown in percent after the three GPU gauges, separated by a small gap. **COMP** is centered above CPU and RAM. CPU uses a teal fill; RAM uses lime green. The existing GPU gauge size and fonts are retained.
+
+**The same validated readings as the dashboard.** The added gauges reuse the existing CPU/RAM telemetry; they do not add another hardware polling process. Missing, invalid or stale readings display **—**, rather than a false zero.
+
+**One shared computer group for two GPUs.** With two NVIDIA cards, COMP appears once beside the first GPU overlay. The second card keeps its own three-gauge overlay and independent position. Second-GPU control remains experimental.
+
+Transparent backgrounds, automatic light/dark text contrast, display-height scaling, saved positions, dragging and double-click to open the application are retained. The examples below use synthetic demonstration values.
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+
+![Overlay on a dark background](images/overlay-cpu-ram-dark.png)
+
+[Overlay on a light background](images/overlay-cpu-ram-light.png) · [Two GPU overlays with one shared COMP group](images/overlay-two-gpus-1.25.png)
+
 # VRAM GPU Desk 1.24
 
 ## New in 1.24 — GPU control startup
 
 Fixed a protected-data path and permissions issue that could prevent native GPU control from starting when launched through Windows Task Scheduler with a minimal environment. Ownership, access-control and recovery checks remain enabled.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

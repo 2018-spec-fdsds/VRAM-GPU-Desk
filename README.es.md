@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.24
+# VRAM GPU Desk 1.25
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Modo de emergencia ante sobrecalentamiento.** Un modo opcional puede forzar el cierre de aplicaciones con alta carga de GPU para reducir la carga. Está DESACTIVADO en cada inicio; el cierre forzado puede causar pérdida de trabajo sin guardar.
 
 ## Funciones principales
+
+- Cinco indicadores en la superposición: VRAM, carga de GPU, temperatura, carga de CPU y uso de RAM del sistema, con COMP centrado sobre los indicadores del equipo.
 
 - Controles horizontales −/+ compactos, unidades integradas y contraste coherente en ambos temas; los umbrales de temperatura configurados más altos aparecen en rojo.
 
@@ -29,7 +31,7 @@
 - Dos paneles NVIDIA con ajustes independientes; el control de la segunda GPU es experimental.
 - Aviso de pérdida de control y reintento manual; recuperación ACTIVADA para ajustes nuevos, respetando la desactivación guardada.
 
-Versión **1.20.1** · [Instalador Windows](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP del instalador](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+Versión **1.20.1** · [Instalador Windows](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP del instalador](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 
 **RAM, CPU y supervisión opcional de fuentes inteligentes/AI**
@@ -41,6 +43,20 @@ Versión **1.20.1** · [Instalador Windows](downloads/VRAM-GPU-Desk-1.24-Setup-x
 Compatibilidad: lectura de sensores MSI MPG Ai1300TS verificada en hardware; Ai1600TS y algunos Corsair HXi/RMi y Thermaltake DPS G/iRGB PLUS disponen de lectores cualificados, aún sin validación física.
 
 ![VRAM GPU Desk — tema grafito](images/dashboard-graphite.png)
+
+## Novedades de 1.25 — CPU y RAM en la superposición transparente
+
+**Cinco indicadores en una superposición compacta.** Después de los tres indicadores de GPU, con una pequeña separación, se muestran en porcentaje la utilización de CPU y el uso de RAM física del sistema. **COMP** queda centrado sobre CPU y RAM. El relleno de CPU es verde azulado y el de RAM, verde lima. Se conservan el tamaño y las fuentes de los indicadores de GPU existentes.
+
+**Las mismas lecturas validadas del panel principal.** Los nuevos indicadores reutilizan la telemetría existente de CPU/RAM, sin añadir otro proceso de consulta de hardware. Las lecturas ausentes, inválidas o desactualizadas muestran **—**, en lugar de un cero falso.
+
+**Un solo grupo compartido del equipo con dos GPU.** Con dos tarjetas NVIDIA, COMP aparece una sola vez junto a la superposición de la primera GPU. La segunda conserva su propia superposición de tres indicadores y su posición independiente. El control de la segunda GPU sigue siendo experimental.
+
+Se mantienen el fondo transparente, el contraste automático del texto claro/oscuro, la escala según la altura de pantalla, las posiciones guardadas, el arrastre y el doble clic para abrir la aplicación. Los ejemplos siguientes usan valores sintéticos de demostración.
+
+![Superposición sobre fondo oscuro](images/overlay-cpu-ram-dark.png)
+
+[Superposición sobre fondo claro](images/overlay-cpu-ram-light.png) · [Dos superposiciones de GPU con un único grupo COMP compartido](images/overlay-two-gpus-1.25.png)
 
 ## Novedades de 1.24 — inicio del control de GPU
 

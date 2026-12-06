@@ -1,2 +1,2 @@
-7fcdef2de42a77c1b4f4bfb8bca8708bd825509b6a9dfca25bf96291f023c86e  downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe
-95783c85a7f41af1d7f11e320be94e7af1438d59b6d2afb1aab2cc5bcd6e387b  downloads/VRAM-GPU-Desk-1.24-Installer.zip
+f33e6e12437057f9e958b96627f7c51557147ba534a68279d9b777a314dcf024  downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe
+f6b80b3b1d34f00ac7911a87d9e306a21c643dbde503dcf3fbff1face1f6717c  downloads/VRAM-GPU-Desk-1.25-Installer.zip

@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.24
+# VRAM GPU Desk 1.25
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Modalità di emergenza per surriscaldamento.** Una modalità facoltativa può forzare la chiusura di applicazioni che caricano molto la GPU per ridurne il carico. È DISATTIVATA a ogni avvio; la chiusura forzata può causare la perdita del lavoro non salvato.
 
 ## Funzionalità principali
+
+- Cinque indicatori nell’overlay: VRAM, carico GPU, temperatura, carico CPU e utilizzo della RAM di sistema, con COMP centrato sopra le metriche del computer.
 
 - Campi orizzontali −/+ compatti, unità integrate e contrasto chiaro/scuro coerente; le soglie di temperatura configurate più alte sono evidenziate in rosso.
 
@@ -29,7 +31,7 @@
 - Due pannelli NVIDIA con impostazioni indipendenti; il controllo della seconda GPU è sperimentale.
 - Avviso di perdita del controllo e nuovo tentativo manuale; ripristino ATTIVO per le nuove impostazioni, disattivazione salvata rispettata.
 
-Versione **1.20.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+Versione **1.20.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 
 **RAM, CPU e monitoraggio opzionale di alimentatori intelligenti/AI**
@@ -41,6 +43,20 @@ Versione **1.20.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.24-Setup-x6
 Compatibilità: sensori MSI MPG Ai1300TS verificati su hardware reale; lettori qualificati per Ai1600TS e alcuni Corsair HXi/RMi e Thermaltake DPS G/iRGB PLUS, con verifica fisica ancora da effettuare.
 
 ![VRAM GPU Desk — tema grafite](images/dashboard-graphite.png)
+
+## Novità della versione 1.25 — CPU e RAM nell’overlay trasparente
+
+**Cinque indicatori in un overlay compatto.** Dopo i tre indicatori GPU, con un piccolo spazio di separazione, compaiono l’utilizzo della CPU e della RAM fisica di sistema in percentuale. **COMP** è centrato sopra CPU e RAM. Il riempimento CPU è verde acqua e quello RAM è verde lime. Dimensioni e caratteri degli indicatori GPU esistenti sono mantenuti.
+
+**Le stesse letture convalidate del pannello principale.** I nuovi indicatori riutilizzano la telemetria CPU/RAM esistente, senza aggiungere un altro processo di interrogazione hardware. I dati mancanti, non validi o non aggiornati mostrano **—**, anziché uno zero errato.
+
+**Un solo gruppo computer condiviso con due GPU.** Con due schede NVIDIA, COMP appare una sola volta accanto all’overlay della prima GPU. La seconda scheda mantiene il proprio overlay a tre indicatori e la posizione indipendente. Il controllo della seconda GPU resta sperimentale.
+
+Restano disponibili sfondo trasparente, contrasto automatico del testo chiaro/scuro, ridimensionamento in base all’altezza dello schermo, posizioni salvate, trascinamento e doppio clic per aprire l’applicazione. Gli esempi seguenti utilizzano valori sintetici dimostrativi.
+
+![Overlay su sfondo scuro](images/overlay-cpu-ram-dark.png)
+
+[Overlay su sfondo chiaro](images/overlay-cpu-ram-light.png) · [Due overlay GPU con un solo gruppo COMP condiviso](images/overlay-two-gpus-1.25.png)
 
 ## Novità della 1.24 — avvio del controllo GPU
 

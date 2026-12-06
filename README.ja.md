@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.24
+# VRAM GPU Desk 1.25
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **過熱時の緊急モード。** 任意のモードを有効にすると、過熱の検出時に GPU 負荷の高いアプリを強制終了し、負荷を下げることができます。起動のたびに無効になり、強制終了により未保存の作業が失われる場合があります。
 
 ## 主な機能
+
+- VRAM、GPU、温度、CPU、RAM を示す五つの透明オーバーレイ表示。CPU は青緑、RAM は黄緑で、共通の COMP 見出しを中央に配置。
 
 - 7つの数値入力欄を小型の−/+ボタン、欄内の単位、細いアクセント線で統一しました。テーマに合わせて明暗を反転し、高い温度設定値を赤字で表示します。
 
@@ -29,7 +31,7 @@
 - 独立設定を持つ2つの NVIDIA パネル。2基目の GPU 制御は実験的機能です。
 - 制御喪失の警告と手動再試行。新しい設定では復旧が有効になり、明示的に保存した無効設定は維持されます。
 
-[Windows インストーラー](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [インストーラー ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+[Windows インストーラー](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [インストーラー ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 
 **RAM、CPU、任意のスマート/AI電源監視**
@@ -41,6 +43,21 @@
 互換性：MSI MPG Ai1300TSのセンサー読み取りは実機で検証済みです。Ai1600TS、一部のCorsair HXi/RMi、Thermaltake DPS G/iRGB PLUSはプロトコル対応リーダーを実装していますが、実機検証は未完了です。
 
 ![VRAM GPU Desk — グラファイトテーマ](images/dashboard-graphite.png)
+
+
+## 1.25 の新機能 — オーバーレイの CPU と RAM
+
+透明オーバーレイに五つのカップ型インジケーターを表示します。VRAM、GPU、TEMP の後に小さな間隔を設けて CPU と RAM を配置し、その上の中央に COMP を表示します。CPU は青緑色、RAM は黄緑色です。GPU のフォントとカップのサイズは維持されます。
+
+CPU と RAM はメイン画面と同じ検証済みのシステム使用率（%）を表示し、CPU 温度は表示しません。欠落または古い測定値は 0% ではなく — になります。NVIDIA GPU が二つある場合、共通の COMP グループは最初の GPU の横に一度だけ表示されます。二つ目の GPU は独立した三つのインジケーターを維持し、その制御は実験的機能です。
+
+以下の画像は合成デモ値であり、実機テストの結果ではありません。
+
+![暗い背景](images/overlay-cpu-ram-dark.png)
+
+![明るい背景](images/overlay-cpu-ram-light.png)
+
+![GPU 二つ](images/overlay-two-gpus-1.25.png)
 
 ## 1.24の新機能 — GPU制御の開始
 

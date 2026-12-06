@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.24
+# VRAM GPU Desk 1.25
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Chế độ khẩn cấp khi quá nhiệt.** Một chế độ tùy chọn có thể buộc đóng ứng dụng tải nặng GPU để giảm tải. Chế độ này TẮT ở mỗi lần mở; việc buộc đóng có thể làm mất công việc chưa lưu.
 
 ## Tính năng chính
+
+- Năm chỉ báo lớp phủ trong suốt cho VRAM, GPU, nhiệt độ, CPU và RAM; CPU màu xanh ngọc biển, RAM màu xanh nõn chuối, tiêu đề COMP dùng chung ở giữa.
 
 - Bảy ô số dùng nút −/+ nhỏ gọn, đơn vị ngay trong ô và viền nhấn màu mảnh; đổi tương phản theo giao diện và hiển thị giá trị nhiệt độ đặt cao bằng chữ đỏ.
 
@@ -29,7 +31,7 @@
 - Hai bảng NVIDIA với thiết lập độc lập; điều khiển GPU thứ hai là tính năng thử nghiệm.
 - Cảnh báo mất điều khiển và thử lại thủ công; khôi phục BẬT cho cài đặt mới, giữ lựa chọn TẮT đã lưu.
 
-Phiên bản **1.24** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+Phiên bản **1.24** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 
 **RAM, CPU và giám sát nguồn thông minh/AI tùy chọn**
@@ -41,6 +43,21 @@ Phiên bản **1.24** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.24-Setup-
 Tương thích: cảm biến MSI MPG Ai1300TS đã được xác minh trên phần cứng; Ai1600TS và một số Corsair HXi/RMi, Thermaltake DPS G/iRGB PLUS có bộ đọc giao thức đủ điều kiện nhưng chưa kiểm chứng phần cứng.
 
 ![VRAM GPU Desk — giao diện graphite](images/dashboard-graphite.png)
+
+
+## Mới trong 1.25 — CPU và RAM trên lớp phủ
+
+Lớp phủ trong suốt có năm chỉ báo dạng cốc: VRAM, GPU, TEMP, rồi CPU và RAM sau một khoảng cách nhỏ. Tiêu đề COMP nằm chính giữa phía trên hai chỉ báo mới. CPU có màu xanh ngọc biển, RAM có màu xanh nõn chuối; phông chữ và kích thước cốc GPU được giữ nguyên.
+
+CPU và RAM hiển thị phần trăm sử dụng hệ thống từ cùng dữ liệu đã kiểm tra của bảng điều khiển chính, không hiển thị nhiệt độ CPU. Dữ liệu thiếu hoặc quá cũ được hiển thị bằng — thay vì 0%. Với hai GPU NVIDIA, nhóm COMP dùng chung chỉ xuất hiện một lần cạnh GPU đầu tiên; GPU thứ hai vẫn có ba chỉ báo độc lập và chức năng điều khiển vẫn mang tính thử nghiệm.
+
+Các hình dưới đây dùng số liệu minh họa tổng hợp, không phải kết quả kiểm thử phần cứng.
+
+![Nền tối](images/overlay-cpu-ram-dark.png)
+
+![Nền sáng](images/overlay-cpu-ram-light.png)
+
+![Hai GPU](images/overlay-two-gpus-1.25.png)
 
 ## Mới trong 1.24 — khởi động điều khiển GPU
 

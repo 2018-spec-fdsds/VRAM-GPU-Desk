@@ -1,10 +1,28 @@
+# VRAM GPU Desk 1.25
+
+## الجديد في 1.25 — مؤشرا CPU وRAM في التراكب
+
+تضم النافذة العائمة الشفافة الآن خمسة مؤشرات على شكل أكواب: VRAM وGPU وTEMP، ثم CPU وRAM بعد مسافة صغيرة. يظهر العنوان COMP في المنتصف فوق المؤشرين الجديدين. تعبئة CPU بلون أخضر بحري، وRAM بلون أخضر ليموني فاتح؛ تبقى خطوط مؤشرات GPU وأحجامها كما هي.
+
+يعرض CPU وRAM نسب استخدام النظام المئوية من بيانات لوحة التطبيق نفسها بعد التحقق منها، دون عرض درجة حرارة CPU. تظهر البيانات المفقودة أو القديمة بالرمز — بدلاً من 0%. عند وجود بطاقتي NVIDIA تظهر مجموعة COMP المشتركة مرة واحدة بجانب البطاقة الأولى؛ وتحتفظ الثانية بثلاثة مؤشرات مستقلة، ويظل التحكم بها تجريبياً.
+
+تستخدم الصور التالية قيماً تجريبية اصطناعية وليست نتائج اختبار أجهزة فعلية.
+
+![خلفية داكنة](images/overlay-cpu-ram-dark.png)
+
+![خلفية فاتحة](images/overlay-cpu-ram-light.png)
+
+![بطاقتا GPU](images/overlay-two-gpus-1.25.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+
 # VRAM GPU Desk 1.24
 
 ## الجديد في 1.24 — بدء التحكم بوحدة GPU
 
 أُصلحت مشكلة في مسار البيانات المحمية والأذونات كانت قد تمنع بدء التحكم الأصلي بوحدة GPU عند التشغيل عبر مجدول مهام Windows ببيئة محدودة. تبقى فحوص الملكية والوصول والاستعادة مفعّلة.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

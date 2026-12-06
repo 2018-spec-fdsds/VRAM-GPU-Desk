@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.24
+# VRAM GPU Desk 1.25
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Emergency mode for overheating.** An optional mode can force-close GPU-intensive applications to reduce load when overheating is detected. It is OFF at every launch; forced closure can lose unsaved work.
 
 ## Key features
+
+- Five overlay gauges: VRAM, GPU load, temperature, CPU load and system RAM usage, with a centered COMP heading above the computer metrics.
 
 - Compact horizontal −/+ controls, inline units and consistent light/dark input contrast, with red text for higher configured temperature thresholds.
 
@@ -29,7 +31,7 @@
 - Two NVIDIA GPU panels with independent settings; second GPU control is experimental.
 - Control-loss warning and manual retry; forced recovery is ON for new settings, with saved OFF choices preserved.
 
-Version **1.24** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+Version **1.25** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 
 **RAM, CPU and optional smart/AI PSU monitoring**
@@ -41,6 +43,20 @@ Version **1.24** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.24-Se
 Compatibility: MSI MPG Ai1300TS sensor reads verified on hardware; Ai1600TS, selected Corsair HXi/RMi and Thermaltake DPS G/iRGB PLUS have qualified readers, with physical validation still pending for those models.
 
 ![VRAM GPU Desk — graphite theme](images/dashboard-graphite.png)
+
+## New in 1.25 — CPU and RAM in the transparent overlay
+
+**Five gauges in one compact overlay.** CPU utilization and physical system RAM usage are shown in percent after the three GPU gauges, separated by a small gap. **COMP** is centered above CPU and RAM. CPU uses a teal fill; RAM uses lime green. The existing GPU gauge size and fonts are retained.
+
+**The same validated readings as the dashboard.** The added gauges reuse the existing CPU/RAM telemetry; they do not add another hardware polling process. Missing, invalid or stale readings display **—**, rather than a false zero.
+
+**One shared computer group for two GPUs.** With two NVIDIA cards, COMP appears once beside the first GPU overlay. The second card keeps its own three-gauge overlay and independent position. Second-GPU control remains experimental.
+
+Transparent backgrounds, automatic light/dark text contrast, display-height scaling, saved positions, dragging and double-click to open the application are retained. The examples below use synthetic demonstration values.
+
+![Overlay on a dark background](images/overlay-cpu-ram-dark.png)
+
+[Overlay on a light background](images/overlay-cpu-ram-light.png) · [Two GPU overlays with one shared COMP group](images/overlay-two-gpus-1.25.png)
 
 ## New in 1.24 — GPU control startup
 

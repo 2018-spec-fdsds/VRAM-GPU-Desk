@@ -1,10 +1,27 @@
+# VRAM GPU Desk 1.25
+
+## Nouveautés de la version 1.25 — CPU et RAM dans la surimpression transparente
+
+**Cinq jauges dans une surimpression compacte.** Après les trois jauges GPU, un petit espace sépare les jauges d’utilisation du CPU et de la RAM physique du système, exprimées en pourcentage. **COMP** est centré au-dessus de CPU et RAM. Le remplissage CPU est turquoise et celui de la RAM, vert citron. La taille et les polices des jauges GPU existantes sont conservées.
+
+**Les mêmes mesures validées que sur le tableau de bord.** Les nouvelles jauges réutilisent la télémétrie CPU/RAM existante, sans ajouter de processus d’interrogation du matériel. Les mesures absentes, invalides ou périmées affichent **—**, au lieu d’un faux zéro.
+
+**Un seul groupe ordinateur partagé avec deux GPU.** Avec deux cartes NVIDIA, COMP apparaît une seule fois à côté de la surimpression du premier GPU. La seconde carte conserve sa propre surimpression à trois jauges et sa position indépendante. Le contrôle du second GPU reste expérimental.
+
+Le fond transparent, le contraste automatique du texte clair/sombre, la mise à l’échelle selon la hauteur d’écran, les positions enregistrées, le déplacement et le double-clic pour ouvrir l’application sont conservés. Les exemples ci-dessous utilisent des valeurs synthétiques de démonstration.
+
+[EXE Windows x64](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP du programme d’installation](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+
+![Surimpression sur fond sombre](images/overlay-cpu-ram-dark.png)
+
+[Surimpression sur fond clair](images/overlay-cpu-ram-light.png) · [Deux surimpressions GPU et un seul groupe COMP partagé](images/overlay-two-gpus-1.25.png)
+
 # VRAM GPU Desk 1.24
 
 ## Nouveautés de 1.24 — démarrage du contrôle GPU
 
 Correction d’un problème de chemin de données protégées et de droits pouvant empêcher le démarrage du contrôle natif du GPU depuis le Planificateur de tâches Windows avec un environnement minimal. Les vérifications de propriétaire, d’accès et de récupération restent actives.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

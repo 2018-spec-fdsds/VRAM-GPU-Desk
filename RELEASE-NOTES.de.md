@@ -1,10 +1,27 @@
+# VRAM GPU Desk 1.25
+
+## Neu in 1.25 — CPU und RAM im transparenten Overlay
+
+**Fünf Anzeigen in einem kompakten Overlay.** Nach den drei GPU-Anzeigen folgen mit kleinem Abstand CPU-Auslastung und Nutzung des physischen System-RAM in Prozent. **COMP** steht mittig über CPU und RAM. Die CPU-Füllung ist türkis, die RAM-Füllung limettengrün. Größe und Schriften der bisherigen GPU-Anzeigen bleiben erhalten.
+
+**Dieselben validierten Messwerte wie im Dashboard.** Die zusätzlichen Anzeigen nutzen die vorhandene CPU/RAM-Telemetrie; es gibt keinen zusätzlichen Prozess zur Hardwareabfrage. Fehlende, ungültige oder veraltete Messwerte erscheinen als **—** statt als falsche Null.
+
+**Eine gemeinsame Computergruppe bei zwei GPUs.** Bei zwei NVIDIA-Karten erscheint COMP einmal neben dem Overlay der ersten GPU. Die zweite Karte behält ihr eigenes Overlay mit drei Anzeigen und unabhängig gespeicherter Position. Die Steuerung der zweiten GPU bleibt experimentell.
+
+Transparenter Hintergrund, automatischer Hell-/Dunkel-Textkontrast, Skalierung nach Bildschirmhöhe, gespeicherte Positionen, Verschieben und Doppelklick zum Öffnen der Anwendung bleiben erhalten. Die folgenden Beispiele verwenden synthetische Demonstrationswerte.
+
+[Windows-x64-EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+
+![Overlay auf dunklem Hintergrund](images/overlay-cpu-ram-dark.png)
+
+[Overlay auf hellem Hintergrund](images/overlay-cpu-ram-light.png) · [Zwei GPU-Overlays mit einer gemeinsamen COMP-Gruppe](images/overlay-two-gpus-1.25.png)
+
 # VRAM GPU Desk 1.24
 
 ## Neu in 1.24 — Start der GPU-Steuerung
 
 Ein Fehler bei geschützten Datenpfaden und Berechtigungen wurde behoben, der den Start der nativen GPU-Steuerung über die Windows-Aufgabenplanung mit minimaler Umgebung verhindern konnte. Eigentümer-, Zugriffs- und Wiederherstellungsprüfungen bleiben aktiv.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

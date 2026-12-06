@@ -1,10 +1,28 @@
+# VRAM GPU Desk 1.25
+
+## 1.25의 새로운 기능 — 오버레이의 CPU 및 RAM
+
+투명 오버레이에 다섯 개의 컵 표시기가 나타납니다. VRAM, GPU, TEMP 뒤에 작은 간격을 두고 CPU와 RAM을 배치하고, 두 표시기 위 중앙에 COMP를 표시합니다. CPU는 청록색, RAM은 연두색이며 GPU 글꼴과 컵 크기는 유지됩니다.
+
+CPU와 RAM은 메인 대시보드와 동일하게 검증된 시스템 사용률(%)을 표시하며 CPU 온도는 표시하지 않습니다. 누락되거나 오래된 측정값은 0% 대신 —로 표시합니다. NVIDIA GPU가 두 개이면 공통 COMP 그룹은 첫 번째 GPU 옆에 한 번만 표시됩니다. 두 번째 GPU는 독립된 세 표시기를 유지하며 제어는 실험적입니다.
+
+아래 이미지는 합성 데모 값이며 하드웨어 테스트 결과가 아닙니다.
+
+![어두운 배경](images/overlay-cpu-ram-dark.png)
+
+![밝은 배경](images/overlay-cpu-ram-light.png)
+
+![GPU 두 개](images/overlay-two-gpus-1.25.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+
 # VRAM GPU Desk 1.24
 
 ## 1.24의 새로운 기능 — GPU 제어 시작
 
 최소 환경의 Windows 작업 스케줄러에서 실행할 때 네이티브 GPU 제어 시작을 막을 수 있던 보호된 데이터 경로 및 권한 문제를 수정했습니다. 소유권, 접근 권한 및 복구 검사는 유지됩니다.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

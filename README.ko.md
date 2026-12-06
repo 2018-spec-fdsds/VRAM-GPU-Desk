@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.24
+# VRAM GPU Desk 1.25
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **과열 비상 모드.** 선택 사항인 이 모드는 과열이 감지되면 GPU 부하가 높은 앱을 강제로 종료하여 부하를 줄일 수 있습니다. 앱을 시작할 때마다 꺼져 있으며, 강제 종료 시 저장하지 않은 작업이 손실될 수 있습니다.
 
 ## 주요 기능
+
+- VRAM, GPU, 온도, CPU, RAM을 위한 다섯 개의 투명 오버레이 표시기. CPU는 청록색, RAM은 연두색이며 공통 COMP 제목을 가운데 표시합니다.
 
 - 숫자 필드 7개에 소형 −/+ 버튼, 내부 단위 표시와 얇은 색상 강조선을 적용했습니다. 테마에 따라 명암이 반전되며 높은 온도 설정값은 빨간색으로 표시됩니다.
 
@@ -29,7 +31,7 @@
 - 독립 설정을 갖춘 NVIDIA 패널 두 개; 두 번째 GPU 제어는 실험 기능입니다.
 - 제어 손실 경고와 수동 재시도; 새 설정은 복구가 켜지며 명시적으로 저장한 끄기는 유지됩니다.
 
-[Windows 설치 프로그램 다운로드](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [설치 프로그램 ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+[Windows 설치 프로그램 다운로드](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [설치 프로그램 ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 
 **RAM, CPU 및 선택적 스마트/AI 전원 모니터링**
@@ -41,6 +43,21 @@
 호환성: MSI MPG Ai1300TS 센서 읽기를 실물에서 검증했습니다. Ai1600TS와 일부 Corsair HXi/RMi 및 Thermaltake DPS G/iRGB PLUS는 프로토콜 리더가 구현되었지만 실물 검증은 남아 있습니다.
 
 ![VRAM GPU Desk — 그래파이트 테마](images/dashboard-graphite.png)
+
+
+## 1.25의 새로운 기능 — 오버레이의 CPU 및 RAM
+
+투명 오버레이에 다섯 개의 컵 표시기가 나타납니다. VRAM, GPU, TEMP 뒤에 작은 간격을 두고 CPU와 RAM을 배치하고, 두 표시기 위 중앙에 COMP를 표시합니다. CPU는 청록색, RAM은 연두색이며 GPU 글꼴과 컵 크기는 유지됩니다.
+
+CPU와 RAM은 메인 대시보드와 동일하게 검증된 시스템 사용률(%)을 표시하며 CPU 온도는 표시하지 않습니다. 누락되거나 오래된 측정값은 0% 대신 —로 표시합니다. NVIDIA GPU가 두 개이면 공통 COMP 그룹은 첫 번째 GPU 옆에 한 번만 표시됩니다. 두 번째 GPU는 독립된 세 표시기를 유지하며 제어는 실험적입니다.
+
+아래 이미지는 합성 데모 값이며 하드웨어 테스트 결과가 아닙니다.
+
+![어두운 배경](images/overlay-cpu-ram-dark.png)
+
+![밝은 배경](images/overlay-cpu-ram-light.png)
+
+![GPU 두 개](images/overlay-two-gpus-1.25.png)
 
 ## 1.24의 새로운 기능 — GPU 제어 시작
 

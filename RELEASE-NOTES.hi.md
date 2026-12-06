@@ -1,10 +1,28 @@
+# VRAM GPU Desk 1.25
+
+## 1.25 में नया — ओवरले में CPU और RAM
+
+पारदर्शी ओवरले में अब पाँच कप संकेतक हैं: VRAM, GPU, TEMP और उनके बाद थोड़े अंतर पर CPU तथा RAM। नए दोनों संकेतकों के ऊपर बीच में COMP लिखा है। CPU का भरण समुद्री हरे रंग और RAM का हल्के हरे रंग में है; GPU के फ़ॉन्ट और कप का आकार पहले जैसा है।
+
+CPU और RAM मुख्य डैशबोर्ड के उन्हीं सत्यापित सिस्टम उपयोग प्रतिशतों को दिखाते हैं; CPU तापमान नहीं दिखता। अनुपलब्ध या पुराने आँकड़ों के लिए 0% की जगह — दिखता है। दो NVIDIA GPU होने पर साझा COMP समूह केवल पहले GPU के पास एक बार दिखता है। दूसरे GPU के तीन स्वतंत्र संकेतक बने रहते हैं और उसका नियंत्रण प्रयोगात्मक है।
+
+नीचे के चित्र कृत्रिम डेमो आँकड़े दिखाते हैं, वास्तविक हार्डवेयर परीक्षण के परिणाम नहीं।
+
+![गहरा पृष्ठभूमि रंग](images/overlay-cpu-ram-dark.png)
+
+![हल्का पृष्ठभूमि रंग](images/overlay-cpu-ram-light.png)
+
+![दो GPU](images/overlay-two-gpus-1.25.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+
 # VRAM GPU Desk 1.24
 
 ## 1.24 में नया — GPU नियंत्रण का आरंभ
 
 सुरक्षित डेटा पथ और अनुमतियों की वह समस्या ठीक की गई जो न्यूनतम वातावरण में Windows टास्क शेड्यूलर से शुरू करने पर मूल GPU नियंत्रण को आरंभ होने से रोक सकती थी। स्वामित्व, पहुँच और पुनर्प्राप्ति की जाँच चालू रहती है।
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

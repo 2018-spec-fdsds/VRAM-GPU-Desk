@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.24
+# VRAM GPU Desk 1.25
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Mode d’urgence en cas de surchauffe.** Un mode facultatif peut forcer la fermeture d’applications sollicitant fortement le GPU pour réduire la charge. Il est DÉSACTIVÉ à chaque lancement ; la fermeture forcée peut faire perdre du travail non enregistré.
 
 ## Fonctionnalités principales
+
+- Cinq jauges dans la surimpression : VRAM, charge GPU, température, charge CPU et utilisation de la RAM système, avec COMP centré au-dessus des mesures de l’ordinateur.
 
 - Champs horizontaux −/+ compacts, unités intégrées et contraste clair/sombre cohérent ; les seuils thermiques configurés plus élevés s’affichent en rouge.
 
@@ -29,7 +31,7 @@
 - Deux panneaux NVIDIA avec des réglages indépendants ; le contrôle du second GPU est expérimental.
 - Avertissement de perte de contrôle et nouvelle tentative manuelle ; récupération ACTIVÉE pour les nouveaux réglages, arrêt enregistré respecté.
 
-Version **1.24** · [Installation Windows](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+Version **1.25** · [Installation Windows](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 
 **RAM, CPU et surveillance facultative des alimentations intelligentes/AI**
@@ -41,6 +43,20 @@ Version **1.24** · [Installation Windows](downloads/VRAM-GPU-Desk-1.24-Setup-x6
 Compatibilité : capteurs MSI MPG Ai1300TS vérifiés sur matériel réel ; lecteurs qualifiés pour Ai1600TS et certains Corsair HXi/RMi et Thermaltake DPS G/iRGB PLUS, dont la validation matérielle reste à faire.
 
 ![VRAM GPU Desk — thème graphite](images/dashboard-graphite.png)
+
+## Nouveautés de la version 1.25 — CPU et RAM dans la surimpression transparente
+
+**Cinq jauges dans une surimpression compacte.** Après les trois jauges GPU, un petit espace sépare les jauges d’utilisation du CPU et de la RAM physique du système, exprimées en pourcentage. **COMP** est centré au-dessus de CPU et RAM. Le remplissage CPU est turquoise et celui de la RAM, vert citron. La taille et les polices des jauges GPU existantes sont conservées.
+
+**Les mêmes mesures validées que sur le tableau de bord.** Les nouvelles jauges réutilisent la télémétrie CPU/RAM existante, sans ajouter de processus d’interrogation du matériel. Les mesures absentes, invalides ou périmées affichent **—**, au lieu d’un faux zéro.
+
+**Un seul groupe ordinateur partagé avec deux GPU.** Avec deux cartes NVIDIA, COMP apparaît une seule fois à côté de la surimpression du premier GPU. La seconde carte conserve sa propre surimpression à trois jauges et sa position indépendante. Le contrôle du second GPU reste expérimental.
+
+Le fond transparent, le contraste automatique du texte clair/sombre, la mise à l’échelle selon la hauteur d’écran, les positions enregistrées, le déplacement et le double-clic pour ouvrir l’application sont conservés. Les exemples ci-dessous utilisent des valeurs synthétiques de démonstration.
+
+![Surimpression sur fond sombre](images/overlay-cpu-ram-dark.png)
+
+[Surimpression sur fond clair](images/overlay-cpu-ram-light.png) · [Deux surimpressions GPU et un seul groupe COMP partagé](images/overlay-two-gpus-1.25.png)
 
 ## Nouveautés de 1.24 — démarrage du contrôle GPU
 

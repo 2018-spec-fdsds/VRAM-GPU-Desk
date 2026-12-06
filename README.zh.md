@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.24
+# VRAM GPU Desk 1.25
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **过热应急模式。** 可选模式可在检测到过热时强制关闭高 GPU 负载应用，以降低负载。每次启动时均为关闭状态；强制关闭可能导致未保存的数据丢失。
 
 ## 主要功能
+
+- 五个透明悬浮指示杯：VRAM、GPU、温度、CPU 和 RAM；CPU 为海绿色、RAM 为黄绿色，共享的 COMP 标题居中显示。
 
 - 七个数值输入框采用统一的紧凑 −/+ 控件、内置单位和细彩色边线；主题颜色自动反转，较高的温度设定值以红色显示。
 
@@ -29,7 +31,7 @@
 - 两个独立设置的 NVIDIA 面板；第二块 GPU 的控制功能为实验性功能。
 - 控制丢失警告与手动重试；新设置默认开启恢复，保留已明确保存的关闭选择。
 
-[下载 Windows 安装程序](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [安装程序 ZIP 包](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+[下载 Windows 安装程序](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [安装程序 ZIP 包](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 
 **RAM、CPU 与可选智能/AI 电源监测**
@@ -41,6 +43,21 @@
 兼容性：MSI MPG Ai1300TS 已通过实机传感器读取验证；Ai1600TS、部分 Corsair HXi/RMi 与 Thermaltake DPS G/iRGB PLUS 已有经过协议确认的读取模块，尚待实机验证。
 
 ![VRAM GPU Desk — 石墨深色主题](images/dashboard-graphite.png)
+
+
+## 1.25 新增 — 悬浮窗中的 CPU 与 RAM
+
+透明悬浮窗现在包含五个指示杯：VRAM、GPU、TEMP，以及留有小间隔的 CPU 和 RAM。CPU 与 RAM 上方居中显示 COMP。CPU 使用海绿色，RAM 使用黄绿色；GPU 的字体和指示杯尺寸保持不变。
+
+CPU 与 RAM 显示与主面板相同的已验证系统利用率百分比，不显示 CPU 温度。缺失或过期的读数显示 —，不会当作 0%。两块 NVIDIA GPU 时，共享的 COMP 组仅在第一块 GPU 旁显示一次；第二块 GPU 保留独立的三个指示杯，其控制仍属实验性功能。
+
+以下图片使用合成演示值，不代表硬件测试结果。
+
+![深色背景](images/overlay-cpu-ram-dark.png)
+
+![浅色背景](images/overlay-cpu-ram-light.png)
+
+![两块 GPU](images/overlay-two-gpus-1.25.png)
 
 ## 1.24 新增内容 — GPU 控制启动
 

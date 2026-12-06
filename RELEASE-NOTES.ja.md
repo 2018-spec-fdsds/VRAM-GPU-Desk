@@ -1,10 +1,28 @@
+# VRAM GPU Desk 1.25
+
+## 1.25 の新機能 — オーバーレイの CPU と RAM
+
+透明オーバーレイに五つのカップ型インジケーターを表示します。VRAM、GPU、TEMP の後に小さな間隔を設けて CPU と RAM を配置し、その上の中央に COMP を表示します。CPU は青緑色、RAM は黄緑色です。GPU のフォントとカップのサイズは維持されます。
+
+CPU と RAM はメイン画面と同じ検証済みのシステム使用率（%）を表示し、CPU 温度は表示しません。欠落または古い測定値は 0% ではなく — になります。NVIDIA GPU が二つある場合、共通の COMP グループは最初の GPU の横に一度だけ表示されます。二つ目の GPU は独立した三つのインジケーターを維持し、その制御は実験的機能です。
+
+以下の画像は合成デモ値であり、実機テストの結果ではありません。
+
+![暗い背景](images/overlay-cpu-ram-dark.png)
+
+![明るい背景](images/overlay-cpu-ram-light.png)
+
+![GPU 二つ](images/overlay-two-gpus-1.25.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+
 # VRAM GPU Desk 1.24
 
 ## 1.24の新機能 — GPU制御の開始
 
 最小限の環境でWindowsタスクスケジューラから起動した際に、ネイティブGPU制御の開始を妨げる可能性があった保護データのパスとアクセス権の問題を修正しました。所有権、アクセス権、復旧の確認は維持されます。
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.24-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.24-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 # VRAM GPU Desk 1.23
 
