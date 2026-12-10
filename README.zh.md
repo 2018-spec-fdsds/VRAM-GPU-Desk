@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.25
+# VRAM GPU Desk 1.26
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **过热应急模式。** 可选模式可在检测到过热时强制关闭高 GPU 负载应用，以降低负载。每次启动时均为关闭状态；强制关闭可能导致未保存的数据丢失。
 
 ## 主要功能
+
+- 独立 GPU 负载功率上限（0 = Auto）、500 毫秒温度反馈，以及 MSI MPG Ai1300TS 当前警报的一次性静音。
 
 - 五个透明悬浮指示杯：VRAM、GPU、温度、CPU 和 RAM；CPU 为海绿色、RAM 为黄绿色，共享的 COMP 标题居中显示。
 
@@ -31,7 +33,7 @@
 - 两个独立设置的 NVIDIA 面板；第二块 GPU 的控制功能为实验性功能。
 - 控制丢失警告与手动重试；新设置默认开启恢复，保留已明确保存的关闭选择。
 
-[下载 Windows 安装程序](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [安装程序 ZIP 包](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+[下载 Windows 安装程序](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [安装程序 ZIP 包](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 
 **RAM、CPU 与可选智能/AI 电源监测**
@@ -44,6 +46,20 @@
 
 ![VRAM GPU Desk — 石墨深色主题](images/dashboard-graphite.png)
 
+
+## 1.26 新增 — 负载功率上限与更快的温度反馈
+
+独立的 GPU 负载功率上限：0 表示 Auto，在连接控制时将当前读取的功率上限的 80% 作为上限，并遵守硬件最小值；原有更低的上限会保留。也可输入瓦数，在下一次连接控制时应用。原生温度反馈每 500 毫秒运行一次，更快降低功率并更早调节频率，恢复则较慢。仅因界面遥测过期，不会重新创建控制器。
+
+界面 RPC 超时为 3 秒，界面宽限期为 4 次检查，原生心跳期限为 20 秒。心跳到期后保留保护上限；这不表示无限期主动控制，也不能保证应对驱动卡死或电源瞬态。
+
+MSI MPG Ai1300TS 提供一次性静音当前警报操作，复用 MSI PSU 的 MUTE 命令。操作后复选框会复位；这不是永久静音，不提供已验证的取消静音，也不会在结果不确定时自动重试。需要已安装且通过固定哈希验证的 MSI Center DLL；硬件保护保持不变。未声称进行实际蜂鸣器测试。
+
+阶跃模拟中 10 秒与 40 秒达到 400 W 的比较仅为模型示例。已安装的 1.26 在真实空闲状态下读回 460 W（原为 575 W），保留 73 °C 目标；这不是负载温控效果证明。第二块 GPU 的控制仍属实验性功能。以下截图为自有合成演示。
+
+![Graphite — 1.26](images/control-1.26-graphite.png)
+
+![System — 1.26](images/control-1.26-system.png)
 
 ## 1.25 新增 — 悬浮窗中的 CPU 与 RAM
 

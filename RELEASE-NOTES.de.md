@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.26
+
+## Neu in 1.26 — Leistungsobergrenze und stabilere Temperaturregelung
+
+**Leistungsobergrenze unabhängig vom Temperaturziel.** Vor der nächsten Verbindung zur GPU-Steuerung lässt sich ein Wattlimit festlegen. **0 = Auto** wählt 80 % des bei der Verbindung erfassten aktuellen Leistungslimits, berücksichtigt den von der GPU gemeldeten Hardwarebereich und erhält ein bereits niedrigeres Limit. Auto basiert auf dem erfassten aktuellen Limit, nicht auf einem fest codierten RTX-5090-Profil.
+
+**Schnellere native Temperaturrückkopplung.** Der Regler prüft die Temperatur alle **500 ms**, reduziert die Leistung schneller und begrenzt unterstützte Taktraten früher; die anschließende Wiederanhebung erfolgt langsamer. Ein veralteter UI-Messwert allein erstellt den Regler nicht mehr neu. RPC-Wartezeiten sind auf 3 Sekunden begrenzt, der UI-Heartbeat läuft alle 4 Sekunden und der native Heartbeat endet nach 20 Sekunden; danach bleiben die bestehenden Begrenzungen erhalten. Dies garantiert weder unbegrenzte Steuerung noch die Wiederherstellung eines hängenden Treibers oder Schutz vor Netzteiltransienten. Die Steuerung der zweiten GPU bleibt experimentell.
+
+**Den aktuellen MSI-MPG-Ai1300TS-Alarm einmal stummschalten.** Ein ausdrücklich zu aktivierendes Kontrollkästchen sendet über die vorhandene MSI-Funktion **MSIPSU MUTE** einen Einmalbefehl und setzt sich anschließend zurück. Erforderlich ist die installierte MSI-Center-DLL, deren Hashprüfung die Anwendung akzeptiert. Dies ist keine dauerhafte Stummschaltung; das erneute Einschalten des Tons ist nicht verifiziert, und bei unklarem Ergebnis wird nicht automatisch wiederholt. Die Geräteschutzfunktionen bleiben unverändert. Das tatsächliche Verstummen des Summers wurde nicht physisch geprüft.
+
+**Grenzen der Prüfung.** In einer simulierten Sprungantwort erreichte das Modell ein Minimum von 400 W nach 10 statt 40 Sekunden; dies ist ein Modellbeispiel, keine Messung an einer GPU unter Last. Bei der installierten Version 1.26 bestätigte das Auslesen im Leerlauf eine Obergrenze von 460 W aus einem erfassten Limit von 575 W bei unverändertem gespeichertem Ziel von 73 °C. Dies bestätigt Einstellung und Rücklesen, nicht die Kühlwirkung unter Hardwarelast. Die folgenden Oberflächenbilder verwenden synthetische Demonstrationswerte.
+
+[Windows-x64-EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+
+![Graphite-Bedienelemente](images/control-1.26-graphite.png)
+
+[System-Bedienelemente](images/control-1.26-system.png)
+
 # VRAM GPU Desk 1.25
 
 ## Neu in 1.25 — CPU und RAM im transparenten Overlay
@@ -10,7 +28,6 @@
 
 Transparenter Hintergrund, automatischer Hell-/Dunkel-Textkontrast, Skalierung nach Bildschirmhöhe, gespeicherte Positionen, Verschieben und Doppelklick zum Öffnen der Anwendung bleiben erhalten. Die folgenden Beispiele verwenden synthetische Demonstrationswerte.
 
-[Windows-x64-EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 ![Overlay auf dunklem Hintergrund](images/overlay-cpu-ram-dark.png)
 

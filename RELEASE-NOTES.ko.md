@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.26
+
+## 1.26의 새로운 기능 — 부하 전력 상한과 빠른 온도 피드백
+
+독립적인 GPU 부하 전력 상한을 추가했습니다. 0은 Auto로, 제어 연결 시 읽은 현재 전력 상한의 80%를 적용하되 하드웨어 최솟값을 준수하고 기존의 더 낮은 상한은 유지합니다. 와트 값을 직접 입력하면 다음 제어 연결 시 적용됩니다. 네이티브 온도 피드백은 500ms마다 실행되어 전력을 빠르게 낮추고 클럭을 더 일찍 조정하며, 복구는 천천히 진행합니다. UI 측정값이 오래되었다는 이유만으로 제어기를 다시 만들지 않습니다.
+
+UI RPC 제한은 3초, UI 유예는 4회 확인, 네이티브 하트비트 기한은 20초입니다. 하트비트 만료 후에도 보호 상한을 유지합니다. 이는 무기한 능동 제어, 드라이버 멈춤 대응 또는 PSU 과도현상 방지를 보장하지 않습니다.
+
+MSI MPG Ai1300TS의 현재 경보를 한 번만 음소거하는 기능은 MSI PSU MUTE 명령을 재사용합니다. 실행 후 체크박스가 해제됩니다. 영구 음소거가 아니며 검증된 음소거 해제 기능도 없습니다. 결과가 불확실하면 자동 재시도하지 않습니다. 설치된 MSI Center DLL의 고정 해시 검증이 필요하며 하드웨어 보호는 유지됩니다. 실제 버저 테스트를 수행했다고 주장하지 않습니다.
+
+단계 입력 시뮬레이션에서 400W 도달 시간을 10초와 40초로 비교한 것은 모델 예시일 뿐입니다. 설치된 1.26의 실제 유휴 상태 읽기는 575W에서 460W로 변경되고 목표 73°C가 유지됨을 확인했지만, 실제 부하 온도 제어 효과를 입증하지는 않습니다. 두 번째 GPU 제어는 실험적입니다. 아래 화면은 자체 합성 데모입니다.
+
+![Graphite — 1.26](images/control-1.26-graphite.png)
+
+![System — 1.26](images/control-1.26-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+
 # VRAM GPU Desk 1.25
 
 ## 1.25의 새로운 기능 — 오버레이의 CPU 및 RAM
@@ -14,7 +32,7 @@ CPU와 RAM은 메인 대시보드와 동일하게 검증된 시스템 사용률(
 
 ![GPU 두 개](images/overlay-two-gpus-1.25.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 # VRAM GPU Desk 1.24
 
@@ -22,7 +40,7 @@ CPU와 RAM은 메인 대시보드와 동일하게 검증된 시스템 사용률(
 
 최소 환경의 Windows 작업 스케줄러에서 실행할 때 네이티브 GPU 제어 시작을 막을 수 있던 보호된 데이터 경로 및 권한 문제를 수정했습니다. 소유권, 접근 권한 및 복구 검사는 유지됩니다.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

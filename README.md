@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.25
+# VRAM GPU Desk 1.26
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Emergency mode for overheating.** An optional mode can force-close GPU-intensive applications to reduce load when overheating is detected. It is OFF at every launch; forced closure can lose unsaved work.
 
 ## Key features
+
+- Independent GPU workload power ceiling, faster native temperature feedback, and an explicit one-shot command to mute the current MSI MPG Ai1300TS alarm.
 
 - Five overlay gauges: VRAM, GPU load, temperature, CPU load and system RAM usage, with a centered COMP heading above the computer metrics.
 
@@ -31,7 +33,7 @@
 - Two NVIDIA GPU panels with independent settings; second GPU control is experimental.
 - Control-loss warning and manual retry; forced recovery is ON for new settings, with saved OFF choices preserved.
 
-Version **1.25** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+Version **1.26** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 
 **RAM, CPU and optional smart/AI PSU monitoring**
@@ -43,6 +45,20 @@ Version **1.25** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.25-Se
 Compatibility: MSI MPG Ai1300TS sensor reads verified on hardware; Ai1600TS, selected Corsair HXi/RMi and Thermaltake DPS G/iRGB PLUS have qualified readers, with physical validation still pending for those models.
 
 ![VRAM GPU Desk — graphite theme](images/dashboard-graphite.png)
+
+## New in 1.26 — workload power ceiling and steadier temperature control
+
+**A workload power ceiling independent of the temperature target.** Set a watt limit before the next GPU-control connection. **0 = Auto** selects 80% of the power limit captured at connection, respects the GPU’s reported hardware range and preserves an already lower limit. Auto is based on the captured current limit, not a hard-coded RTX 5090 profile.
+
+**Faster native temperature feedback.** The controller evaluates temperature every **500 ms**, reduces power more quickly and applies clock restrictions earlier when supported, then recovers more slowly. A stale UI reading alone no longer recreates the regulator. RPC waits are bounded to 3 seconds, the UI heartbeat runs every 4 seconds and the native heartbeat expires after 20 seconds; on expiry, the existing caps are retained. This is not a guarantee of indefinite control, recovery from a hung driver or protection against PSU transients. Second-GPU control remains experimental.
+
+**Mute the current MSI MPG Ai1300TS alarm once.** An explicit checkbox sends a one-shot command through MSI’s existing **MSIPSU MUTE** function and then resets. It requires the installed MSI Center DLL accepted by the application’s hash checks. It is not a permanent mute switch; unmute is not verified, and an uncertain result is not retried automatically. Existing device protections remain unchanged. Actual buzzer silencing has not been physically verified.
+
+**Validation boundaries.** In a simulated step response, the model reached a 400 W minimum at 10 seconds instead of 40 seconds; this is a model example, not a measurement from a GPU under load. On the installed 1.26 build at idle, readback confirmed a 460 W ceiling from a captured 575 W limit while preserving the saved 73 °C target. This confirms configuration and readback, not cooling effectiveness under hardware load. The interface images below use synthetic demonstration values.
+
+![Graphite controls](images/control-1.26-graphite.png)
+
+[System controls](images/control-1.26-system.png)
 
 ## New in 1.25 — CPU and RAM in the transparent overlay
 

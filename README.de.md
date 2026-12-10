@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.25
+# VRAM GPU Desk 1.26
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Notfallmodus bei Überhitzung.** Ein optionaler Modus kann GPU-intensive Anwendungen zwangsweise schließen, um die Last zu senken. Er ist bei jedem Start AUS; das erzwungene Schließen kann zum Verlust ungespeicherter Arbeit führen.
 
 ## Wichtigste Funktionen
+
+- Unabhängige GPU-Leistungsobergrenze, schnellere native Temperaturrückkopplung und ein ausdrücklicher Einmalbefehl zum Stummschalten des aktuellen MSI-MPG-Ai1300TS-Alarms.
 
 - Fünf Overlay-Anzeigen: VRAM, GPU-Auslastung, Temperatur, CPU-Auslastung und System-RAM-Nutzung; COMP steht mittig über den Computermetriken.
 
@@ -31,7 +33,7 @@
 - Zwei NVIDIA-Bereiche mit unabhängigen Einstellungen; die Steuerung der zweiten GPU ist experimentell.
 - Warnung bei Steuerungsverlust und manuelle Wiederholung; Wiederherstellung ist für neue Einstellungen EIN, gespeichertes AUS bleibt erhalten.
 
-Version **1.25** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+Version **1.26** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 
 **RAM, CPU und optionale Überwachung intelligenter/AI-Netzteile**
@@ -43,6 +45,20 @@ Version **1.25** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.25-Setup-x64.e
 Kompatibilität: Sensorabfragen mit MSI MPG Ai1300TS an Hardware geprüft; für Ai1600TS, ausgewählte Corsair HXi/RMi und Thermaltake DPS G/iRGB PLUS sind Protokollleser implementiert, deren Hardwareprüfung noch aussteht.
 
 ![VRAM GPU Desk — Graphitdesign](images/dashboard-graphite.png)
+
+## Neu in 1.26 — Leistungsobergrenze und stabilere Temperaturregelung
+
+**Leistungsobergrenze unabhängig vom Temperaturziel.** Vor der nächsten Verbindung zur GPU-Steuerung lässt sich ein Wattlimit festlegen. **0 = Auto** wählt 80 % des bei der Verbindung erfassten aktuellen Leistungslimits, berücksichtigt den von der GPU gemeldeten Hardwarebereich und erhält ein bereits niedrigeres Limit. Auto basiert auf dem erfassten aktuellen Limit, nicht auf einem fest codierten RTX-5090-Profil.
+
+**Schnellere native Temperaturrückkopplung.** Der Regler prüft die Temperatur alle **500 ms**, reduziert die Leistung schneller und begrenzt unterstützte Taktraten früher; die anschließende Wiederanhebung erfolgt langsamer. Ein veralteter UI-Messwert allein erstellt den Regler nicht mehr neu. RPC-Wartezeiten sind auf 3 Sekunden begrenzt, der UI-Heartbeat läuft alle 4 Sekunden und der native Heartbeat endet nach 20 Sekunden; danach bleiben die bestehenden Begrenzungen erhalten. Dies garantiert weder unbegrenzte Steuerung noch die Wiederherstellung eines hängenden Treibers oder Schutz vor Netzteiltransienten. Die Steuerung der zweiten GPU bleibt experimentell.
+
+**Den aktuellen MSI-MPG-Ai1300TS-Alarm einmal stummschalten.** Ein ausdrücklich zu aktivierendes Kontrollkästchen sendet über die vorhandene MSI-Funktion **MSIPSU MUTE** einen Einmalbefehl und setzt sich anschließend zurück. Erforderlich ist die installierte MSI-Center-DLL, deren Hashprüfung die Anwendung akzeptiert. Dies ist keine dauerhafte Stummschaltung; das erneute Einschalten des Tons ist nicht verifiziert, und bei unklarem Ergebnis wird nicht automatisch wiederholt. Die Geräteschutzfunktionen bleiben unverändert. Das tatsächliche Verstummen des Summers wurde nicht physisch geprüft.
+
+**Grenzen der Prüfung.** In einer simulierten Sprungantwort erreichte das Modell ein Minimum von 400 W nach 10 statt 40 Sekunden; dies ist ein Modellbeispiel, keine Messung an einer GPU unter Last. Bei der installierten Version 1.26 bestätigte das Auslesen im Leerlauf eine Obergrenze von 460 W aus einem erfassten Limit von 575 W bei unverändertem gespeichertem Ziel von 73 °C. Dies bestätigt Einstellung und Rücklesen, nicht die Kühlwirkung unter Hardwarelast. Die folgenden Oberflächenbilder verwenden synthetische Demonstrationswerte.
+
+![Graphite-Bedienelemente](images/control-1.26-graphite.png)
+
+[System-Bedienelemente](images/control-1.26-system.png)
 
 ## Neu in 1.25 — CPU und RAM im transparenten Overlay
 

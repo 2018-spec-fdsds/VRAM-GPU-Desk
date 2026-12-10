@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.25
+# VRAM GPU Desk 1.26
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Modalità di emergenza per surriscaldamento.** Una modalità facoltativa può forzare la chiusura di applicazioni che caricano molto la GPU per ridurne il carico. È DISATTIVATA a ogni avvio; la chiusura forzata può causare la perdita del lavoro non salvato.
 
 ## Funzionalità principali
+
+- Limite indipendente della potenza di carico GPU, risposta termica nativa più rapida e comando esplicito singolo per silenziare l’allarme attuale di MSI MPG Ai1300TS.
 
 - Cinque indicatori nell’overlay: VRAM, carico GPU, temperatura, carico CPU e utilizzo della RAM di sistema, con COMP centrato sopra le metriche del computer.
 
@@ -31,7 +33,7 @@
 - Due pannelli NVIDIA con impostazioni indipendenti; il controllo della seconda GPU è sperimentale.
 - Avviso di perdita del controllo e nuovo tentativo manuale; ripristino ATTIVO per le nuove impostazioni, disattivazione salvata rispettata.
 
-Versione **1.20.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+Versione **1.20.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 
 **RAM, CPU e monitoraggio opzionale di alimentatori intelligenti/AI**
@@ -43,6 +45,20 @@ Versione **1.20.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.25-Setup-x6
 Compatibilità: sensori MSI MPG Ai1300TS verificati su hardware reale; lettori qualificati per Ai1600TS e alcuni Corsair HXi/RMi e Thermaltake DPS G/iRGB PLUS, con verifica fisica ancora da effettuare.
 
 ![VRAM GPU Desk — tema grafite](images/dashboard-graphite.png)
+
+## Novità della versione 1.26 — limite di potenza e controllo termico più stabile
+
+**Limite di potenza indipendente dalla temperatura obiettivo.** Impostare un limite in watt prima della prossima connessione al controllo GPU. **0 = Auto** seleziona l’80% del limite di potenza corrente acquisito alla connessione, rispetta l’intervallo hardware comunicato dalla GPU e conserva un limite già inferiore. Auto usa il limite corrente acquisito, non un profilo RTX 5090 fisso.
+
+**Risposta termica nativa più rapida.** Il regolatore valuta la temperatura ogni **500 ms**, riduce la potenza più rapidamente e limita prima le frequenze supportate, per poi ripristinarle più lentamente. Una lettura obsoleta dell’interfaccia da sola non ricrea più il regolatore. L’attesa RPC è limitata a 3 secondi, l’heartbeat dell’interfaccia avviene ogni 4 secondi e quello nativo scade dopo 20 secondi; alla scadenza vengono mantenuti i limiti esistenti. Questo non garantisce controllo indefinito, recupero di un driver bloccato o protezione dai transitori dell’alimentatore. Il controllo della seconda GPU resta sperimentale.
+
+**Silenziare una volta l’allarme attuale di MSI MPG Ai1300TS.** Una casella esplicita invia un comando singolo tramite la funzione MSI esistente **MSIPSU MUTE**, poi si ripristina. Richiede la DLL MSI Center installata e accettata dalla verifica hash dell’applicazione. Non è un silenziamento permanente; la riattivazione audio non è verificata e un comando dall’esito incerto non viene ripetuto automaticamente. Le protezioni esistenti del dispositivo restano invariate. L’effettivo silenziamento del cicalino non è stato verificato fisicamente.
+
+**Limiti della verifica.** In una risposta a gradino simulata, il modello raggiungeva un minimo di 400 W dopo 10 secondi anziché 40; è un esempio di modello, non una misura su GPU sotto carico. Nella versione 1.26 installata e a riposo, la rilettura ha confermato un limite di 460 W da un limite acquisito di 575 W, mantenendo l’obiettivo salvato di 73 °C. Questo conferma impostazione e rilettura, non l’efficacia del raffreddamento sotto carico reale. Le immagini dell’interfaccia seguenti usano valori sintetici dimostrativi.
+
+![Controlli Graphite](images/control-1.26-graphite.png)
+
+[Controlli System](images/control-1.26-system.png)
 
 ## Novità della versione 1.25 — CPU e RAM nell’overlay trasparente
 

@@ -87,3 +87,8 @@ Seasonic and ASUS have no qualified USB identity in this release. Unknown IDs ar
 ## Additional implemented family
 
 NZXT E500 (7793:5911), E650 (7793:5912), and E850 (7793:2500) are an additional family outside the six priority brands. The reader exposes measured rail data, temperature and fan RPM, with no initialization command. The 12V motherboard/PCI-e group is not a physical GPU connector. See the [protocol driver](https://github.com/liquidctl/liquidctl/blob/main/liquidctl/driver/nzxt_epsu.py) and [E-series guide](https://github.com/liquidctl/liquidctl/blob/main/docs/nzxt-e-series-psu-guide.md).
+
+
+## MSI MPG Ai1300TS buzzer in1.26
+
+The explicit checkbox sends one current-buzzer suppression command reused from MSI PSU MUTE1.2. It requires the known hash-verified MSI Center module and supported device0xAA6F. It is not a permanent mute/unmute setting: the checkbox clears after an attempt and uncertain outcomes are never retried automatically. Protection settings are checked before/after. Other PSU models do not receive this command. Hardware sound suppression was not exercised during the1.26 release tests.

@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.25
+# VRAM GPU Desk 1.26
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Mode d’urgence en cas de surchauffe.** Un mode facultatif peut forcer la fermeture d’applications sollicitant fortement le GPU pour réduire la charge. Il est DÉSACTIVÉ à chaque lancement ; la fermeture forcée peut faire perdre du travail non enregistré.
 
 ## Fonctionnalités principales
+
+- Plafond indépendant de puissance GPU, retour thermique natif plus rapide et commande explicite unique pour couper l’alarme actuelle du MSI MPG Ai1300TS.
 
 - Cinq jauges dans la surimpression : VRAM, charge GPU, température, charge CPU et utilisation de la RAM système, avec COMP centré au-dessus des mesures de l’ordinateur.
 
@@ -31,7 +33,7 @@
 - Deux panneaux NVIDIA avec des réglages indépendants ; le contrôle du second GPU est expérimental.
 - Avertissement de perte de contrôle et nouvelle tentative manuelle ; récupération ACTIVÉE pour les nouveaux réglages, arrêt enregistré respecté.
 
-Version **1.25** · [Installation Windows](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+Version **1.26** · [Installation Windows](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 
 **RAM, CPU et surveillance facultative des alimentations intelligentes/AI**
@@ -43,6 +45,20 @@ Version **1.25** · [Installation Windows](downloads/VRAM-GPU-Desk-1.25-Setup-x6
 Compatibilité : capteurs MSI MPG Ai1300TS vérifiés sur matériel réel ; lecteurs qualifiés pour Ai1600TS et certains Corsair HXi/RMi et Thermaltake DPS G/iRGB PLUS, dont la validation matérielle reste à faire.
 
 ![VRAM GPU Desk — thème graphite](images/dashboard-graphite.png)
+
+## Nouveautés de la version 1.26 — plafond de puissance et contrôle thermique plus stable
+
+**Un plafond de puissance indépendant de la température cible.** Définissez une limite en watts avant la prochaine connexion au contrôle GPU. **0 = Auto** sélectionne 80 % de la limite de puissance courante relevée à la connexion, respecte la plage matérielle signalée par le GPU et conserve une limite déjà plus basse. Auto utilise la limite courante relevée, pas un profil RTX 5090 codé en dur.
+
+**Un retour thermique natif plus rapide.** Le régulateur évalue la température toutes les **500 ms**, réduit plus rapidement la puissance et limite plus tôt les fréquences lorsque cela est pris en charge, puis les rétablit plus lentement. Une simple mesure périmée de l’interface ne recrée plus le régulateur. L’attente RPC est limitée à 3 secondes, le heartbeat de l’interface se produit toutes les 4 secondes et le heartbeat natif expire après 20 secondes ; les plafonds existants sont alors conservés. Cela ne garantit ni un contrôle indéfini, ni la récupération d’un pilote bloqué, ni une protection contre les transitoires d’alimentation. Le contrôle du second GPU reste expérimental.
+
+**Couper une seule fois l’alarme actuelle du MSI MPG Ai1300TS.** Une case explicite envoie une commande unique via la fonction MSI existante **MSIPSU MUTE**, puis se réinitialise. Elle nécessite la DLL MSI Center installée dont le contrôle de hash est accepté par l’application. Ce n’est pas une coupure permanente ; la réactivation du son n’est pas vérifiée et une commande au résultat incertain n’est pas répétée automatiquement. Les protections existantes de l’appareil restent inchangées. L’arrêt effectif du buzzer n’a pas été vérifié physiquement.
+
+**Limites de la validation.** Dans une réponse à un échelon simulée, le modèle atteignait un minimum de 400 W à 10 secondes au lieu de 40 ; il s’agit d’un exemple de modèle, pas d’une mesure sur GPU en charge. Sur la version 1.26 installée au repos, la relecture a confirmé un plafond de 460 W à partir d’une limite relevée de 575 W, avec maintien de la cible enregistrée de 73 °C. Cela confirme la configuration et sa relecture, pas l’efficacité du refroidissement en charge réelle. Les images d’interface ci-dessous utilisent des valeurs synthétiques de démonstration.
+
+![Commandes Graphite](images/control-1.26-graphite.png)
+
+[Commandes System](images/control-1.26-system.png)
 
 ## Nouveautés de la version 1.25 — CPU et RAM dans la surimpression transparente
 

@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.26
+
+## Novità della versione 1.26 — limite di potenza e controllo termico più stabile
+
+**Limite di potenza indipendente dalla temperatura obiettivo.** Impostare un limite in watt prima della prossima connessione al controllo GPU. **0 = Auto** seleziona l’80% del limite di potenza corrente acquisito alla connessione, rispetta l’intervallo hardware comunicato dalla GPU e conserva un limite già inferiore. Auto usa il limite corrente acquisito, non un profilo RTX 5090 fisso.
+
+**Risposta termica nativa più rapida.** Il regolatore valuta la temperatura ogni **500 ms**, riduce la potenza più rapidamente e limita prima le frequenze supportate, per poi ripristinarle più lentamente. Una lettura obsoleta dell’interfaccia da sola non ricrea più il regolatore. L’attesa RPC è limitata a 3 secondi, l’heartbeat dell’interfaccia avviene ogni 4 secondi e quello nativo scade dopo 20 secondi; alla scadenza vengono mantenuti i limiti esistenti. Questo non garantisce controllo indefinito, recupero di un driver bloccato o protezione dai transitori dell’alimentatore. Il controllo della seconda GPU resta sperimentale.
+
+**Silenziare una volta l’allarme attuale di MSI MPG Ai1300TS.** Una casella esplicita invia un comando singolo tramite la funzione MSI esistente **MSIPSU MUTE**, poi si ripristina. Richiede la DLL MSI Center installata e accettata dalla verifica hash dell’applicazione. Non è un silenziamento permanente; la riattivazione audio non è verificata e un comando dall’esito incerto non viene ripetuto automaticamente. Le protezioni esistenti del dispositivo restano invariate. L’effettivo silenziamento del cicalino non è stato verificato fisicamente.
+
+**Limiti della verifica.** In una risposta a gradino simulata, il modello raggiungeva un minimo di 400 W dopo 10 secondi anziché 40; è un esempio di modello, non una misura su GPU sotto carico. Nella versione 1.26 installata e a riposo, la rilettura ha confermato un limite di 460 W da un limite acquisito di 575 W, mantenendo l’obiettivo salvato di 73 °C. Questo conferma impostazione e rilettura, non l’efficacia del raffreddamento sotto carico reale. Le immagini dell’interfaccia seguenti usano valori sintetici dimostrativi.
+
+[EXE Windows x64](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP del programma di installazione](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+
+![Controlli Graphite](images/control-1.26-graphite.png)
+
+[Controlli System](images/control-1.26-system.png)
+
 # VRAM GPU Desk 1.25
 
 ## Novità della versione 1.25 — CPU e RAM nell’overlay trasparente
@@ -10,7 +28,6 @@
 
 Restano disponibili sfondo trasparente, contrasto automatico del testo chiaro/scuro, ridimensionamento in base all’altezza dello schermo, posizioni salvate, trascinamento e doppio clic per aprire l’applicazione. Gli esempi seguenti utilizzano valori sintetici dimostrativi.
 
-[EXE Windows x64](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP del programma di installazione](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
 
 ![Overlay su sfondo scuro](images/overlay-cpu-ram-dark.png)
 

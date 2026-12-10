@@ -15,3 +15,8 @@ The application does not include a designed-in telemetry uploader, cloud inferen
 Local monitoring does not require reading prompts, model inputs, images, videos or application document contents. Device information, settings and logs are not designed to be automatically uploaded by the application.
 
 Use is subject to [PolyForm Noncommercial 1.0.0](LICENSE.md). Commercial use requires separate permission.
+
+
+## Explicit MSI buzzer command in1.26
+
+PSU sensor polling remains read-only. The optional, user-triggered MSI MPG Ai1300TS buzzer command is a local hardware write through the installed, hash-verified MSI Center module. It suppresses the current signal once, checks that the protection configuration remains unchanged, and does not upload data or automatically retry an uncertain result.

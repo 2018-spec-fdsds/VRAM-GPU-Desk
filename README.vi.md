@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.25
+# VRAM GPU Desk 1.26
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Chế độ khẩn cấp khi quá nhiệt.** Một chế độ tùy chọn có thể buộc đóng ứng dụng tải nặng GPU để giảm tải. Chế độ này TẮT ở mỗi lần mở; việc buộc đóng có thể làm mất công việc chưa lưu.
 
 ## Tính năng chính
+
+- Giới hạn công suất tải GPU độc lập (0 = Auto), phản hồi nhiệt mỗi 500 ms và tắt tiếng cảnh báo hiện tại của MSI MPG Ai1300TS một lần.
 
 - Năm chỉ báo lớp phủ trong suốt cho VRAM, GPU, nhiệt độ, CPU và RAM; CPU màu xanh ngọc biển, RAM màu xanh nõn chuối, tiêu đề COMP dùng chung ở giữa.
 
@@ -31,7 +33,7 @@
 - Hai bảng NVIDIA với thiết lập độc lập; điều khiển GPU thứ hai là tính năng thử nghiệm.
 - Cảnh báo mất điều khiển và thử lại thủ công; khôi phục BẬT cho cài đặt mới, giữ lựa chọn TẮT đã lưu.
 
-Phiên bản **1.24** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+Phiên bản **1.24** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 
 **RAM, CPU và giám sát nguồn thông minh/AI tùy chọn**
@@ -44,6 +46,20 @@ Tương thích: cảm biến MSI MPG Ai1300TS đã được xác minh trên ph�
 
 ![VRAM GPU Desk — giao diện graphite](images/dashboard-graphite.png)
 
+
+## Mới trong 1.26 — giới hạn công suất tải và phản hồi nhiệt nhanh hơn
+
+Giới hạn công suất tải GPU độc lập: 0 là Auto, lấy 80% giới hạn công suất hiện tại được đọc khi kết nối điều khiển, tuân theo mức tối thiểu của phần cứng và giữ nguyên giới hạn thấp hơn đã có. Giá trị watt chỉ định rõ được áp dụng ở lần kết nối điều khiển tiếp theo. Phản hồi nhiệt gốc chạy mỗi 500 ms để giảm công suất nhanh và điều chỉnh xung sớm hơn, sau đó phục hồi chậm. Chỉ riêng dữ liệu UI quá cũ không làm tạo lại bộ điều khiển.
+
+Thời hạn RPC của UI là 3 giây, khoảng chờ UI là 4 lần kiểm tra, thời hạn heartbeat gốc là 20 giây. Khi heartbeat hết hạn, các mức giới hạn bảo vệ vẫn được giữ; điều này không bảo đảm điều khiển chủ động vô thời hạn, xử lý trình điều khiển bị treo hay ngăn xung quá độ của PSU.
+
+MSI MPG Ai1300TS có thao tác tắt tiếng cảnh báo hiện tại một lần, dùng lại lệnh MSI PSU MUTE. Hộp kiểm tự đặt lại sau thao tác. Đây không phải tắt tiếng vĩnh viễn, không có thao tác bật tiếng đã xác minh và không tự thử lại khi kết quả chưa chắc chắn. Cần DLL MSI Center đã cài đặt và khớp mã băm cố định; các cơ chế bảo vệ phần cứng không đổi. Không tuyên bố đã thử còi thực tế.
+
+So sánh mô phỏng bước tải đạt 400 W sau 10 giây thay vì 40 giây chỉ là ví dụ mô hình. Bản 1.26 đã cài đặt đọc lại 460 W từ mức 575 W trong trạng thái nhàn rỗi thực tế và giữ mục tiêu 73 °C; đó không phải bằng chứng hiệu quả nhiệt dưới tải thật. Điều khiển GPU thứ hai vẫn là thử nghiệm. Hình dưới đây là minh họa tổng hợp do chúng tôi tạo.
+
+![Graphite — 1.26](images/control-1.26-graphite.png)
+
+![System — 1.26](images/control-1.26-system.png)
 
 ## Mới trong 1.25 — CPU và RAM trên lớp phủ
 

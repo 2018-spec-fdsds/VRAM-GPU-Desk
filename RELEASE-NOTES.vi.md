@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.26
+
+## Mới trong 1.26 — giới hạn công suất tải và phản hồi nhiệt nhanh hơn
+
+Giới hạn công suất tải GPU độc lập: 0 là Auto, lấy 80% giới hạn công suất hiện tại được đọc khi kết nối điều khiển, tuân theo mức tối thiểu của phần cứng và giữ nguyên giới hạn thấp hơn đã có. Giá trị watt chỉ định rõ được áp dụng ở lần kết nối điều khiển tiếp theo. Phản hồi nhiệt gốc chạy mỗi 500 ms để giảm công suất nhanh và điều chỉnh xung sớm hơn, sau đó phục hồi chậm. Chỉ riêng dữ liệu UI quá cũ không làm tạo lại bộ điều khiển.
+
+Thời hạn RPC của UI là 3 giây, khoảng chờ UI là 4 lần kiểm tra, thời hạn heartbeat gốc là 20 giây. Khi heartbeat hết hạn, các mức giới hạn bảo vệ vẫn được giữ; điều này không bảo đảm điều khiển chủ động vô thời hạn, xử lý trình điều khiển bị treo hay ngăn xung quá độ của PSU.
+
+MSI MPG Ai1300TS có thao tác tắt tiếng cảnh báo hiện tại một lần, dùng lại lệnh MSI PSU MUTE. Hộp kiểm tự đặt lại sau thao tác. Đây không phải tắt tiếng vĩnh viễn, không có thao tác bật tiếng đã xác minh và không tự thử lại khi kết quả chưa chắc chắn. Cần DLL MSI Center đã cài đặt và khớp mã băm cố định; các cơ chế bảo vệ phần cứng không đổi. Không tuyên bố đã thử còi thực tế.
+
+So sánh mô phỏng bước tải đạt 400 W sau 10 giây thay vì 40 giây chỉ là ví dụ mô hình. Bản 1.26 đã cài đặt đọc lại 460 W từ mức 575 W trong trạng thái nhàn rỗi thực tế và giữ mục tiêu 73 °C; đó không phải bằng chứng hiệu quả nhiệt dưới tải thật. Điều khiển GPU thứ hai vẫn là thử nghiệm. Hình dưới đây là minh họa tổng hợp do chúng tôi tạo.
+
+![Graphite — 1.26](images/control-1.26-graphite.png)
+
+![System — 1.26](images/control-1.26-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+
 # VRAM GPU Desk 1.25
 
 ## Mới trong 1.25 — CPU và RAM trên lớp phủ
@@ -14,7 +32,7 @@ Các hình dưới đây dùng số liệu minh họa tổng hợp, không phả
 
 ![Hai GPU](images/overlay-two-gpus-1.25.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 # VRAM GPU Desk 1.24
 
@@ -22,7 +40,7 @@ Các hình dưới đây dùng số liệu minh họa tổng hợp, không phả
 
 Đã sửa lỗi đường dẫn dữ liệu được bảo vệ và quyền truy cập có thể ngăn bộ điều khiển GPU gốc khởi động khi chạy qua Trình lập lịch tác vụ Windows với môi trường tối giản. Các kiểm tra chủ sở hữu, quyền truy cập và khôi phục vẫn được giữ.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

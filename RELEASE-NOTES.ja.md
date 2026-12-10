@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.26
+
+## 1.26 の新機能 — 負荷時の電力上限と高速な温度フィードバック
+
+独立した GPU 負荷電力上限を追加しました。0 は Auto で、制御接続時に読み取った現在の電力上限の 80% を使い、ハードウェアの最小値を守り、既存のより低い上限を維持します。ワット数を指定すると次回の制御接続時に適用されます。ネイティブ温度フィードバックは 500 ミリ秒ごとに動作し、電力を素早く下げてクロックをより早く調整し、回復は緩やかに行います。UI の測定値が古いだけでは制御器を再作成しません。
+
+UI RPC は 3 秒、UI の猶予は 4 回の確認、ネイティブのハートビート期限は 20 秒です。期限切れ後も保護上限を保持しますが、無期限の能動制御、ドライバー停止への対応、PSU の過渡現象防止を保証するものではありません。
+
+MSI MPG Ai1300TS の現在の警報を一度だけ消音する操作は、MSI PSU の MUTE コマンドを再利用します。操作後はチェックボックスがリセットされます。恒久的な消音でも、検証済みの消音解除でもなく、結果が不明な場合は自動再試行しません。インストール済みで固定ハッシュを検証した MSI Center DLL が必要です。ハードウェア保護は維持されます。実際のブザーテストを実施したとはしていません。
+
+ステップ入力シミュレーションで 400 W に達する時間を 10 秒と 40 秒で比較した例はモデルのみです。インストール済み 1.26 の実際のアイドル状態では、575 W から 460 W への読み戻しと目標 73 °C の維持を確認しましたが、実負荷での温度制御性能の証明ではありません。2 台目の GPU 制御は実験的機能です。以下は自作の合成デモ画面です。
+
+![Graphite — 1.26](images/control-1.26-graphite.png)
+
+![System — 1.26](images/control-1.26-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+
 # VRAM GPU Desk 1.25
 
 ## 1.25 の新機能 — オーバーレイの CPU と RAM
@@ -14,7 +32,7 @@ CPU と RAM はメイン画面と同じ検証済みのシステム使用率（%�
 
 ![GPU 二つ](images/overlay-two-gpus-1.25.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 # VRAM GPU Desk 1.24
 
@@ -22,7 +40,7 @@ CPU と RAM はメイン画面と同じ検証済みのシステム使用率（%�
 
 最小限の環境でWindowsタスクスケジューラから起動した際に、ネイティブGPU制御の開始を妨げる可能性があった保護データのパスとアクセス権の問題を修正しました。所有権、アクセス権、復旧の確認は維持されます。
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 # VRAM GPU Desk 1.23
 

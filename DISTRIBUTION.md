@@ -1,13 +1,21 @@
 # Distribution
 
-Current version: **1.25**, Windows x64.
+Current version: **1.26**, Windows x64.
 
-- [EXE installer](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe)
-- [Installer ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+- [EXE installer](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe)
+- [Installer ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 - [SHA-256 index](SHA256SUMS.txt)
 - [Release notes](RELEASE-NOTES.md)
 
 The ZIP contains the same EXE installer, checksum, instructions and license. Java is included. It is an installer bundle; copying the archive does not register the protected Windows control component.
+
+## Control and MSI buzzer in 1.26
+
+The GPU workload ceiling is applied before temperature feedback:0 chooses80% of the captured current limit, clamped to hardware bounds and an existing lower cap; explicit values use watts. Native500ms feedback reduces power and supported graphics clocks during heating. UI telemetry age alone does not recreate the controller; bounded request failures initiate recovery with limiting settings retained. After the20s native heartbeat expires, limits are retained rather than continuously regulated. Unresponsive drivers and electrical PSU transients remain outside any software guarantee.
+
+MSI MPG Ai1300TS offers an explicit one-shot command to suppress the current buzzer. It reuses MSI PSU MUTE through the installed hash-verified MSI Center module. The checkbox clears after an attempt; no permanent mute/unmute or uncertain-outcome retry is claimed. PSU protection configuration is checked before/after.
+
+The sudden-load and communication-loss tests used models/fake drivers. Live installation/readback confirmed460W from575W with the saved73C target; a live heavy-load thermal test and a hardware buzzer command were not performed. New pictures use synthetic values.
 
 ## Overlay in 1.25
 

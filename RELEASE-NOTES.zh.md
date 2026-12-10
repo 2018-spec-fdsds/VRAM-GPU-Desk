@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.26
+
+## 1.26 新增 — 负载功率上限与更快的温度反馈
+
+独立的 GPU 负载功率上限：0 表示 Auto，在连接控制时将当前读取的功率上限的 80% 作为上限，并遵守硬件最小值；原有更低的上限会保留。也可输入瓦数，在下一次连接控制时应用。原生温度反馈每 500 毫秒运行一次，更快降低功率并更早调节频率，恢复则较慢。仅因界面遥测过期，不会重新创建控制器。
+
+界面 RPC 超时为 3 秒，界面宽限期为 4 次检查，原生心跳期限为 20 秒。心跳到期后保留保护上限；这不表示无限期主动控制，也不能保证应对驱动卡死或电源瞬态。
+
+MSI MPG Ai1300TS 提供一次性静音当前警报操作，复用 MSI PSU 的 MUTE 命令。操作后复选框会复位；这不是永久静音，不提供已验证的取消静音，也不会在结果不确定时自动重试。需要已安装且通过固定哈希验证的 MSI Center DLL；硬件保护保持不变。未声称进行实际蜂鸣器测试。
+
+阶跃模拟中 10 秒与 40 秒达到 400 W 的比较仅为模型示例。已安装的 1.26 在真实空闲状态下读回 460 W（原为 575 W），保留 73 °C 目标；这不是负载温控效果证明。第二块 GPU 的控制仍属实验性功能。以下截图为自有合成演示。
+
+![Graphite — 1.26](images/control-1.26-graphite.png)
+
+![System — 1.26](images/control-1.26-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+
 # VRAM GPU Desk 1.25
 
 ## 1.25 新增 — 悬浮窗中的 CPU 与 RAM
@@ -14,7 +32,7 @@ CPU 与 RAM 显示与主面板相同的已验证系统利用率百分比，不�
 
 ![两块 GPU](images/overlay-two-gpus-1.25.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 # VRAM GPU Desk 1.24
 
@@ -22,7 +40,7 @@ CPU 与 RAM 显示与主面板相同的已验证系统利用率百分比，不�
 
 修复受保护数据路径和权限问题：该问题可能导致在最小环境下通过 Windows 任务计划程序启动时，原生 GPU 控制无法启动。所有权、访问权限和恢复检查仍然启用。
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.25-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.25-Installer.zip)
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
 
 # VRAM GPU Desk 1.23
 
