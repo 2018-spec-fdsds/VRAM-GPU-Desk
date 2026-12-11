@@ -29,9 +29,11 @@
 Se mantienen el fondo transparente, el contraste automático del texto claro/oscuro, la escala según la altura de pantalla, las posiciones guardadas, el arrastre y el doble clic para abrir la aplicación. Los ejemplos siguientes usan valores sintéticos de demostración.
 
 
-![Superposición sobre fondo oscuro](images/overlay-cpu-ram-dark.png)
+| Superposición sobre fondo oscuro | Superposición sobre fondo claro |
+| --- | --- |
+| ![Superposición sobre fondo oscuro](images/overlay-cpu-ram-dark.png) | ![Superposición sobre fondo claro](images/overlay-cpu-ram-light.png) |
 
-[Superposición sobre fondo claro](images/overlay-cpu-ram-light.png) · [Dos superposiciones de GPU con un único grupo COMP compartido](images/overlay-two-gpus-1.25.png)
+[Dos superposiciones de GPU con un único grupo COMP compartido](images/overlay-two-gpus-1.25.png)
 
 # VRAM GPU Desk 1.24
 

@@ -70,9 +70,11 @@ Compatibilità: sensori MSI MPG Ai1300TS verificati su hardware reale; lettori q
 
 Restano disponibili sfondo trasparente, contrasto automatico del testo chiaro/scuro, ridimensionamento in base all’altezza dello schermo, posizioni salvate, trascinamento e doppio clic per aprire l’applicazione. Gli esempi seguenti utilizzano valori sintetici dimostrativi.
 
-![Overlay su sfondo scuro](images/overlay-cpu-ram-dark.png)
+| Overlay su sfondo scuro | Overlay su sfondo chiaro |
+| --- | --- |
+| ![Overlay su sfondo scuro](images/overlay-cpu-ram-dark.png) | ![Overlay su sfondo chiaro](images/overlay-cpu-ram-light.png) |
 
-[Overlay su sfondo chiaro](images/overlay-cpu-ram-light.png) · [Due overlay GPU con un solo gruppo COMP condiviso](images/overlay-two-gpus-1.25.png)
+[Due overlay GPU con un solo gruppo COMP condiviso](images/overlay-two-gpus-1.25.png)
 
 ## Novità della 1.24 — avvio del controllo GPU
 

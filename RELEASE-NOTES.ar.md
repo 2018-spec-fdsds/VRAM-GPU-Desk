@@ -26,9 +26,9 @@
 
 تستخدم الصور التالية قيماً تجريبية اصطناعية وليست نتائج اختبار أجهزة فعلية.
 
-![خلفية داكنة](images/overlay-cpu-ram-dark.png)
-
-![خلفية فاتحة](images/overlay-cpu-ram-light.png)
+| خلفية داكنة | خلفية فاتحة |
+| --- | --- |
+| ![خلفية داكنة](images/overlay-cpu-ram-dark.png) | ![خلفية فاتحة](images/overlay-cpu-ram-light.png) |
 
 ![بطاقتا GPU](images/overlay-two-gpus-1.25.png)
 

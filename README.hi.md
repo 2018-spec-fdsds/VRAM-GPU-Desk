@@ -69,9 +69,9 @@ CPU और RAM मुख्य डैशबोर्ड के उन्ही�
 
 नीचे के चित्र कृत्रिम डेमो आँकड़े दिखाते हैं, वास्तविक हार्डवेयर परीक्षण के परिणाम नहीं।
 
-![गहरा पृष्ठभूमि रंग](images/overlay-cpu-ram-dark.png)
-
-![हल्का पृष्ठभूमि रंग](images/overlay-cpu-ram-light.png)
+| गहरा पृष्ठभूमि रंग | हल्का पृष्ठभूमि रंग |
+| --- | --- |
+| ![गहरा पृष्ठभूमि रंग](images/overlay-cpu-ram-dark.png) | ![हल्का पृष्ठभूमि रंग](images/overlay-cpu-ram-light.png) |
 
 ![दो GPU](images/overlay-two-gpus-1.25.png)
 

@@ -69,9 +69,9 @@ CPU và RAM hiển thị phần trăm sử dụng hệ thống từ cùng dữ l
 
 Các hình dưới đây dùng số liệu minh họa tổng hợp, không phải kết quả kiểm thử phần cứng.
 
-![Nền tối](images/overlay-cpu-ram-dark.png)
-
-![Nền sáng](images/overlay-cpu-ram-light.png)
+| Nền tối | Nền sáng |
+| --- | --- |
+| ![Nền tối](images/overlay-cpu-ram-dark.png) | ![Nền sáng](images/overlay-cpu-ram-light.png) |
 
 ![Hai GPU](images/overlay-two-gpus-1.25.png)
 

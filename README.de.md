@@ -70,9 +70,11 @@ Kompatibilität: Sensorabfragen mit MSI MPG Ai1300TS an Hardware geprüft; für 
 
 Transparenter Hintergrund, automatischer Hell-/Dunkel-Textkontrast, Skalierung nach Bildschirmhöhe, gespeicherte Positionen, Verschieben und Doppelklick zum Öffnen der Anwendung bleiben erhalten. Die folgenden Beispiele verwenden synthetische Demonstrationswerte.
 
-![Overlay auf dunklem Hintergrund](images/overlay-cpu-ram-dark.png)
+| Overlay auf dunklem Hintergrund | Overlay auf hellem Hintergrund |
+| --- | --- |
+| ![Overlay auf dunklem Hintergrund](images/overlay-cpu-ram-dark.png) | ![Overlay auf hellem Hintergrund](images/overlay-cpu-ram-light.png) |
 
-[Overlay auf hellem Hintergrund](images/overlay-cpu-ram-light.png) · [Zwei GPU-Overlays mit einer gemeinsamen COMP-Gruppe](images/overlay-two-gpus-1.25.png)
+[Zwei GPU-Overlays mit einer gemeinsamen COMP-Gruppe](images/overlay-two-gpus-1.25.png)
 
 ## Neu in 1.24 — Start der GPU-Steuerung
 

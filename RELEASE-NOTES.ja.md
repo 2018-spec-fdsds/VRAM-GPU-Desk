@@ -26,9 +26,9 @@ CPU と RAM はメイン画面と同じ検証済みのシステム使用率（%�
 
 以下の画像は合成デモ値であり、実機テストの結果ではありません。
 
-![暗い背景](images/overlay-cpu-ram-dark.png)
-
-![明るい背景](images/overlay-cpu-ram-light.png)
+| 暗い背景 | 明るい背景 |
+| --- | --- |
+| ![暗い背景](images/overlay-cpu-ram-dark.png) | ![明るい背景](images/overlay-cpu-ram-light.png) |
 
 ![GPU 二つ](images/overlay-two-gpus-1.25.png)
 

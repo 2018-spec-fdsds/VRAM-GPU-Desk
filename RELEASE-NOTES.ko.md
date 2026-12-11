@@ -26,9 +26,9 @@ CPU와 RAM은 메인 대시보드와 동일하게 검증된 시스템 사용률(
 
 아래 이미지는 합성 데모 값이며 하드웨어 테스트 결과가 아닙니다.
 
-![어두운 배경](images/overlay-cpu-ram-dark.png)
-
-![밝은 배경](images/overlay-cpu-ram-light.png)
+| 어두운 배경 | 밝은 배경 |
+| --- | --- |
+| ![어두운 배경](images/overlay-cpu-ram-dark.png) | ![밝은 배경](images/overlay-cpu-ram-light.png) |
 
 ![GPU 두 개](images/overlay-two-gpus-1.25.png)
 

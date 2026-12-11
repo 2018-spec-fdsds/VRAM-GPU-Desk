@@ -29,9 +29,11 @@
 Le fond transparent, le contraste automatique du texte clair/sombre, la mise à l’échelle selon la hauteur d’écran, les positions enregistrées, le déplacement et le double-clic pour ouvrir l’application sont conservés. Les exemples ci-dessous utilisent des valeurs synthétiques de démonstration.
 
 
-![Surimpression sur fond sombre](images/overlay-cpu-ram-dark.png)
+| Surimpression sur fond sombre | Surimpression sur fond clair |
+| --- | --- |
+| ![Surimpression sur fond sombre](images/overlay-cpu-ram-dark.png) | ![Surimpression sur fond clair](images/overlay-cpu-ram-light.png) |
 
-[Surimpression sur fond clair](images/overlay-cpu-ram-light.png) · [Deux surimpressions GPU et un seul groupe COMP partagé](images/overlay-two-gpus-1.25.png)
+[Deux surimpressions GPU et un seul groupe COMP partagé](images/overlay-two-gpus-1.25.png)
 
 # VRAM GPU Desk 1.24
 

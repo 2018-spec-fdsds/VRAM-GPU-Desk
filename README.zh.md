@@ -69,9 +69,9 @@ CPU 与 RAM 显示与主面板相同的已验证系统利用率百分比，不�
 
 以下图片使用合成演示值，不代表硬件测试结果。
 
-![深色背景](images/overlay-cpu-ram-dark.png)
-
-![浅色背景](images/overlay-cpu-ram-light.png)
+| 深色背景 | 浅色背景 |
+| --- | --- |
+| ![深色背景](images/overlay-cpu-ram-dark.png) | ![浅色背景](images/overlay-cpu-ram-light.png) |
 
 ![两块 GPU](images/overlay-two-gpus-1.25.png)
 

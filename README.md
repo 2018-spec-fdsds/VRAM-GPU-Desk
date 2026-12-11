@@ -70,9 +70,11 @@ Compatibility: MSI MPG Ai1300TS sensor reads verified on hardware; Ai1600TS, sel
 
 Transparent backgrounds, automatic light/dark text contrast, display-height scaling, saved positions, dragging and double-click to open the application are retained. The examples below use synthetic demonstration values.
 
-![Overlay on a dark background](images/overlay-cpu-ram-dark.png)
+| Overlay on a dark background | Overlay on a light background |
+| --- | --- |
+| ![Overlay on a dark background](images/overlay-cpu-ram-dark.png) | ![Overlay on a light background](images/overlay-cpu-ram-light.png) |
 
-[Overlay on a light background](images/overlay-cpu-ram-light.png) · [Two GPU overlays with one shared COMP group](images/overlay-two-gpus-1.25.png)
+[Two GPU overlays with one shared COMP group](images/overlay-two-gpus-1.25.png)
 
 ## New in 1.24 — GPU control startup
 
