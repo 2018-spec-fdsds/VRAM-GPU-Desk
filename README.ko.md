@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.26
+# VRAM GPU Desk 1.27
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **과열 비상 모드.** 선택 사항인 이 모드는 과열이 감지되면 GPU 부하가 높은 앱을 강제로 종료하여 부하를 줄일 수 있습니다. 앱을 시작할 때마다 꺼져 있으며, 강제 종료 시 저장하지 않은 작업이 손실될 수 있습니다.
 
 ## 주요 기능
+
+- Ctrl / Shift로 여러 프로세스를 선택하고 오른쪽 클릭 메뉴에서 강제 해제하며, 선택한 각 인스턴스의 결과를 표시합니다.
 
 - 독립 GPU 부하 전력 상한(0 = Auto), 500ms 온도 피드백, MSI MPG Ai1300TS 현재 경보의 일회성 음소거.
 
@@ -33,7 +35,7 @@
 - 독립 설정을 갖춘 NVIDIA 패널 두 개; 두 번째 GPU 제어는 실험 기능입니다.
 - 제어 손실 경고와 수동 재시도; 새 설정은 복구가 켜지며 명시적으로 저장한 끄기는 유지됩니다.
 
-[Windows 설치 프로그램 다운로드](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [설치 프로그램 ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+[Windows 설치 프로그램 다운로드](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [설치 프로그램 ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
 
 
 **RAM, CPU 및 선택적 스마트/AI 전원 모니터링**
@@ -46,6 +48,20 @@
 
 ![VRAM GPU Desk — 그래파이트 테마](images/dashboard-graphite.png)
 
+
+## 1.27의 새로운 기능 — 컨텍스트 메뉴에서 선택한 프로세스 종료
+
+**Ctrl / Shift**로 한 행 또는 여러 행을 선택한 후 마우스 오른쪽 버튼을 눌러 **메모리 강제 해제**를 선택합니다. 확인 대화상자 없이 즉시 일괄 실행됩니다. **강제 종료하면 저장하지 않은 작업이 손실될 수 있습니다.**
+
+앱은 선택한 정확한 프로세스 식별 정보를 기준으로 강제 종료됩니다. 지원되는 전용 서비스는 Windows 서비스 제어로 중지되며 원래 프로세스가 종료되어야 완료로 처리됩니다. 보호된 시스템 프로세스와 공유 서비스 호스트는 제외됩니다. 같은 프로세스가 여러 GPU 행에 나타나도 한 번만 처리하며 식별 정보가 바뀌거나 사라진 항목은 건너뜁니다. Windows와 드라이버가 프로세스 종료 후 VRAM을 해제할 수 있습니다.
+
+표 아래의 기존 작업 버튼 네 개를 제거했습니다. 사용자 지정 원클릭 빠른 버튼은 유지됩니다. 컨텍스트 메뉴에서 일괄 결과 요약과 행별 결과를 볼 수 있습니다.
+
+합성 데모: Graphite 및 System 테마의 다중 선택과 컨텍스트 메뉴 작업.
+
+![Graphite — 1.27](images/process-release-1.27-graphite.png)
+
+[System — 1.27](images/process-release-1.27-system.png)
 
 ## 1.26의 새로운 기능 — 부하 전력 상한과 빠른 온도 피드백
 

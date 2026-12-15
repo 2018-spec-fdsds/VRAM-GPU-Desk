@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.26
+# VRAM GPU Desk 1.27
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Chế độ khẩn cấp khi quá nhiệt.** Một chế độ tùy chọn có thể buộc đóng ứng dụng tải nặng GPU để giảm tải. Chế độ này TẮT ở mỗi lần mở; việc buộc đóng có thể làm mất công việc chưa lưu.
 
 ## Tính năng chính
+
+- Chọn một hoặc nhiều hàng bằng Ctrl/Shift rồi nhấp chuột phải để buộc giải phóng khỏi bộ nhớ ngay; bỏ bốn nút thao tác cũ bên dưới bảng.
 
 - Giới hạn công suất tải GPU độc lập (0 = Auto), phản hồi nhiệt mỗi 500 ms và tắt tiếng cảnh báo hiện tại của MSI MPG Ai1300TS một lần.
 
@@ -33,7 +35,7 @@
 - Hai bảng NVIDIA với thiết lập độc lập; điều khiển GPU thứ hai là tính năng thử nghiệm.
 - Cảnh báo mất điều khiển và thử lại thủ công; khôi phục BẬT cho cài đặt mới, giữ lựa chọn TẮT đã lưu.
 
-Phiên bản **1.24** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Phiên bản **1.27** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
 
 
 **RAM, CPU và giám sát nguồn thông minh/AI tùy chọn**
@@ -46,6 +48,20 @@ Tương thích: cảm biến MSI MPG Ai1300TS đã được xác minh trên ph�
 
 ![VRAM GPU Desk — giao diện graphite](images/dashboard-graphite.png)
 
+
+## Mới trong 1.27 — giải phóng nhiều tiến trình qua menu ngữ cảnh
+
+**Nhiều hàng, một thao tác.** Chọn một hoặc nhiều hàng bằng Ctrl/Shift rồi nhấp chuột phải và chọn “Buộc giải phóng khỏi bộ nhớ”. Thao tác bắt đầu ngay, không yêu cầu xác nhận. Công việc chưa lưu có thể bị mất.
+
+**Đúng phiên bản tiến trình và dịch vụ được hỗ trợ.** Ứng dụng kết thúc đúng các phiên bản tiến trình đã chọn. Dịch vụ được hỗ trợ có tiến trình riêng được dừng qua trình quản lý dịch vụ Windows; chỉ xác nhận thành công sau khi phiên bản tiến trình ban đầu đã thoát. Tiến trình hệ thống được bảo vệ và tiến trình chủ dùng chung của dịch vụ vẫn được bảo vệ. Windows và trình điều khiển có thể giải phóng VRAM sau đó, nên số liệu bộ nhớ có thể chưa giảm ngay.
+
+**Bảng gọn hơn và kết quả rõ ràng.** Bỏ bốn nút thao tác cũ bên dưới bảng; giữ nguyên các nút nhanh có thể cấu hình. Vùng chọn được giữ khi làm mới nếu vẫn còn đúng các phiên bản tiến trình đó. Bộ đếm và chi tiết từng hàng cho biết thao tác nào thành công.
+
+Minh họa giao diện với dữ liệu tổng hợp; không kết thúc tiến trình thật để tạo những hình này.
+
+![Graphite: menu ngữ cảnh](images/process-release-1.27-graphite.png)
+
+[System: menu ngữ cảnh](images/process-release-1.27-system.png)
 
 ## Mới trong 1.26 — giới hạn công suất tải và phản hồi nhiệt nhanh hơn
 

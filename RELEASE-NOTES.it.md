@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.27
+
+## Novità della versione 1.27 — liberare più processi dal menu contestuale
+
+**Più righe, una sola azione.** Selezionare una o più righe con Ctrl/Shift e scegliere «Forza scaricamento dalla memoria» con il clic destro. L’azione inizia subito, senza conferma. Il lavoro non salvato può andare perso.
+
+**Istanze esatte e servizi supportati.** Vengono terminate le istanze di processo selezionate. I servizi supportati con processo dedicato vengono arrestati tramite il gestore servizi di Windows; il successo viene confermato solo dopo la fine dell’istanza originale. I processi di sistema protetti e gli host di servizi condivisi restano protetti. Windows e il driver possono liberare la VRAM successivamente: il valore visualizzato può non diminuire subito.
+
+**Tabella più compatta e risultati visibili.** Rimossi i quattro vecchi pulsanti sotto la tabella; i pulsanti rapidi configurabili restano disponibili. La selezione sopravvive all’aggiornamento se esistono ancora le stesse istanze. Un contatore e i dettagli per riga mostrano le operazioni riuscite.
+
+Dimostrazione con dati sintetici; nessun processo reale è stato terminato per queste immagini.
+
+![Graphite: menu contestuale](images/process-release-1.27-graphite.png)
+
+[System: menu contestuale](images/process-release-1.27-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+
 # VRAM GPU Desk 1.26
 
 ## Novità della versione 1.26 — limite di potenza e controllo termico più stabile
@@ -10,7 +28,7 @@
 
 **Limiti della verifica.** In una risposta a gradino simulata, il modello raggiungeva un minimo di 400 W dopo 10 secondi anziché 40; è un esempio di modello, non una misura su GPU sotto carico. Nella versione 1.26 installata e a riposo, la rilettura ha confermato un limite di 460 W da un limite acquisito di 575 W, mantenendo l’obiettivo salvato di 73 °C. Questo conferma impostazione e rilettura, non l’efficacia del raffreddamento sotto carico reale. Le immagini dell’interfaccia seguenti usano valori sintetici dimostrativi.
 
-[EXE Windows x64](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP del programma di installazione](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+EXE Windows x64 (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP del programma di installazione (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 ![Controlli Graphite](images/control-1.26-graphite.png)
 

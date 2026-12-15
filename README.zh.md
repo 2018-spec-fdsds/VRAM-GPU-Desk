@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.26
+# VRAM GPU Desk 1.27
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **过热应急模式。** 可选模式可在检测到过热时强制关闭高 GPU 负载应用，以降低负载。每次启动时均为关闭状态；强制关闭可能导致未保存的数据丢失。
 
 ## 主要功能
+
+- 使用 Ctrl / Shift 多选进程，从右键菜单强制释放内存，并显示每个选定实例的结果。
 
 - 独立 GPU 负载功率上限（0 = Auto）、500 毫秒温度反馈，以及 MSI MPG Ai1300TS 当前警报的一次性静音。
 
@@ -33,7 +35,7 @@
 - 两个独立设置的 NVIDIA 面板；第二块 GPU 的控制功能为实验性功能。
 - 控制丢失警告与手动重试；新设置默认开启恢复，保留已明确保存的关闭选择。
 
-[下载 Windows 安装程序](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [安装程序 ZIP 包](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+[下载 Windows 安装程序](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [安装程序 ZIP 包](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
 
 
 **RAM、CPU 与可选智能/AI 电源监测**
@@ -46,6 +48,20 @@
 
 ![VRAM GPU Desk — 石墨深色主题](images/dashboard-graphite.png)
 
+
+## 1.27 新增 — 从右键菜单释放选定进程的内存
+
+使用 **Ctrl / Shift** 选择一行或多行，然后右键选择 **强制释放内存**。批量操作立即开始，不显示确认对话框。**强制关闭可能导致未保存的工作丢失。**
+
+应用根据所选的精确进程身份被强制终止。支持的独立服务通过 Windows 服务控制停止，只有确认原进程退出后才报告完成。受保护的系统进程及共享服务宿主不在操作范围内。同一进程在多个 GPU 上的重复行只处理一次；身份已变更或已消失的项目会跳过。进程退出后，Windows 和驱动程序可能仍需时间释放 VRAM。
+
+移除了表格下方原有的四个操作按钮；可配置的一键快捷按钮继续保留。右键菜单可查看批量摘要及每行结果。
+
+合成演示：Graphite 与 System 主题中的多选及右键菜单操作。
+
+![Graphite — 1.27](images/process-release-1.27-graphite.png)
+
+[System — 1.27](images/process-release-1.27-system.png)
 
 ## 1.26 新增 — 负载功率上限与更快的温度反馈
 

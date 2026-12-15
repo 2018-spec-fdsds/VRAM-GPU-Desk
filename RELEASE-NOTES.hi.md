@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.27
+
+## 1.27 में नया — संदर्भ मेन्यू से चुनी प्रक्रियाओं की मेमोरी खाली करें
+
+**Ctrl / Shift** से एक या कई पंक्तियाँ चुनें, फिर दायाँ क्लिक करके **मेमोरी बलपूर्वक खाली करें** चुनें। बैच बिना पुष्टि संवाद के तुरंत शुरू होता है। **बलपूर्वक बंद करने से बिना सहेजा काम खो सकता है।**
+
+ऐप को चुनी गई सटीक प्रक्रिया पहचान के आधार पर बलपूर्वक समाप्त किया जाता है। समर्थित समर्पित सेवाएँ Windows सेवा नियंत्रण से रोकी जाती हैं और मूल प्रक्रिया के समाप्त होने पर ही कार्रवाई पूरी मानी जाती है। सुरक्षित सिस्टम प्रक्रियाएँ और साझा सेवा होस्ट बाहर रहते हैं। कई GPU में दिखने वाली एक ही प्रक्रिया पर एक बार कार्रवाई होती है; बदली या गायब पहचान छोड़ दी जाती है। प्रक्रिया समाप्त होने के बाद Windows और ड्राइवर को VRAM खाली करने में समय लग सकता है।
+
+तालिका के नीचे पुराने चार कार्रवाई बटन हटाए गए हैं; अनुकूलन योग्य एक-क्लिक क्विक बटन बने रहते हैं। संदर्भ मेन्यू से बैच सारांश और हर पंक्ति का परिणाम देखा जा सकता है।
+
+कृत्रिम डेमो: Graphite और System थीम में बहु-चयन और संदर्भ मेन्यू कार्रवाई।
+
+![Graphite — 1.27](images/process-release-1.27-graphite.png)
+
+[System — 1.27](images/process-release-1.27-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+
 # VRAM GPU Desk 1.26
 
 ## 1.26 में नया — लोड पावर सीमा और तेज़ तापमान प्रतिक्रिया
@@ -14,7 +32,7 @@ MSI MPG Ai1300TS के वर्तमान अलार्म को एक �
 
 ![System — 1.26](images/control-1.26-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.25
 
@@ -32,7 +50,7 @@ CPU और RAM मुख्य डैशबोर्ड के उन्ही�
 
 ![दो GPU](images/overlay-two-gpus-1.25.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.24
 
@@ -40,7 +58,7 @@ CPU और RAM मुख्य डैशबोर्ड के उन्ही�
 
 सुरक्षित डेटा पथ और अनुमतियों की वह समस्या ठीक की गई जो न्यूनतम वातावरण में Windows टास्क शेड्यूलर से शुरू करने पर मूल GPU नियंत्रण को आरंभ होने से रोक सकती थी। स्वामित्व, पहुँच और पुनर्प्राप्ति की जाँच चालू रहती है।
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.23
 

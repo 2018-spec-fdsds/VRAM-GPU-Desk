@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.26
+# VRAM GPU Desk 1.27
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Emergency mode for overheating.** An optional mode can force-close GPU-intensive applications to reduce load when overheating is detected. It is OFF at every launch; forced closure can lose unsaved work.
 
 ## Key features
+
+- Multi-select processes with Ctrl / Shift and force-release them from the right-click menu, with a result for each selected instance.
 
 - Independent GPU workload power ceiling, faster native temperature feedback, and an explicit one-shot command to mute the current MSI MPG Ai1300TS alarm.
 
@@ -33,7 +35,7 @@
 - Two NVIDIA GPU panels with independent settings; second GPU control is experimental.
 - Control-loss warning and manual retry; forced recovery is ON for new settings, with saved OFF choices preserved.
 
-Version **1.26** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Version **1.27** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
 
 
 **RAM, CPU and optional smart/AI PSU monitoring**
@@ -45,6 +47,20 @@ Version **1.26** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.26-Se
 Compatibility: MSI MPG Ai1300TS sensor reads verified on hardware; Ai1600TS, selected Corsair HXi/RMi and Thermaltake DPS G/iRGB PLUS have qualified readers, with physical validation still pending for those models.
 
 ![VRAM GPU Desk — graphite theme](images/dashboard-graphite.png)
+
+## New in 1.27 — release selected processes from the context menu
+
+Select one or several rows with **Ctrl / Shift**, then right-click and choose **Force-unload selected from memory**. The batch starts immediately, without a confirmation dialog. **Forced closure can lose unsaved work.**
+
+Applications are force-terminated by their exact process identity. Supported dedicated services are stopped through Windows service control, and completion requires the original process to exit. Protected system processes and shared service hosts are excluded. Rows belonging to the same process on multiple GPUs are handled once; changed or missing identities are skipped. Windows and the driver may release VRAM after process exit.
+
+The four old action buttons below the table have been removed; configurable one-click quick buttons remain. A batch summary and per-row results are available from the context menu.
+
+Synthetic demonstration: multi-selection and the context-menu action in Graphite and System themes.
+
+![Graphite — 1.27](images/process-release-1.27-graphite.png)
+
+[System — 1.27](images/process-release-1.27-system.png)
 
 ## New in 1.26 — workload power ceiling and steadier temperature control
 

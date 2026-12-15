@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.27
+
+## Novedades de 1.27 — liberar varios procesos desde el menú contextual
+
+**Varias filas, una acción.** Seleccione una o varias filas con Ctrl/Shift y elija «Forzar descarga de la memoria» con el botón derecho. La acción comienza inmediatamente, sin confirmación. Puede perderse el trabajo no guardado.
+
+**Instancias exactas y servicios compatibles.** Se finalizan las instancias de proceso seleccionadas. Los servicios compatibles con proceso propio se detienen mediante el administrador de servicios de Windows; el éxito solo se confirma cuando termina la instancia original. Los procesos protegidos del sistema y los hosts de servicios compartidos permanecen protegidos. Windows y el controlador pueden liberar la VRAM después, por lo que la cifra no tiene que bajar al instante.
+
+**Tabla más compacta y resultados claros.** Se eliminan los cuatro botones de acción anteriores bajo la tabla; los botones rápidos configurables se conservan. La selección se mantiene al actualizar mientras sigan existiendo las mismas instancias. Un contador y los detalles por fila muestran qué acciones han tenido éxito.
+
+Demostración con datos sintéticos; no se finalizaron procesos reales para estas imágenes.
+
+![Graphite: menú contextual](images/process-release-1.27-graphite.png)
+
+[System: menú contextual](images/process-release-1.27-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+
 # VRAM GPU Desk 1.26
 
 ## Novedades de 1.26 — límite de potencia y control de temperatura más estable
@@ -10,7 +28,7 @@
 
 **Alcance de las pruebas.** En una respuesta escalonada simulada, el modelo alcanzó un mínimo de 400 W a los 10 segundos en vez de 40; es un ejemplo de modelo, no una medición de GPU bajo carga. En la versión 1.26 instalada y en reposo, la lectura confirmó un límite de 460 W a partir del límite capturado de 575 W, conservando el objetivo guardado de 73 °C. Esto confirma la configuración y su lectura, no la eficacia de refrigeración bajo carga real. Las imágenes de interfaz siguientes usan valores sintéticos de demostración.
 
-[EXE para Windows x64](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP del instalador](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+EXE para Windows x64 (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP del instalador (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 ![Controles de Graphite](images/control-1.26-graphite.png)
 

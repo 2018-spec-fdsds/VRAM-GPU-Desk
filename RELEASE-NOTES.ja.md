@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.27
+
+## 1.27 の新機能 — 右クリックメニューから選択したプロセスを終了
+
+**Ctrl / Shift** で1行または複数行を選択し、右クリックして **メモリを強制解放** を選びます。確認ダイアログなしですぐに処理を開始します。**強制終了により未保存の作業が失われる場合があります。**
+
+アプリは選択した正確なプロセス識別情報に基づいて強制終了します。対応する専用サービスは Windows のサービス制御で停止し、元のプロセスの終了を確認してから完了とします。保護されたシステムプロセスと共有サービスホストは対象外です。同じプロセスが複数の GPU に表示されても処理は1回のみで、識別情報が変化した行や消えた行はスキップします。VRAM の実際の解放は、プロセス終了後に Windows とドライバー側で行われる場合があります。
+
+表の下にあった4個の操作ボタンを削除しました。設定可能なワンクリックのクイックボタンは残ります。処理の要約と行ごとの結果は右クリックメニューで確認できます。
+
+合成デモ：Graphite と System テーマでの複数行選択と右クリックメニュー操作。
+
+![Graphite — 1.27](images/process-release-1.27-graphite.png)
+
+[System — 1.27](images/process-release-1.27-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+
 # VRAM GPU Desk 1.26
 
 ## 1.26 の新機能 — 負荷時の電力上限と高速な温度フィードバック
@@ -14,7 +32,7 @@ MSI MPG Ai1300TS の現在の警報を一度だけ消音する操作は、MSI PS
 
 ![System — 1.26](images/control-1.26-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.25
 
@@ -32,7 +50,7 @@ CPU と RAM はメイン画面と同じ検証済みのシステム使用率（%�
 
 ![GPU 二つ](images/overlay-two-gpus-1.25.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.24
 
@@ -40,7 +58,7 @@ CPU と RAM はメイン画面と同じ検証済みのシステム使用率（%�
 
 最小限の環境でWindowsタスクスケジューラから起動した際に、ネイティブGPU制御の開始を妨げる可能性があった保護データのパスとアクセス権の問題を修正しました。所有権、アクセス権、復旧の確認は維持されます。
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.23
 

@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.26
+# VRAM GPU Desk 1.27
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **過熱時の緊急モード。** 任意のモードを有効にすると、過熱の検出時に GPU 負荷の高いアプリを強制終了し、負荷を下げることができます。起動のたびに無効になり、強制終了により未保存の作業が失われる場合があります。
 
 ## 主な機能
+
+- Ctrl / Shift で複数のプロセスを選び、右クリックメニューから強制解放。選択した各インスタンスの結果を表示します。
 
 - 独立した GPU 負荷電力上限（0 = Auto）、500 ミリ秒の温度フィードバック、MSI MPG Ai1300TS の現在の警報の一度限りの消音。
 
@@ -33,7 +35,7 @@
 - 独立設定を持つ2つの NVIDIA パネル。2基目の GPU 制御は実験的機能です。
 - 制御喪失の警告と手動再試行。新しい設定では復旧が有効になり、明示的に保存した無効設定は維持されます。
 
-[Windows インストーラー](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [インストーラー ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+[Windows インストーラー](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [インストーラー ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
 
 
 **RAM、CPU、任意のスマート/AI電源監視**
@@ -46,6 +48,20 @@
 
 ![VRAM GPU Desk — グラファイトテーマ](images/dashboard-graphite.png)
 
+
+## 1.27 の新機能 — 右クリックメニューから選択したプロセスを終了
+
+**Ctrl / Shift** で1行または複数行を選択し、右クリックして **メモリを強制解放** を選びます。確認ダイアログなしですぐに処理を開始します。**強制終了により未保存の作業が失われる場合があります。**
+
+アプリは選択した正確なプロセス識別情報に基づいて強制終了します。対応する専用サービスは Windows のサービス制御で停止し、元のプロセスの終了を確認してから完了とします。保護されたシステムプロセスと共有サービスホストは対象外です。同じプロセスが複数の GPU に表示されても処理は1回のみで、識別情報が変化した行や消えた行はスキップします。VRAM の実際の解放は、プロセス終了後に Windows とドライバー側で行われる場合があります。
+
+表の下にあった4個の操作ボタンを削除しました。設定可能なワンクリックのクイックボタンは残ります。処理の要約と行ごとの結果は右クリックメニューで確認できます。
+
+合成デモ：Graphite と System テーマでの複数行選択と右クリックメニュー操作。
+
+![Graphite — 1.27](images/process-release-1.27-graphite.png)
+
+[System — 1.27](images/process-release-1.27-system.png)
 
 ## 1.26 の新機能 — 負荷時の電力上限と高速な温度フィードバック
 

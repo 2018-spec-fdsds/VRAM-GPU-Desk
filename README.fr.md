@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.26
+# VRAM GPU Desk 1.27
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Mode d’urgence en cas de surchauffe.** Un mode facultatif peut forcer la fermeture d’applications sollicitant fortement le GPU pour réduire la charge. Il est DÉSACTIVÉ à chaque lancement ; la fermeture forcée peut faire perdre du travail non enregistré.
 
 ## Fonctionnalités principales
+
+- Sélectionnez une ou plusieurs lignes avec Ctrl/Shift et forcez leur libération de la mémoire par clic droit ; les quatre anciens boutons sous le tableau sont retirés.
 
 - Plafond indépendant de puissance GPU, retour thermique natif plus rapide et commande explicite unique pour couper l’alarme actuelle du MSI MPG Ai1300TS.
 
@@ -33,7 +35,7 @@
 - Deux panneaux NVIDIA avec des réglages indépendants ; le contrôle du second GPU est expérimental.
 - Avertissement de perte de contrôle et nouvelle tentative manuelle ; récupération ACTIVÉE pour les nouveaux réglages, arrêt enregistré respecté.
 
-Version **1.26** · [Installation Windows](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Version **1.27** · [Installation Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
 
 
 **RAM, CPU et surveillance facultative des alimentations intelligentes/AI**
@@ -45,6 +47,20 @@ Version **1.26** · [Installation Windows](downloads/VRAM-GPU-Desk-1.26-Setup-x6
 Compatibilité : capteurs MSI MPG Ai1300TS vérifiés sur matériel réel ; lecteurs qualifiés pour Ai1600TS et certains Corsair HXi/RMi et Thermaltake DPS G/iRGB PLUS, dont la validation matérielle reste à faire.
 
 ![VRAM GPU Desk — thème graphite](images/dashboard-graphite.png)
+
+## Nouveautés de la version 1.27 — libérer plusieurs processus par le menu contextuel
+
+**Plusieurs lignes, une action.** Sélectionnez une ou plusieurs lignes avec Ctrl/Shift, puis choisissez « Libérer de force la mémoire » par clic droit. L’action démarre immédiatement, sans confirmation. Le travail non enregistré peut être perdu.
+
+**Instances exactes et services pris en charge.** Les instances de processus sélectionnées sont terminées. Les services pris en charge disposant de leur propre processus sont arrêtés par le gestionnaire de services Windows ; la réussite n’est confirmée qu’après la fin de l’instance d’origine. Les processus système protégés et les hôtes de services partagés restent protégés. Windows et le pilote peuvent libérer la VRAM ultérieurement : la valeur affichée ne baisse donc pas forcément aussitôt.
+
+**Tableau plus compact et résultats visibles.** Les quatre anciens boutons sous le tableau sont retirés ; les boutons rapides configurables sont conservés. La sélection persiste après une actualisation si les mêmes instances sont encore présentes. Un compteur et les détails par ligne indiquent les actions réussies.
+
+Démonstration avec des données synthétiques ; aucun processus réel n’a été terminé pour ces images.
+
+![Graphite : menu contextuel](images/process-release-1.27-graphite.png)
+
+[System : menu contextuel](images/process-release-1.27-system.png)
 
 ## Nouveautés de la version 1.26 — plafond de puissance et contrôle thermique plus stable
 

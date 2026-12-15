@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.27
+
+## 1.27의 새로운 기능 — 컨텍스트 메뉴에서 선택한 프로세스 종료
+
+**Ctrl / Shift**로 한 행 또는 여러 행을 선택한 후 마우스 오른쪽 버튼을 눌러 **메모리 강제 해제**를 선택합니다. 확인 대화상자 없이 즉시 일괄 실행됩니다. **강제 종료하면 저장하지 않은 작업이 손실될 수 있습니다.**
+
+앱은 선택한 정확한 프로세스 식별 정보를 기준으로 강제 종료됩니다. 지원되는 전용 서비스는 Windows 서비스 제어로 중지되며 원래 프로세스가 종료되어야 완료로 처리됩니다. 보호된 시스템 프로세스와 공유 서비스 호스트는 제외됩니다. 같은 프로세스가 여러 GPU 행에 나타나도 한 번만 처리하며 식별 정보가 바뀌거나 사라진 항목은 건너뜁니다. Windows와 드라이버가 프로세스 종료 후 VRAM을 해제할 수 있습니다.
+
+표 아래의 기존 작업 버튼 네 개를 제거했습니다. 사용자 지정 원클릭 빠른 버튼은 유지됩니다. 컨텍스트 메뉴에서 일괄 결과 요약과 행별 결과를 볼 수 있습니다.
+
+합성 데모: Graphite 및 System 테마의 다중 선택과 컨텍스트 메뉴 작업.
+
+![Graphite — 1.27](images/process-release-1.27-graphite.png)
+
+[System — 1.27](images/process-release-1.27-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+
 # VRAM GPU Desk 1.26
 
 ## 1.26의 새로운 기능 — 부하 전력 상한과 빠른 온도 피드백
@@ -14,7 +32,7 @@ MSI MPG Ai1300TS의 현재 경보를 한 번만 음소거하는 기능은 MSI PS
 
 ![System — 1.26](images/control-1.26-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.25
 
@@ -32,7 +50,7 @@ CPU와 RAM은 메인 대시보드와 동일하게 검증된 시스템 사용률(
 
 ![GPU 두 개](images/overlay-two-gpus-1.25.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.24
 
@@ -40,7 +58,7 @@ CPU와 RAM은 메인 대시보드와 동일하게 검증된 시스템 사용률(
 
 최소 환경의 Windows 작업 스케줄러에서 실행할 때 네이티브 GPU 제어 시작을 막을 수 있던 보호된 데이터 경로 및 권한 문제를 수정했습니다. 소유권, 접근 권한 및 복구 검사는 유지됩니다.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.23
 

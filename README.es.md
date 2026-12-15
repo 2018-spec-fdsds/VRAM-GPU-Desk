@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.26
+# VRAM GPU Desk 1.27
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Modo de emergencia ante sobrecalentamiento.** Un modo opcional puede forzar el cierre de aplicaciones con alta carga de GPU para reducir la carga. Está DESACTIVADO en cada inicio; el cierre forzado puede causar pérdida de trabajo sin guardar.
 
 ## Funciones principales
+
+- Seleccione una o varias filas con Ctrl/Shift y fuerce su descarga de la memoria con el botón derecho; se eliminan los cuatro botones de acción anteriores bajo la tabla.
 
 - Límite independiente de potencia de carga de GPU, respuesta térmica nativa más rápida y una orden explícita de una sola ejecución para silenciar la alarma actual del MSI MPG Ai1300TS.
 
@@ -33,7 +35,7 @@
 - Dos paneles NVIDIA con ajustes independientes; el control de la segunda GPU es experimental.
 - Aviso de pérdida de control y reintento manual; recuperación ACTIVADA para ajustes nuevos, respetando la desactivación guardada.
 
-Versión **1.20.1** · [Instalador Windows](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP del instalador](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Versión **1.27** · [Instalador Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP del instalador](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
 
 
 **RAM, CPU y supervisión opcional de fuentes inteligentes/AI**
@@ -45,6 +47,20 @@ Versión **1.20.1** · [Instalador Windows](downloads/VRAM-GPU-Desk-1.26-Setup-x
 Compatibilidad: lectura de sensores MSI MPG Ai1300TS verificada en hardware; Ai1600TS y algunos Corsair HXi/RMi y Thermaltake DPS G/iRGB PLUS disponen de lectores cualificados, aún sin validación física.
 
 ![VRAM GPU Desk — tema grafito](images/dashboard-graphite.png)
+
+## Novedades de 1.27 — liberar varios procesos desde el menú contextual
+
+**Varias filas, una acción.** Seleccione una o varias filas con Ctrl/Shift y elija «Forzar descarga de la memoria» con el botón derecho. La acción comienza inmediatamente, sin confirmación. Puede perderse el trabajo no guardado.
+
+**Instancias exactas y servicios compatibles.** Se finalizan las instancias de proceso seleccionadas. Los servicios compatibles con proceso propio se detienen mediante el administrador de servicios de Windows; el éxito solo se confirma cuando termina la instancia original. Los procesos protegidos del sistema y los hosts de servicios compartidos permanecen protegidos. Windows y el controlador pueden liberar la VRAM después, por lo que la cifra no tiene que bajar al instante.
+
+**Tabla más compacta y resultados claros.** Se eliminan los cuatro botones de acción anteriores bajo la tabla; los botones rápidos configurables se conservan. La selección se mantiene al actualizar mientras sigan existiendo las mismas instancias. Un contador y los detalles por fila muestran qué acciones han tenido éxito.
+
+Demostración con datos sintéticos; no se finalizaron procesos reales para estas imágenes.
+
+![Graphite: menú contextual](images/process-release-1.27-graphite.png)
+
+[System: menú contextual](images/process-release-1.27-system.png)
 
 ## Novedades de 1.26 — límite de potencia y control de temperatura más estable
 

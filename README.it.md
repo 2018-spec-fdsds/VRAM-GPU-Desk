@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.26
+# VRAM GPU Desk 1.27
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Modalità di emergenza per surriscaldamento.** Una modalità facoltativa può forzare la chiusura di applicazioni che caricano molto la GPU per ridurne il carico. È DISATTIVATA a ogni avvio; la chiusura forzata può causare la perdita del lavoro non salvato.
 
 ## Funzionalità principali
+
+- Selezionare una o più righe con Ctrl/Shift e forzarne lo scaricamento dalla memoria con il clic destro; rimossi i quattro vecchi pulsanti sotto la tabella.
 
 - Limite indipendente della potenza di carico GPU, risposta termica nativa più rapida e comando esplicito singolo per silenziare l’allarme attuale di MSI MPG Ai1300TS.
 
@@ -33,7 +35,7 @@
 - Due pannelli NVIDIA con impostazioni indipendenti; il controllo della seconda GPU è sperimentale.
 - Avviso di perdita del controllo e nuovo tentativo manuale; ripristino ATTIVO per le nuove impostazioni, disattivazione salvata rispettata.
 
-Versione **1.20.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Versione **1.27** · [Installer Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
 
 
 **RAM, CPU e monitoraggio opzionale di alimentatori intelligenti/AI**
@@ -45,6 +47,20 @@ Versione **1.20.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.26-Setup-x6
 Compatibilità: sensori MSI MPG Ai1300TS verificati su hardware reale; lettori qualificati per Ai1600TS e alcuni Corsair HXi/RMi e Thermaltake DPS G/iRGB PLUS, con verifica fisica ancora da effettuare.
 
 ![VRAM GPU Desk — tema grafite](images/dashboard-graphite.png)
+
+## Novità della versione 1.27 — liberare più processi dal menu contestuale
+
+**Più righe, una sola azione.** Selezionare una o più righe con Ctrl/Shift e scegliere «Forza scaricamento dalla memoria» con il clic destro. L’azione inizia subito, senza conferma. Il lavoro non salvato può andare perso.
+
+**Istanze esatte e servizi supportati.** Vengono terminate le istanze di processo selezionate. I servizi supportati con processo dedicato vengono arrestati tramite il gestore servizi di Windows; il successo viene confermato solo dopo la fine dell’istanza originale. I processi di sistema protetti e gli host di servizi condivisi restano protetti. Windows e il driver possono liberare la VRAM successivamente: il valore visualizzato può non diminuire subito.
+
+**Tabella più compatta e risultati visibili.** Rimossi i quattro vecchi pulsanti sotto la tabella; i pulsanti rapidi configurabili restano disponibili. La selezione sopravvive all’aggiornamento se esistono ancora le stesse istanze. Un contatore e i dettagli per riga mostrano le operazioni riuscite.
+
+Dimostrazione con dati sintetici; nessun processo reale è stato terminato per queste immagini.
+
+![Graphite: menu contestuale](images/process-release-1.27-graphite.png)
+
+[System: menu contestuale](images/process-release-1.27-system.png)
 
 ## Novità della versione 1.26 — limite di potenza e controllo termico più stabile
 

@@ -1,13 +1,19 @@
 # Distribution
 
-Current version: **1.26**, Windows x64.
+Current version: **1.27**, Windows x64.
 
-- [EXE installer](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe)
-- [Installer ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+- [EXE installer](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe)
+- [Installer ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
 - [SHA-256 index](SHA256SUMS.txt)
 - [Release notes](RELEASE-NOTES.md)
 
 The ZIP contains the same EXE installer, checksum, instructions and license. Java is included. It is an installer bundle; copying the archive does not register the protected Windows control component.
+
+## Process actions in 1.27
+
+Select one or several rows with Ctrl/Shift, then right-click **Force-unload selected from memory**. The action starts without confirmation and may lose unsaved work. Exact process identity is checked again against one fresh snapshot; repeated rows for the same process on multiple GPUs are handled once. Supported dedicated services use Windows Service Control Manager; protected processes, shared service hosts and changed identities are skipped. Success requires the original process to exit and, for services, SCM Stopped. Driver-managed VRAM release may take additional time.
+
+The four previous action buttons below the table are removed; configurable quick buttons remain. Results remain visible below the table, with per-row details available in the context menu. Descriptions are available in 12 languages, English first. Dashboard examples use synthetic data.
 
 ## Control and MSI buzzer in 1.26
 

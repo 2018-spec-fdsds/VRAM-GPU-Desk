@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.26
+# VRAM GPU Desk 1.27
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Notfallmodus bei Überhitzung.** Ein optionaler Modus kann GPU-intensive Anwendungen zwangsweise schließen, um die Last zu senken. Er ist bei jedem Start AUS; das erzwungene Schließen kann zum Verlust ungespeicherter Arbeit führen.
 
 ## Wichtigste Funktionen
+
+- Eine oder mehrere Zeilen mit Ctrl/Shift auswählen und per Rechtsklick sofort zwangsweise aus dem Speicher entfernen; die bisherigen vier Aktionsschaltflächen unter der Tabelle entfallen.
 
 - Unabhängige GPU-Leistungsobergrenze, schnellere native Temperaturrückkopplung und ein ausdrücklicher Einmalbefehl zum Stummschalten des aktuellen MSI-MPG-Ai1300TS-Alarms.
 
@@ -33,7 +35,7 @@
 - Zwei NVIDIA-Bereiche mit unabhängigen Einstellungen; die Steuerung der zweiten GPU ist experimentell.
 - Warnung bei Steuerungsverlust und manuelle Wiederholung; Wiederherstellung ist für neue Einstellungen EIN, gespeichertes AUS bleibt erhalten.
 
-Version **1.26** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Version **1.27** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
 
 
 **RAM, CPU und optionale Überwachung intelligenter/AI-Netzteile**
@@ -45,6 +47,20 @@ Version **1.26** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.26-Setup-x64.e
 Kompatibilität: Sensorabfragen mit MSI MPG Ai1300TS an Hardware geprüft; für Ai1600TS, ausgewählte Corsair HXi/RMi und Thermaltake DPS G/iRGB PLUS sind Protokollleser implementiert, deren Hardwareprüfung noch aussteht.
 
 ![VRAM GPU Desk — Graphitdesign](images/dashboard-graphite.png)
+
+## Neu in 1.27 — mehrere Prozesse über das Kontextmenü freigeben
+
+**Mehrere Zeilen, eine Aktion.** Wählen Sie eine oder mehrere Zeilen mit Ctrl/Shift aus und wählen Sie per Rechtsklick „Zwangsweise aus dem Speicher entfernen“. Die Aktion beginnt sofort, ohne Bestätigung. Dabei kann nicht gespeicherte Arbeit verloren gehen.
+
+**Exakte Prozessinstanzen und unterstützte Dienste.** Die ausgewählten Prozessinstanzen werden beendet. Unterstützte Dienste mit eigenem Prozess werden über die Windows-Dienstverwaltung gestoppt; der Erfolg wird erst nach dem Ende der ursprünglichen Prozessinstanz bestätigt. Geschützte Systemprozesse und gemeinsam genutzte Diensthosts bleiben geschützt. Windows und der Treiber können den VRAM erst danach freigeben; die Speicheranzeige muss daher nicht sofort sinken.
+
+**Kompaktere Tabelle mit Ergebnisanzeige.** Die vier bisherigen Aktionsschaltflächen unter der Tabelle wurden entfernt; die konfigurierbaren Schnellschaltflächen bleiben erhalten. Die Auswahl bleibt bei einer Aktualisierung erhalten, soweit dieselben Prozessinstanzen noch vorhanden sind. Ein Ergebniszähler und Details je Zeile zeigen, welche Aktionen erfolgreich waren.
+
+Synthetische Demonstration der Oberfläche; keine echten Prozesse wurden für diese Bilder beendet.
+
+![Graphite: Kontextmenü](images/process-release-1.27-graphite.png)
+
+[System: Kontextmenü](images/process-release-1.27-system.png)
 
 ## Neu in 1.26 — Leistungsobergrenze und stabilere Temperaturregelung
 

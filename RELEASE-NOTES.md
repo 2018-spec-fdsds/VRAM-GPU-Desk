@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.27
+
+## New in 1.27 — release selected processes from the context menu
+
+Select one or several rows with **Ctrl / Shift**, then right-click and choose **Force-unload selected from memory**. The batch starts immediately, without a confirmation dialog. **Forced closure can lose unsaved work.**
+
+Applications are force-terminated by their exact process identity. Supported dedicated services are stopped through Windows service control, and completion requires the original process to exit. Protected system processes and shared service hosts are excluded. Rows belonging to the same process on multiple GPUs are handled once; changed or missing identities are skipped. Windows and the driver may release VRAM after process exit.
+
+The four old action buttons below the table have been removed; configurable one-click quick buttons remain. A batch summary and per-row results are available from the context menu.
+
+Synthetic demonstration: multi-selection and the context-menu action in Graphite and System themes.
+
+![Graphite — 1.27](images/process-release-1.27-graphite.png)
+
+[System — 1.27](images/process-release-1.27-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+
 # VRAM GPU Desk 1.26
 
 ## New in 1.26 — workload power ceiling and steadier temperature control
@@ -10,7 +28,7 @@
 
 **Validation boundaries.** In a simulated step response, the model reached a 400 W minimum at 10 seconds instead of 40 seconds; this is a model example, not a measurement from a GPU under load. On the installed 1.26 build at idle, readback confirmed a 460 W ceiling from a captured 575 W limit while preserving the saved 73 °C target. This confirms configuration and readback, not cooling effectiveness under hardware load. The interface images below use synthetic demonstration values.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · Installer ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 ![Graphite controls](images/control-1.26-graphite.png)
 

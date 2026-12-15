@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.27
+
+## الجديد في 1.27 — تحرير العمليات المحددة من قائمة السياق
+
+حدّد صفاً أو عدة صفوف باستخدام **Ctrl / Shift**، ثم انقر بزر الفأرة الأيمن واختر **تحرير الذاكرة قسرياً**. تبدأ العملية فوراً دون نافذة تأكيد. **قد يؤدي الإغلاق القسري إلى فقدان العمل غير المحفوظ.**
+
+تُنهى التطبيقات وفق هوية العملية المحددة بدقة. تُوقف الخدمات المخصصة المدعومة عبر إدارة خدمات Windows، ولا يُعد الإجراء مكتملاً حتى تنتهي العملية الأصلية. تُستثنى عمليات النظام المحمية ومضيفات الخدمات المشتركة. تُعالج صفوف العملية نفسها عبر عدة وحدات GPU مرة واحدة؛ وتُتخطى الهويات المتغيرة أو المفقودة. قد يتأخر تحرير VRAM بواسطة Windows وبرنامج التشغيل إلى ما بعد انتهاء العملية.
+
+أُزيلت أزرار الإجراءات الأربعة القديمة أسفل الجدول؛ وتبقى الأزرار السريعة القابلة للتخصيص. يتوفر ملخص ونتائج كل صف من قائمة السياق.
+
+عرض اصطناعي للتحديد المتعدد وإجراء قائمة السياق في سمتي Graphite وSystem.
+
+![Graphite — 1.27](images/process-release-1.27-graphite.png)
+
+[System — 1.27](images/process-release-1.27-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+
 # VRAM GPU Desk 1.26
 
 ## الجديد في 1.26 — حد طاقة الحمل واستجابة حرارية أسرع
@@ -14,7 +32,7 @@
 
 ![System — 1.26](images/control-1.26-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.25
 
@@ -32,7 +50,7 @@
 
 ![بطاقتا GPU](images/overlay-two-gpus-1.25.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.24
 
@@ -40,7 +58,7 @@
 
 أُصلحت مشكلة في مسار البيانات المحمية والأذونات كانت قد تمنع بدء التحكم الأصلي بوحدة GPU عند التشغيل عبر مجدول مهام Windows ببيئة محدودة. تبقى فحوص الملكية والوصول والاستعادة مفعّلة.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.23
 

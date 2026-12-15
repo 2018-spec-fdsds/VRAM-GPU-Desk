@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.27
+
+## Nouveautés de la version 1.27 — libérer plusieurs processus par le menu contextuel
+
+**Plusieurs lignes, une action.** Sélectionnez une ou plusieurs lignes avec Ctrl/Shift, puis choisissez « Libérer de force la mémoire » par clic droit. L’action démarre immédiatement, sans confirmation. Le travail non enregistré peut être perdu.
+
+**Instances exactes et services pris en charge.** Les instances de processus sélectionnées sont terminées. Les services pris en charge disposant de leur propre processus sont arrêtés par le gestionnaire de services Windows ; la réussite n’est confirmée qu’après la fin de l’instance d’origine. Les processus système protégés et les hôtes de services partagés restent protégés. Windows et le pilote peuvent libérer la VRAM ultérieurement : la valeur affichée ne baisse donc pas forcément aussitôt.
+
+**Tableau plus compact et résultats visibles.** Les quatre anciens boutons sous le tableau sont retirés ; les boutons rapides configurables sont conservés. La sélection persiste après une actualisation si les mêmes instances sont encore présentes. Un compteur et les détails par ligne indiquent les actions réussies.
+
+Démonstration avec des données synthétiques ; aucun processus réel n’a été terminé pour ces images.
+
+![Graphite : menu contextuel](images/process-release-1.27-graphite.png)
+
+[System : menu contextuel](images/process-release-1.27-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+
 # VRAM GPU Desk 1.26
 
 ## Nouveautés de la version 1.26 — plafond de puissance et contrôle thermique plus stable
@@ -10,7 +28,7 @@
 
 **Limites de la validation.** Dans une réponse à un échelon simulée, le modèle atteignait un minimum de 400 W à 10 secondes au lieu de 40 ; il s’agit d’un exemple de modèle, pas d’une mesure sur GPU en charge. Sur la version 1.26 installée au repos, la relecture a confirmé un plafond de 460 W à partir d’une limite relevée de 575 W, avec maintien de la cible enregistrée de 73 °C. Cela confirme la configuration et sa relecture, pas l’efficacité du refroidissement en charge réelle. Les images d’interface ci-dessous utilisent des valeurs synthétiques de démonstration.
 
-[EXE Windows x64](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP du programme d’installation](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+EXE Windows x64 (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP du programme d’installation (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 ![Commandes Graphite](images/control-1.26-graphite.png)
 

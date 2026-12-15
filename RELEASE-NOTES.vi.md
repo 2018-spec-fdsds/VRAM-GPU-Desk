@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.27
+
+## Mới trong 1.27 — giải phóng nhiều tiến trình qua menu ngữ cảnh
+
+**Nhiều hàng, một thao tác.** Chọn một hoặc nhiều hàng bằng Ctrl/Shift rồi nhấp chuột phải và chọn “Buộc giải phóng khỏi bộ nhớ”. Thao tác bắt đầu ngay, không yêu cầu xác nhận. Công việc chưa lưu có thể bị mất.
+
+**Đúng phiên bản tiến trình và dịch vụ được hỗ trợ.** Ứng dụng kết thúc đúng các phiên bản tiến trình đã chọn. Dịch vụ được hỗ trợ có tiến trình riêng được dừng qua trình quản lý dịch vụ Windows; chỉ xác nhận thành công sau khi phiên bản tiến trình ban đầu đã thoát. Tiến trình hệ thống được bảo vệ và tiến trình chủ dùng chung của dịch vụ vẫn được bảo vệ. Windows và trình điều khiển có thể giải phóng VRAM sau đó, nên số liệu bộ nhớ có thể chưa giảm ngay.
+
+**Bảng gọn hơn và kết quả rõ ràng.** Bỏ bốn nút thao tác cũ bên dưới bảng; giữ nguyên các nút nhanh có thể cấu hình. Vùng chọn được giữ khi làm mới nếu vẫn còn đúng các phiên bản tiến trình đó. Bộ đếm và chi tiết từng hàng cho biết thao tác nào thành công.
+
+Minh họa giao diện với dữ liệu tổng hợp; không kết thúc tiến trình thật để tạo những hình này.
+
+![Graphite: menu ngữ cảnh](images/process-release-1.27-graphite.png)
+
+[System: menu ngữ cảnh](images/process-release-1.27-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+
 # VRAM GPU Desk 1.26
 
 ## Mới trong 1.26 — giới hạn công suất tải và phản hồi nhiệt nhanh hơn
@@ -14,7 +32,7 @@ So sánh mô phỏng bước tải đạt 400 W sau 10 giây thay vì 40 giây c
 
 ![System — 1.26](images/control-1.26-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.25
 
@@ -32,7 +50,7 @@ Các hình dưới đây dùng số liệu minh họa tổng hợp, không phả
 
 ![Hai GPU](images/overlay-two-gpus-1.25.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.24
 
@@ -40,7 +58,7 @@ Các hình dưới đây dùng số liệu minh họa tổng hợp, không phả
 
 Đã sửa lỗi đường dẫn dữ liệu được bảo vệ và quyền truy cập có thể ngăn bộ điều khiển GPU gốc khởi động khi chạy qua Trình lập lịch tác vụ Windows với môi trường tối giản. Các kiểm tra chủ sở hữu, quyền truy cập và khôi phục vẫn được giữ.
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.23
 

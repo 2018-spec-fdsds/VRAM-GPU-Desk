@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.27
+
+## 1.27 新增 — 从右键菜单释放选定进程的内存
+
+使用 **Ctrl / Shift** 选择一行或多行，然后右键选择 **强制释放内存**。批量操作立即开始，不显示确认对话框。**强制关闭可能导致未保存的工作丢失。**
+
+应用根据所选的精确进程身份被强制终止。支持的独立服务通过 Windows 服务控制停止，只有确认原进程退出后才报告完成。受保护的系统进程及共享服务宿主不在操作范围内。同一进程在多个 GPU 上的重复行只处理一次；身份已变更或已消失的项目会跳过。进程退出后，Windows 和驱动程序可能仍需时间释放 VRAM。
+
+移除了表格下方原有的四个操作按钮；可配置的一键快捷按钮继续保留。右键菜单可查看批量摘要及每行结果。
+
+合成演示：Graphite 与 System 主题中的多选及右键菜单操作。
+
+![Graphite — 1.27](images/process-release-1.27-graphite.png)
+
+[System — 1.27](images/process-release-1.27-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+
 # VRAM GPU Desk 1.26
 
 ## 1.26 新增 — 负载功率上限与更快的温度反馈
@@ -14,7 +32,7 @@ MSI MPG Ai1300TS 提供一次性静音当前警报操作，复用 MSI PSU 的 MU
 
 ![System — 1.26](images/control-1.26-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.25
 
@@ -32,7 +50,7 @@ CPU 与 RAM 显示与主面板相同的已验证系统利用率百分比，不�
 
 ![两块 GPU](images/overlay-two-gpus-1.25.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.24
 
@@ -40,7 +58,7 @@ CPU 与 RAM 显示与主面板相同的已验证系统利用率百分比，不�
 
 修复受保护数据路径和权限问题：该问题可能导致在最小环境下通过 Windows 任务计划程序启动时，原生 GPU 控制无法启动。所有权、访问权限和恢复检查仍然启用。
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.26-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.26-Installer.zip)
+Windows x64 EXE (`VRAM-GPU-Desk-1.26-Setup-x64.exe`) · ZIP (`VRAM-GPU-Desk-1.26-Installer.zip`)
 
 # VRAM GPU Desk 1.23
 
