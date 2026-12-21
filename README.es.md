@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.27
+# VRAM GPU Desk 1.28
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Modo de emergencia ante sobrecalentamiento.** Un modo opcional puede forzar el cierre de aplicaciones con alta carga de GPU para reducir la carga. Está DESACTIVADO en cada inicio; el cierre forzado puede causar pérdida de trabajo sin guardar.
 
 ## Funciones principales
+
+- Un único proceso de control, sin los antiguos auxiliares duplicados.
 
 - Seleccione una o varias filas con Ctrl/Shift y fuerce su descarga de la memoria con el botón derecho; se eliminan los cuatro botones de acción anteriores bajo la tabla.
 
@@ -35,7 +37,7 @@
 - Dos paneles NVIDIA con ajustes independientes; el control de la segunda GPU es experimental.
 - Aviso de pérdida de control y reintento manual; recuperación ACTIVADA para ajustes nuevos, respetando la desactivación guardada.
 
-Versión **1.27** · [Instalador Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP del instalador](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+Versión **1.28** · [Instalador Windows](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP del instalador](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
 
 
 **RAM, CPU y supervisión opcional de fuentes inteligentes/AI**
@@ -47,6 +49,20 @@ Versión **1.27** · [Instalador Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x64
 Compatibilidad: lectura de sensores MSI MPG Ai1300TS verificada en hardware; Ai1600TS y algunos Corsair HXi/RMi y Thermaltake DPS G/iRGB PLUS disponen de lectores cualificados, aún sin validación física.
 
 ![VRAM GPU Desk — tema grafito](images/dashboard-graphite.png)
+
+## Novedades de 1.28 — controlador unificado y eliminación de duplicados
+
+**Un controlador para los módulos de gestión.** `VRAM-Desk-Control.exe` reúne temperatura, ventiladores, sensores de la fuente y estado local de licencia. Se eliminan cuatro EXE cliente; sus canales independientes pasan al Probe existente. La interfaz Java inicia sin el proceso adicional del empaquetador (`win.norestart=true`).
+
+**De 15 a 4 procesos en el sistema instalado.** Con una GPU NVIDIA y todos los módulos se confirmaron interfaz, Probe, ControlTask y Control. El controlador único no significa que toda la aplicación utilice un solo proceso de Windows. Las cuatro tareas anteriores se migran, tras verificarlas, a una tarea Control.
+
+Se conservan las comprobaciones de ruta, hash, identidad del proceso y ACL, y la recuperación del control. Se probaron dos sesiones GPU y fallos de conexión mediante canales aislados y modelos; el control de la segunda GPU sigue siendo experimental. Se mantienen la selección múltiple y las acciones rápidas de 1.27.
+
+Las imágenes muestran la interfaz actual con valores sintéticos. El número real de procesos se comprobó por separado en el sistema instalado.
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
 
 ## Novedades de 1.27 — liberar varios procesos desde el menú contextual
 

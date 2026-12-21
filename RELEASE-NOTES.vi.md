@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.28
+
+## Mới trong 1.28 — bộ điều khiển thống nhất và loại bỏ tiến trình trùng lặp
+
+**Một bộ điều khiển cho các mô-đun.** `VRAM-Desk-Control.exe` quản lý nhiệt độ, quạt, cảm biến bộ nguồn và trạng thái giấy phép cục bộ. Bốn EXE phía khách riêng biệt được bỏ; các kênh độc lập chuyển vào Probe đang có. Giao diện Java khởi chạy mà không có tiến trình đóng gói bổ sung (`win.norestart=true`).
+
+**Giảm từ 15 xuống 4 tiến trình trên máy đã cài đặt.** Với một GPU NVIDIA và tất cả mô-đun, đã xác nhận giao diện, Probe, ControlTask và Control. Một bộ điều khiển chung không có nghĩa toàn bộ ứng dụng chỉ dùng một tiến trình Windows. Bốn tác vụ Windows cũ được kiểm tra rồi chuyển sang một tác vụ Control.
+
+Giữ nguyên kiểm tra đường dẫn, hàm băm, danh tính tiến trình, ACL và khôi phục điều khiển. Hai phiên GPU và mất kết nối đã được thử bằng kênh cách ly và mô phỏng; điều khiển GPU thứ hai vẫn mang tính thử nghiệm. Giữ nguyên chọn nhiều hàng và thao tác nhanh của 1.27.
+
+Hình ảnh thể hiện giao diện hiện tại với giá trị tổng hợp. Số tiến trình thực tế được kiểm tra riêng trên máy đã cài đặt.
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+
 # VRAM GPU Desk 1.27
 
 ## Mới trong 1.27 — giải phóng nhiều tiến trình qua menu ngữ cảnh
@@ -14,7 +32,7 @@ Minh họa giao diện với dữ liệu tổng hợp; không kết thúc tiến
 
 [System: menu ngữ cảnh](images/process-release-1.27-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Installer.zip)
 
 # VRAM GPU Desk 1.26
 

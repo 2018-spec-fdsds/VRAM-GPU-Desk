@@ -1,13 +1,21 @@
 # Distribution
 
-Current version: **1.27**, Windows x64.
+Current version: **1.28**, Windows x64.
 
-- [EXE installer](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe)
-- [Installer ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+- [EXE installer](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe)
+- [Installer ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
 - [SHA-256 index](SHA256SUMS.txt)
 - [Release notes](RELEASE-NOTES.md)
 
 The ZIP contains the same EXE installer, checksum, instructions and license. Java is included. It is an installer bundle; copying the archive does not register the protected Windows control component.
+
+## Unified control in 1.28
+
+One `VRAM-Desk-Control.exe` serves temperature, fans, PSU telemetry and local protected state. Four former per-module client processes move into the existing Probe through separate channels, independent of telemetry sampling. The Java launcher now starts one JVM without a second packaging process.
+
+On the verified one-NVIDIA-GPU installation with all modules enabled, Windows showed **4 processes instead of 15**: the interface, Probe, Control and ControlTask. This is a single control process; it does not mean the entire application runs in one process. The installer migrates four checked Windows tasks to one Control task and retains identity, ACL, payload-hash and recovery checks. A failure of the shared host can affect all its modules; their channels keep independent deadlines and recovery.
+
+Installed startup and active control were verified, with 158 installed file hashes matching the release payload. Concurrency, communication loss and two GPU sessions were exercised with isolated pipes and fake drivers; a heavy GPU-load test was not performed. Second-GPU control remains experimental.
 
 ## Process actions in 1.27
 

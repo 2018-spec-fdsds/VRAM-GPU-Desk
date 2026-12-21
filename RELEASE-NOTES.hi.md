@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.28
+
+## 1.28 में नया — एक नियंत्रक और कम प्रक्रियाएँ
+
+**एक साझा नियंत्रण प्रक्रिया।** `VRAM-Desk-Control.exe` अब GPU तापमान, पंखे, PSU टेलीमेट्री और स्थानीय लाइसेंस स्थिति संभालता है। चार अलग क्लाइंट सहायकों को स्वतंत्र चैनलों के साथ मौजूदा Probe में समाहित किया गया है। इंटरफ़ेस भी `win.norestart=true` के साथ एक JVM प्रक्रिया में शुरू होता है।
+
+**सभी मॉड्यूल सक्षम होने पर स्थापित एक-GPU सिस्टम में 15 → 4 प्रक्रियाएँ सत्यापित हुईं।** ये इंटरफ़ेस, Probe, Control और ControlTask हैं। इसका अर्थ एक साझा नियंत्रक है; पूरा ऐप केवल एक प्रक्रिया में नहीं चलता। Windows की चार टास्क एक Control टास्क में माइग्रेट होती हैं। पथ, पहचान, हैश, पहुँच अनुमतियों की जाँच और नियंत्रण की पुनर्प्राप्ति बरकरार हैं।
+
+**स्टार्टअप और जीवनचक्र की जाँच।** इस कंप्यूटर पर इंस्टॉलेशन, सक्रिय नियंत्रण टेलीमेट्री और चार प्रक्रियाओं की पुष्टि हुई। समवर्ती कनेक्शन, संचार टूटना और दो GPU सत्र मॉडल तथा अलग पाइप से जाँचे गए; दूसरे भौतिक GPU पर सत्यापन नहीं हुआ। दूसरे GPU का नियंत्रण प्रयोगात्मक है। 1.27 की प्रक्रिया-सूची कार्रवाइयाँ और कॉन्फ़िगर करने योग्य त्वरित बटन उपलब्ध हैं।
+
+Graphite और System थीम में वर्तमान इंटरफ़ेस, कृत्रिम प्रदर्शन रीडिंग के साथ। ऊपर दिया Windows प्रक्रिया-गणना परिणाम स्थापित ऐप पर अलग से सत्यापित किया गया।
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+
 # VRAM GPU Desk 1.27
 
 ## 1.27 में नया — संदर्भ मेन्यू से चुनी प्रक्रियाओं की मेमोरी खाली करें
@@ -14,7 +32,7 @@
 
 [System — 1.27](images/process-release-1.27-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Installer.zip)
 
 # VRAM GPU Desk 1.26
 

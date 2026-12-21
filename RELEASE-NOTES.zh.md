@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.28
+
+## 1.28 新功能 — 统一控制器与更少的进程
+
+**统一控制进程。** `VRAM-Desk-Control.exe` 现在负责 GPU 温度、风扇、PSU 遥测和本地许可状态。原来的四个独立客户端辅助进程已移入现有的 Probe，并使用独立通信通道。界面也通过 `win.norestart=true` 以单个 JVM 进程启动。
+
+**在各模块启用的已安装单 GPU 系统上，已确认进程数从 15 减少到 4。** 四个进程分别是界面、Probe、Control 和 ControlTask。这表示控制器已统一，并非整个应用只有一个进程。四个 Windows 任务迁移为一个 Control 任务，同时保留路径、身份、哈希、访问权限检查及控制恢复功能。
+
+**启动与生命周期验证。** 已在本机确认安装、活动控制遥测和四进程布局。并发连接、通信中断及两个 GPU 会话通过模型和隔离管道测试，尚未验证第二块实体 GPU。第二块 GPU 的控制仍为实验性功能。1.27 的进程列表操作和可配置快捷按钮继续可用。
+
+当前 Graphite 和 System 主题界面，读数为合成演示数据。上述 Windows 进程数量已在安装后的应用上单独验证。
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+
 # VRAM GPU Desk 1.27
 
 ## 1.27 新增 — 从右键菜单释放选定进程的内存
@@ -14,7 +32,7 @@
 
 [System — 1.27](images/process-release-1.27-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Installer.zip)
 
 # VRAM GPU Desk 1.26
 

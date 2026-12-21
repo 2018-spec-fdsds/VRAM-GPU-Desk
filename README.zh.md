@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.27
+# VRAM GPU Desk 1.28
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **过热应急模式。** 可选模式可在检测到过热时强制关闭高 GPU 负载应用，以降低负载。每次启动时均为关闭状态；强制关闭可能导致未保存的数据丢失。
 
 ## 主要功能
+
+- 统一控制进程，消除重复的辅助进程对；已验证的单 GPU 安装环境从 15 个进程减少到 4 个。
 
 - 使用 Ctrl / Shift 多选进程，从右键菜单强制释放内存，并显示每个选定实例的结果。
 
@@ -35,7 +37,7 @@
 - 两个独立设置的 NVIDIA 面板；第二块 GPU 的控制功能为实验性功能。
 - 控制丢失警告与手动重试；新设置默认开启恢复，保留已明确保存的关闭选择。
 
-[下载 Windows 安装程序](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [安装程序 ZIP 包](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+[下载 Windows 安装程序](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [安装程序 ZIP 包](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
 
 
 **RAM、CPU 与可选智能/AI 电源监测**
@@ -48,6 +50,20 @@
 
 ![VRAM GPU Desk — 石墨深色主题](images/dashboard-graphite.png)
 
+
+## 1.28 新功能 — 统一控制器与更少的进程
+
+**统一控制进程。** `VRAM-Desk-Control.exe` 现在负责 GPU 温度、风扇、PSU 遥测和本地许可状态。原来的四个独立客户端辅助进程已移入现有的 Probe，并使用独立通信通道。界面也通过 `win.norestart=true` 以单个 JVM 进程启动。
+
+**在各模块启用的已安装单 GPU 系统上，已确认进程数从 15 减少到 4。** 四个进程分别是界面、Probe、Control 和 ControlTask。这表示控制器已统一，并非整个应用只有一个进程。四个 Windows 任务迁移为一个 Control 任务，同时保留路径、身份、哈希、访问权限检查及控制恢复功能。
+
+**启动与生命周期验证。** 已在本机确认安装、活动控制遥测和四进程布局。并发连接、通信中断及两个 GPU 会话通过模型和隔离管道测试，尚未验证第二块实体 GPU。第二块 GPU 的控制仍为实验性功能。1.27 的进程列表操作和可配置快捷按钮继续可用。
+
+当前 Graphite 和 System 主题界面，读数为合成演示数据。上述 Windows 进程数量已在安装后的应用上单独验证。
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
 
 ## 1.27 新增 — 从右键菜单释放选定进程的内存
 

@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.27
+# VRAM GPU Desk 1.28
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **過熱時の緊急モード。** 任意のモードを有効にすると、過熱の検出時に GPU 負荷の高いアプリを強制終了し、負荷を下げることができます。起動のたびに無効になり、強制終了により未保存の作業が失われる場合があります。
 
 ## 主な機能
+
+- 重複する補助プロセスを統合した共通コントローラー。検証済みの単一GPU環境では、プロセス数が15から4に減りました。
 
 - Ctrl / Shift で複数のプロセスを選び、右クリックメニューから強制解放。選択した各インスタンスの結果を表示します。
 
@@ -35,7 +37,7 @@
 - 独立設定を持つ2つの NVIDIA パネル。2基目の GPU 制御は実験的機能です。
 - 制御喪失の警告と手動再試行。新しい設定では復旧が有効になり、明示的に保存した無効設定は維持されます。
 
-[Windows インストーラー](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [インストーラー ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+[Windows インストーラー](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [インストーラー ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
 
 
 **RAM、CPU、任意のスマート/AI電源監視**
@@ -48,6 +50,20 @@
 
 ![VRAM GPU Desk — グラファイトテーマ](images/dashboard-graphite.png)
 
+
+## 1.28 の新機能 — 共通コントローラーとプロセス削減
+
+**共通の制御プロセス。** `VRAM-Desk-Control.exe` が GPU 温度、ファン、PSU テレメトリ、ローカルのライセンス状態を担当します。四つの独立したクライアント補助プロセスは、独立した通信チャネルを持つ既存の Probe に統合されました。インターフェースも `win.norestart=true` により一つの JVM プロセスで起動します。
+
+**各モジュールを有効にしたインストール済みの単一GPU環境で、15 → 4 プロセスを確認しました。** 内訳はインターフェース、Probe、Control、ControlTask です。アプリ全体を一つにするのではなく、制御を一つの共通プロセスにまとめています。四つの Windows タスクは一つの Control タスクに移行します。パス、識別情報、ハッシュ、アクセス権の検証と制御の復旧機能は維持されています。
+
+**起動とライフサイクルを検証。** このコンピューターでインストール、動作中の制御テレメトリ、四つのプロセスを確認しました。同時接続、通信断、二つの GPU セッションはモデルと分離したパイプでテストしており、二枚目の実機 GPU は未検証です。二枚目の GPU 制御は引き続き実験的機能です。1.27 のプロセス一覧の操作と設定可能なクイックボタンも利用できます。
+
+Graphite と System テーマの現在のインターフェース。表示値は合成データによるデモです。上記の Windows プロセス数は、インストール済みアプリで別途確認しました。
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
 
 ## 1.27 の新機能 — 右クリックメニューから選択したプロセスを終了
 

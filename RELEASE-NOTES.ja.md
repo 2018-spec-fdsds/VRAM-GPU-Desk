@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.28
+
+## 1.28 の新機能 — 共通コントローラーとプロセス削減
+
+**共通の制御プロセス。** `VRAM-Desk-Control.exe` が GPU 温度、ファン、PSU テレメトリ、ローカルのライセンス状態を担当します。四つの独立したクライアント補助プロセスは、独立した通信チャネルを持つ既存の Probe に統合されました。インターフェースも `win.norestart=true` により一つの JVM プロセスで起動します。
+
+**各モジュールを有効にしたインストール済みの単一GPU環境で、15 → 4 プロセスを確認しました。** 内訳はインターフェース、Probe、Control、ControlTask です。アプリ全体を一つにするのではなく、制御を一つの共通プロセスにまとめています。四つの Windows タスクは一つの Control タスクに移行します。パス、識別情報、ハッシュ、アクセス権の検証と制御の復旧機能は維持されています。
+
+**起動とライフサイクルを検証。** このコンピューターでインストール、動作中の制御テレメトリ、四つのプロセスを確認しました。同時接続、通信断、二つの GPU セッションはモデルと分離したパイプでテストしており、二枚目の実機 GPU は未検証です。二枚目の GPU 制御は引き続き実験的機能です。1.27 のプロセス一覧の操作と設定可能なクイックボタンも利用できます。
+
+Graphite と System テーマの現在のインターフェース。表示値は合成データによるデモです。上記の Windows プロセス数は、インストール済みアプリで別途確認しました。
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+
 # VRAM GPU Desk 1.27
 
 ## 1.27 の新機能 — 右クリックメニューから選択したプロセスを終了
@@ -14,7 +32,7 @@
 
 [System — 1.27](images/process-release-1.27-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Installer.zip)
 
 # VRAM GPU Desk 1.26
 

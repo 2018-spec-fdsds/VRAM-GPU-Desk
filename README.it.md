@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.27
+# VRAM GPU Desk 1.28
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Modalità di emergenza per surriscaldamento.** Una modalità facoltativa può forzare la chiusura di applicazioni che caricano molto la GPU per ridurne il carico. È DISATTIVATA a ogni avvio; la chiusura forzata può causare la perdita del lavoro non salvato.
 
 ## Funzionalità principali
+
+- Un unico processo di controllo, senza i precedenti componenti ausiliari duplicati.
 
 - Selezionare una o più righe con Ctrl/Shift e forzarne lo scaricamento dalla memoria con il clic destro; rimossi i quattro vecchi pulsanti sotto la tabella.
 
@@ -35,7 +37,7 @@
 - Due pannelli NVIDIA con impostazioni indipendenti; il controllo della seconda GPU è sperimentale.
 - Avviso di perdita del controllo e nuovo tentativo manuale; ripristino ATTIVO per le nuove impostazioni, disattivazione salvata rispettata.
 
-Versione **1.27** · [Installer Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+Versione **1.28** · [Installer Windows](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
 
 
 **RAM, CPU e monitoraggio opzionale di alimentatori intelligenti/AI**
@@ -47,6 +49,20 @@ Versione **1.27** · [Installer Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x64.
 Compatibilità: sensori MSI MPG Ai1300TS verificati su hardware reale; lettori qualificati per Ai1600TS e alcuni Corsair HXi/RMi e Thermaltake DPS G/iRGB PLUS, con verifica fisica ancora da effettuare.
 
 ![VRAM GPU Desk — tema grafite](images/dashboard-graphite.png)
+
+## Novità di 1.28 — controller unificato e rimozione dei duplicati
+
+**Un controller comune ai moduli.** `VRAM-Desk-Control.exe` gestisce temperatura, ventole, sensori dell’alimentatore e stato locale della licenza. Quattro EXE client separati vengono eliminati; i relativi canali indipendenti passano nel Probe esistente. L’interfaccia Java si avvia senza il processo aggiuntivo del pacchetto (`win.norestart=true`).
+
+**Da 15 a 4 processi sul sistema installato.** Con una GPU NVIDIA e tutti i moduli sono stati confermati interfaccia, Probe, ControlTask e Control. Un controller unico non significa che l’intera applicazione utilizzi un solo processo Windows. Le quattro vecchie attività vengono verificate e migrate a una sola attività Control.
+
+Sono mantenuti i controlli di percorso, hash, identità del processo e ACL, oltre al ripristino del controllo. Due sessioni GPU e perdite di connessione sono state provate con canali isolati e modelli; il controllo della seconda GPU resta sperimentale. Restano disponibili la selezione multipla e le azioni rapide di 1.27.
+
+Le immagini mostrano l’interfaccia attuale con valori sintetici. Il numero effettivo di processi è stato verificato separatamente sul sistema installato.
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
 
 ## Novità della versione 1.27 — liberare più processi dal menu contestuale
 

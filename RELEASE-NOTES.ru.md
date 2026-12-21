@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.28
+
+## Новое в 1.28 — единый контроллер и устранение дублей
+
+**Один контроллер для управляющих модулей.** `VRAM-Desk-Control.exe` обслуживает температуру, вентиляторы, датчики БП и локальное состояние лицензии. Четыре отдельные клиентские EXE убраны; независимые каналы связи перенесены в уже работающий Probe. Интерфейс Java запускается без дополнительного процесса упаковщика (`win.norestart=true`).
+
+**На установленном компьютере — 4 процесса вместо 15.** Для одной NVIDIA GPU и всех включённых модулей подтверждены интерфейс, Probe, ControlTask и Control. Единый контроллер не означает один процесс Windows для всего приложения. Четыре прежние задачи Windows после проверок заменяются одной задачей Control.
+
+Проверки путей, хешей, идентичности процессов и ACL, а также восстановление управления сохранены. Два сеанса GPU и потеря связи проверены на изолированных каналах и моделировании; управление второй GPU остаётся экспериментальным. Множественное выделение и быстрые действия из 1.27 сохранены.
+
+На изображениях показан текущий интерфейс с синтетическими значениями. Реальное число процессов отдельно проверено на установленном компьютере.
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+
 # VRAM GPU Desk 1.27
 
 ## Новое в 1.27 — пакетная выгрузка из контекстного меню
@@ -14,7 +32,7 @@
 
 [System — контекстное меню](images/process-release-1.27-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Installer.zip)
 
 # VRAM GPU Desk 1.26
 

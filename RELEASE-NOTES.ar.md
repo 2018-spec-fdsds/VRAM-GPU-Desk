@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.28
+
+## الجديد في 1.28 — وحدة تحكم واحدة وعمليات أقل
+
+**عملية تحكم مشتركة واحدة.** يتولى `VRAM-Desk-Control.exe` حرارة GPU والمراوح وقراءات مزود الطاقة وحالة الترخيص المحلية. نُقلت مساعدات العميل الأربع المنفصلة إلى Probe الموجود عبر قنوات مستقلة. وتبدأ الواجهة أيضاً بعملية JVM واحدة باستخدام `win.norestart=true`.
+
+**تم التحقق من تقليل العمليات من 15 إلى 4 في النظام المثبت ذي البطاقة الواحدة مع تفعيل الوحدات.** العمليات الأربع هي الواجهة وProbe وControl وControlTask. المقصود وحدة تحكم مشتركة واحدة، وليس عملية واحدة للتطبيق كله. تُرحّل مهام Windows الأربع إلى مهمة Control واحدة، مع الاحتفاظ بفحوص المسار والهوية والبصمة وصلاحيات الوصول واستعادة التحكم.
+
+**التحقق من بدء التشغيل ودورة الحياة.** تم التحقق من التثبيت وقياسات التحكم النشط والعمليات الأربع على هذا الكمبيوتر. اختُبرت الاتصالات المتزامنة وفقدان الاتصال وجلستان لوحدتي GPU باستخدام نماذج وأنابيب معزولة؛ لم تُختبر بطاقة فعلية ثانية. يظل التحكم بالبطاقة الثانية تجريبياً. تبقى إجراءات قائمة العمليات والأزرار السريعة القابلة للتخصيص من 1.27 متاحة.
+
+الواجهة الحالية بنسختي Graphite وSystem مع قراءات توضيحية اصطناعية. تم التحقق من عدد عمليات Windows المذكور أعلاه بشكل منفصل في التطبيق المثبت.
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+
 # VRAM GPU Desk 1.27
 
 ## الجديد في 1.27 — تحرير العمليات المحددة من قائمة السياق
@@ -14,7 +32,7 @@
 
 [System — 1.27](images/process-release-1.27-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Installer.zip)
 
 # VRAM GPU Desk 1.26
 

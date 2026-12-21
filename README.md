@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.27
+# VRAM GPU Desk 1.28
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Emergency mode for overheating.** An optional mode can force-close GPU-intensive applications to reduce load when overheating is detected. It is OFF at every launch; forced closure can lose unsaved work.
 
 ## Key features
+
+- One shared controller, without duplicate helper pairs; the verified single-GPU installation uses 4 processes instead of 15.
 
 - Multi-select processes with Ctrl / Shift and force-release them from the right-click menu, with a result for each selected instance.
 
@@ -35,7 +37,7 @@
 - Two NVIDIA GPU panels with independent settings; second GPU control is experimental.
 - Control-loss warning and manual retry; forced recovery is ON for new settings, with saved OFF choices preserved.
 
-Version **1.27** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+Version **1.28** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
 
 
 **RAM, CPU and optional smart/AI PSU monitoring**
@@ -47,6 +49,20 @@ Version **1.27** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.27-Se
 Compatibility: MSI MPG Ai1300TS sensor reads verified on hardware; Ai1600TS, selected Corsair HXi/RMi and Thermaltake DPS G/iRGB PLUS have qualified readers, with physical validation still pending for those models.
 
 ![VRAM GPU Desk — graphite theme](images/dashboard-graphite.png)
+
+## New in 1.28 — one controller and fewer processes
+
+**One shared control process.** `VRAM-Desk-Control.exe` now handles GPU temperature, fans, PSU telemetry and local license state. The four separate client helpers have moved into the existing Probe through independent channels. The interface also starts in one JVM process, using `win.norestart=true`.
+
+**15 → 4 processes verified on the installed single-GPU system with the modules enabled.** The four processes are the interface, Probe, Control and ControlTask. This means one shared controller, rather than one process for the entire application. Four Windows tasks are migrated to one Control task; path, identity, hash and access-control checks and control recovery are retained.
+
+**Checked startup and lifecycle.** Installation, active control telemetry and the four-process layout were verified on this computer. Concurrent connections, communication loss and two GPU sessions were tested with models and isolated pipes; a second physical GPU was not validated. Second-GPU control remains experimental. The process-list actions and configurable quick buttons from 1.27 remain available.
+
+Current interface in Graphite and System themes, using synthetic demonstration readings. The Windows process count above was verified separately on the installed application.
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
 
 ## New in 1.27 — release selected processes from the context menu
 

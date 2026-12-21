@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.28
+
+## Novedades de 1.28 — controlador unificado y eliminación de duplicados
+
+**Un controlador para los módulos de gestión.** `VRAM-Desk-Control.exe` reúne temperatura, ventiladores, sensores de la fuente y estado local de licencia. Se eliminan cuatro EXE cliente; sus canales independientes pasan al Probe existente. La interfaz Java inicia sin el proceso adicional del empaquetador (`win.norestart=true`).
+
+**De 15 a 4 procesos en el sistema instalado.** Con una GPU NVIDIA y todos los módulos se confirmaron interfaz, Probe, ControlTask y Control. El controlador único no significa que toda la aplicación utilice un solo proceso de Windows. Las cuatro tareas anteriores se migran, tras verificarlas, a una tarea Control.
+
+Se conservan las comprobaciones de ruta, hash, identidad del proceso y ACL, y la recuperación del control. Se probaron dos sesiones GPU y fallos de conexión mediante canales aislados y modelos; el control de la segunda GPU sigue siendo experimental. Se mantienen la selección múltiple y las acciones rápidas de 1.27.
+
+Las imágenes muestran la interfaz actual con valores sintéticos. El número real de procesos se comprobó por separado en el sistema instalado.
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+
 # VRAM GPU Desk 1.27
 
 ## Novedades de 1.27 — liberar varios procesos desde el menú contextual
@@ -14,7 +32,7 @@ Demostración con datos sintéticos; no se finalizaron procesos reales para esta
 
 [System: menú contextual](images/process-release-1.27-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.27/VRAM-GPU-Desk-1.27-Installer.zip)
 
 # VRAM GPU Desk 1.26
 

@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.27
+# VRAM GPU Desk 1.28
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Chế độ khẩn cấp khi quá nhiệt.** Một chế độ tùy chọn có thể buộc đóng ứng dụng tải nặng GPU để giảm tải. Chế độ này TẮT ở mỗi lần mở; việc buộc đóng có thể làm mất công việc chưa lưu.
 
 ## Tính năng chính
+
+- Một tiến trình điều khiển chung, loại bỏ các tiến trình phụ trùng lặp trước đây.
 
 - Chọn một hoặc nhiều hàng bằng Ctrl/Shift rồi nhấp chuột phải để buộc giải phóng khỏi bộ nhớ ngay; bỏ bốn nút thao tác cũ bên dưới bảng.
 
@@ -35,7 +37,7 @@
 - Hai bảng NVIDIA với thiết lập độc lập; điều khiển GPU thứ hai là tính năng thử nghiệm.
 - Cảnh báo mất điều khiển và thử lại thủ công; khôi phục BẬT cho cài đặt mới, giữ lựa chọn TẮT đã lưu.
 
-Phiên bản **1.27** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+Phiên bản **1.28** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
 
 
 **RAM, CPU và giám sát nguồn thông minh/AI tùy chọn**
@@ -48,6 +50,20 @@ Tương thích: cảm biến MSI MPG Ai1300TS đã được xác minh trên ph�
 
 ![VRAM GPU Desk — giao diện graphite](images/dashboard-graphite.png)
 
+
+## Mới trong 1.28 — bộ điều khiển thống nhất và loại bỏ tiến trình trùng lặp
+
+**Một bộ điều khiển cho các mô-đun.** `VRAM-Desk-Control.exe` quản lý nhiệt độ, quạt, cảm biến bộ nguồn và trạng thái giấy phép cục bộ. Bốn EXE phía khách riêng biệt được bỏ; các kênh độc lập chuyển vào Probe đang có. Giao diện Java khởi chạy mà không có tiến trình đóng gói bổ sung (`win.norestart=true`).
+
+**Giảm từ 15 xuống 4 tiến trình trên máy đã cài đặt.** Với một GPU NVIDIA và tất cả mô-đun, đã xác nhận giao diện, Probe, ControlTask và Control. Một bộ điều khiển chung không có nghĩa toàn bộ ứng dụng chỉ dùng một tiến trình Windows. Bốn tác vụ Windows cũ được kiểm tra rồi chuyển sang một tác vụ Control.
+
+Giữ nguyên kiểm tra đường dẫn, hàm băm, danh tính tiến trình, ACL và khôi phục điều khiển. Hai phiên GPU và mất kết nối đã được thử bằng kênh cách ly và mô phỏng; điều khiển GPU thứ hai vẫn mang tính thử nghiệm. Giữ nguyên chọn nhiều hàng và thao tác nhanh của 1.27.
+
+Hình ảnh thể hiện giao diện hiện tại với giá trị tổng hợp. Số tiến trình thực tế được kiểm tra riêng trên máy đã cài đặt.
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
 
 ## Mới trong 1.27 — giải phóng nhiều tiến trình qua menu ngữ cảnh
 

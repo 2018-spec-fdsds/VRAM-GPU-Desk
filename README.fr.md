@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.27
+# VRAM GPU Desk 1.28
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Mode d’urgence en cas de surchauffe.** Un mode facultatif peut forcer la fermeture d’applications sollicitant fortement le GPU pour réduire la charge. Il est DÉSACTIVÉ à chaque lancement ; la fermeture forcée peut faire perdre du travail non enregistré.
 
 ## Fonctionnalités principales
+
+- Un seul processus de contrôle, avec suppression des anciens auxiliaires en double.
 
 - Sélectionnez une ou plusieurs lignes avec Ctrl/Shift et forcez leur libération de la mémoire par clic droit ; les quatre anciens boutons sous le tableau sont retirés.
 
@@ -35,7 +37,7 @@
 - Deux panneaux NVIDIA avec des réglages indépendants ; le contrôle du second GPU est expérimental.
 - Avertissement de perte de contrôle et nouvelle tentative manuelle ; récupération ACTIVÉE pour les nouveaux réglages, arrêt enregistré respecté.
 
-Version **1.27** · [Installation Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.27-Installer.zip)
+Version **1.28** · [Installation Windows](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
 
 
 **RAM, CPU et surveillance facultative des alimentations intelligentes/AI**
@@ -47,6 +49,20 @@ Version **1.27** · [Installation Windows](downloads/VRAM-GPU-Desk-1.27-Setup-x6
 Compatibilité : capteurs MSI MPG Ai1300TS vérifiés sur matériel réel ; lecteurs qualifiés pour Ai1600TS et certains Corsair HXi/RMi et Thermaltake DPS G/iRGB PLUS, dont la validation matérielle reste à faire.
 
 ![VRAM GPU Desk — thème graphite](images/dashboard-graphite.png)
+
+## Nouveautés de 1.28 — contrôleur unifié et suppression des doublons
+
+**Un contrôleur commun aux modules.** `VRAM-Desk-Control.exe` regroupe température, ventilateurs, capteurs du bloc d’alimentation et état local de licence. Quatre EXE clients distincts disparaissent ; leurs canaux indépendants passent dans le Probe existant. L’interface Java démarre sans processus supplémentaire de l’empaqueteur (`win.norestart=true`).
+
+**De 15 à 4 processus sur le système installé.** Avec une GPU NVIDIA et tous les modules, les processus confirmés sont l’interface, Probe, ControlTask et Control. Un contrôleur commun ne signifie pas que toute l’application tient dans un seul processus Windows. Les quatre anciennes tâches sont vérifiées puis migrées vers une tâche Control.
+
+Les vérifications de chemin, de hachage, d’identité du processus et d’ACL, ainsi que la récupération, sont conservées. Deux sessions GPU et des pertes de connexion ont été testées avec des canaux isolés et des modèles ; le contrôle de la seconde GPU reste expérimental. La sélection multiple et les actions rapides de 1.27 sont conservées.
+
+Les images montrent l’interface actuelle avec des valeurs synthétiques. Le nombre réel de processus a été vérifié séparément sur le système installé.
+
+![Graphite — 1.28](images/control-processes-1.28-graphite.png)
+
+[System — 1.28](images/control-processes-1.28-system.png)
 
 ## Nouveautés de la version 1.27 — libérer plusieurs processus par le menu contextuel
 
