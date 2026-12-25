@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.28
+# VRAM GPU Desk 1.29
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Notfallmodus bei Überhitzung.** Ein optionaler Modus kann GPU-intensive Anwendungen zwangsweise schließen, um die Last zu senken. Er ist bei jedem Start AUS; das erzwungene Schließen kann zum Verlust ungespeicherter Arbeit führen.
 
 ## Wichtigste Funktionen
+
+- Eigene Laufzeitspalte in Stunden und Minuten, numerisch sortierbar und ohne Zurücksetzen beim Aktualisieren.
 
 - Ein gemeinsamer Steuerungsprozess statt doppelter Hilfsprozesse.
 
@@ -37,7 +39,7 @@
 - Zwei NVIDIA-Bereiche mit unabhängigen Einstellungen; die Steuerung der zweiten GPU ist experimentell.
 - Warnung bei Steuerungsverlust und manuelle Wiederholung; Wiederherstellung ist für neue Einstellungen EIN, gespeichertes AUS bleibt erhalten.
 
-Version **1.28** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+Version **1.29** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
 
 
 **RAM, CPU und optionale Überwachung intelligenter/AI-Netzteile**
@@ -49,6 +51,20 @@ Version **1.28** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.28-Setup-x64.e
 Kompatibilität: Sensorabfragen mit MSI MPG Ai1300TS an Hardware geprüft; für Ai1600TS, ausgewählte Corsair HXi/RMi und Thermaltake DPS G/iRGB PLUS sind Protokollleser implementiert, deren Hardwareprüfung noch aussteht.
 
 ![VRAM GPU Desk — Graphitdesign](images/dashboard-graphite.png)
+
+## Neu in 1.29 — Laufzeit in der GPU-Prozessliste
+
+**Stunden und Minuten je Prozess.** Eine eigene Spalte zeigt die Laufzeit jeder Anwendung bzw. jedes Dienstprozesses während dieser VRAM-Sitzung. Bereits beim VRAM-Start laufende Prozesse werden ab diesem Start gezählt; später gestartete Prozesse ab ihrer eigenen Erstellungszeit.
+
+**Prozessidentität und numerische Sortierung.** Aktualisieren, Filtern und Sortieren setzen den Zähler nicht zurück. Wiederverwendete PIDs werden anhand der Prozessidentität unterschieden; derselbe Prozess auf mehreren GPUs hat dieselbe Laufzeit. Ein VRAM-Neustart beginnt eine neue Zählung. Fehlende oder ungültige Erstellungszeiten erscheinen als **—**.
+
+Bei Diensten gilt die Zeit des zugehörigen Prozesses, nicht ein eigener Timer für einen im gemeinsamen Host neu gestarteten Dienst. Der gemeinsame Controller aus 1.28, die erzwungene Mehrfachfreigabe und konfigurierbare Schnellschaltflächen bleiben erhalten. Erzwungenes Schließen kann ungespeicherte Daten verlieren.
+
+Synthetische Demonstration: Laufzeitspalte und aktivierte Netzteilkarte mit Leistung und Strömen beider Anschlüsse.
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
 
 ## Neu in 1.28 — ein gemeinsamer Controller, keine doppelten Helfer
 

@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.28
+# VRAM GPU Desk 1.29
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **과열 비상 모드.** 선택 사항인 이 모드는 과열이 감지되면 GPU 부하가 높은 앱을 강제로 종료하여 부하를 줄일 수 있습니다. 앱을 시작할 때마다 꺼져 있으며, 강제 종료 시 저장하지 않은 작업이 손실될 수 있습니다.
 
 ## 주요 기능
+
+- 시간과 분으로 표시하는 별도 실행 시간 열: 숫자 정렬을 지원하며 새로 고쳐도 초기화되지 않습니다.
 
 - 중복 보조 프로세스를 통합한 하나의 공통 제어기. 검증된 단일 GPU 설치 환경에서 프로세스가 15개에서 4개로 줄었습니다.
 
@@ -37,7 +39,7 @@
 - 독립 설정을 갖춘 NVIDIA 패널 두 개; 두 번째 GPU 제어는 실험 기능입니다.
 - 제어 손실 경고와 수동 재시도; 새 설정은 복구가 켜지며 명시적으로 저장한 끄기는 유지됩니다.
 
-[Windows 설치 프로그램 다운로드](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [설치 프로그램 ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+[Windows 설치 프로그램 다운로드](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [설치 프로그램 ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
 
 
 **RAM, CPU 및 선택적 스마트/AI 전원 모니터링**
@@ -50,6 +52,20 @@
 
 ![VRAM GPU Desk — 그래파이트 테마](images/dashboard-graphite.png)
 
+
+## 1.29의 새 기능 — GPU 프로세스 목록의 실행 시간
+
+**프로세스별 시간과 분.** 별도 열에 이번 VRAM 세션에서 각 앱 또는 서비스 호스트 프로세스가 실행된 시간이 표시됩니다. VRAM 시작 전에 실행 중이던 프로세스는 VRAM 시작부터, 이후 프로세스는 자신의 생성 시점부터 계산합니다.
+
+**프로세스 식별과 숫자 정렬.** 새로 고침, 필터링, 정렬은 타이머를 초기화하지 않습니다. 재사용된 PID는 프로세스 신원으로 구분하며 여러 GPU에 표시된 동일 프로세스는 같은 시간을 공유합니다. VRAM을 재시작하면 새로 계산합니다. 생성 시간이 없거나 유효하지 않으면 **—**를 표시합니다.
+
+서비스의 값은 해당 호스트 프로세스의 시간이며 공유 호스트 내부에서 재시작된 서비스의 개별 타이머가 아닙니다. 1.28의 통합 컨트롤러, 여러 행 강제 해제와 설정 가능한 빠른 버튼은 유지됩니다. 강제 종료 시 저장하지 않은 작업이 손실될 수 있습니다.
+
+합성 데모: 실행 시간 열과 전력 및 두 커넥터 전류를 표시하는 활성 PSU 카드.
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
 
 ## 1.28의 새로운 기능 — 통합 제어기와 프로세스 감소
 

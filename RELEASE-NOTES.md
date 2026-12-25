@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.29
+
+## New in 1.29 — application runtime in the GPU process list
+
+**Hours and minutes beside each process.** A separate runtime column shows how long each listed application or service-host process has been running during this VRAM session. Processes already running when VRAM starts are counted from VRAM startup; later processes are counted from their own creation time.
+
+**Stable process identity and numeric sorting.** Refreshing, filtering or sorting does not restart the counter. Reused PIDs are distinguished by process identity, and rows for the same process on multiple GPUs share the same elapsed time. The count resets when VRAM restarts; an unavailable or invalid creation time is shown as **—**.
+
+For services, the value belongs to the containing process; it is not an independent timer for a service restarted inside a shared host. The unified controller from 1.28, multi-row forced release and configurable quick buttons are retained. Forced closure can lose unsaved work.
+
+Synthetic demonstration: the runtime column and enabled PSU card with power and both connector-current readings.
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+
 # VRAM GPU Desk 1.28
 
 ## New in 1.28 — one controller and fewer processes

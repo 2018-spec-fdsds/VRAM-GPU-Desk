@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.28
+# VRAM GPU Desk 1.29
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Mode d’urgence en cas de surchauffe.** Un mode facultatif peut forcer la fermeture d’applications sollicitant fortement le GPU pour réduire la charge. Il est DÉSACTIVÉ à chaque lancement ; la fermeture forcée peut faire perdre du travail non enregistré.
 
 ## Fonctionnalités principales
+
+- Colonne distincte en heures et minutes, avec tri numérique et compteur conservé lors des actualisations.
 
 - Un seul processus de contrôle, avec suppression des anciens auxiliaires en double.
 
@@ -37,7 +39,7 @@
 - Deux panneaux NVIDIA avec des réglages indépendants ; le contrôle du second GPU est expérimental.
 - Avertissement de perte de contrôle et nouvelle tentative manuelle ; récupération ACTIVÉE pour les nouveaux réglages, arrêt enregistré respecté.
 
-Version **1.28** · [Installation Windows](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+Version **1.29** · [Installation Windows](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
 
 
 **RAM, CPU et surveillance facultative des alimentations intelligentes/AI**
@@ -49,6 +51,20 @@ Version **1.28** · [Installation Windows](downloads/VRAM-GPU-Desk-1.28-Setup-x6
 Compatibilité : capteurs MSI MPG Ai1300TS vérifiés sur matériel réel ; lecteurs qualifiés pour Ai1600TS et certains Corsair HXi/RMi et Thermaltake DPS G/iRGB PLUS, dont la validation matérielle reste à faire.
 
 ![VRAM GPU Desk — thème graphite](images/dashboard-graphite.png)
+
+## Nouveautés de 1.29 — durée dans la liste des processus GPU
+
+**Heures et minutes pour chaque processus.** Une colonne distincte indique la durée de chaque application ou processus de service pendant cette session VRAM. Les processus déjà actifs sont comptés depuis le démarrage de VRAM ; les suivants, depuis leur propre création.
+
+**Identité du processus et tri numérique.** Actualiser, filtrer ou trier ne remet pas le compteur à zéro. Les PID réutilisés sont distingués par l’identité du processus ; un même processus sur plusieurs GPU partage la même durée. Redémarrer VRAM lance un nouveau décompte. Une date de création absente ou invalide affiche **—**.
+
+Pour les services, la valeur correspond au processus hôte, pas à un compteur indépendant pour un service redémarré dans un hôte partagé. Le contrôleur unifié de 1.28, la libération forcée de plusieurs lignes et les boutons rapides configurables sont conservés. Une fermeture forcée peut perdre le travail non enregistré.
+
+Démonstration synthétique : colonne de durée et carte d’alimentation activée avec puissance et courants des deux connecteurs.
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
 
 ## Nouveautés de 1.28 — contrôleur unifié et suppression des doublons
 

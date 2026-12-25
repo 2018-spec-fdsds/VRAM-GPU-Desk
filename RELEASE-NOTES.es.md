@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.29
+
+## Novedades de 1.29 — tiempo de ejecución en la lista de procesos GPU
+
+**Horas y minutos para cada proceso.** Una columna independiente muestra el tiempo de cada aplicación o proceso de servicio durante esta sesión de VRAM. Los procesos que ya estaban activos se cuentan desde el inicio de VRAM; los posteriores, desde su propia creación.
+
+**Identidad del proceso y ordenación numérica.** Actualizar, filtrar u ordenar no reinicia el contador. Los PID reutilizados se distinguen por la identidad del proceso; un mismo proceso en varias GPU comparte el tiempo. Reiniciar VRAM inicia un nuevo cómputo. Si la fecha de creación falta o es inválida, aparece **—**.
+
+Para los servicios se muestra el tiempo de su proceso, no un temporizador independiente de un servicio reiniciado dentro de un host compartido. Se conservan el controlador unificado de 1.28, la liberación forzada de varias filas y los botones rápidos configurables. El cierre forzado puede perder trabajo sin guardar.
+
+Demostración sintética: columna de tiempo y tarjeta de fuente activada con potencia y corrientes de ambos conectores.
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+
 # VRAM GPU Desk 1.28
 
 ## Novedades de 1.28 — controlador unificado y eliminación de duplicados

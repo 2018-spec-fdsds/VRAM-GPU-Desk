@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.28
+# VRAM GPU Desk 1.29
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Emergency mode for overheating.** An optional mode can force-close GPU-intensive applications to reduce load when overheating is detected. It is OFF at every launch; forced closure can lose unsaved work.
 
 ## Key features
+
+- A separate hours-and-minutes runtime column, with numeric sorting and stable values across refreshes.
 
 - One shared controller, without duplicate helper pairs; the verified single-GPU installation uses 4 processes instead of 15.
 
@@ -37,7 +39,7 @@
 - Two NVIDIA GPU panels with independent settings; second GPU control is experimental.
 - Control-loss warning and manual retry; forced recovery is ON for new settings, with saved OFF choices preserved.
 
-Version **1.28** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+Version **1.29** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
 
 
 **RAM, CPU and optional smart/AI PSU monitoring**
@@ -49,6 +51,20 @@ Version **1.28** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.28-Se
 Compatibility: MSI MPG Ai1300TS sensor reads verified on hardware; Ai1600TS, selected Corsair HXi/RMi and Thermaltake DPS G/iRGB PLUS have qualified readers, with physical validation still pending for those models.
 
 ![VRAM GPU Desk — graphite theme](images/dashboard-graphite.png)
+
+## New in 1.29 — application runtime in the GPU process list
+
+**Hours and minutes beside each process.** A separate runtime column shows how long each listed application or service-host process has been running during this VRAM session. Processes already running when VRAM starts are counted from VRAM startup; later processes are counted from their own creation time.
+
+**Stable process identity and numeric sorting.** Refreshing, filtering or sorting does not restart the counter. Reused PIDs are distinguished by process identity, and rows for the same process on multiple GPUs share the same elapsed time. The count resets when VRAM restarts; an unavailable or invalid creation time is shown as **—**.
+
+For services, the value belongs to the containing process; it is not an independent timer for a service restarted inside a shared host. The unified controller from 1.28, multi-row forced release and configurable quick buttons are retained. Forced closure can lose unsaved work.
+
+Synthetic demonstration: the runtime column and enabled PSU card with power and both connector-current readings.
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
 
 ## New in 1.28 — one controller and fewer processes
 

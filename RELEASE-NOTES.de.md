@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.29
+
+## Neu in 1.29 — Laufzeit in der GPU-Prozessliste
+
+**Stunden und Minuten je Prozess.** Eine eigene Spalte zeigt die Laufzeit jeder Anwendung bzw. jedes Dienstprozesses während dieser VRAM-Sitzung. Bereits beim VRAM-Start laufende Prozesse werden ab diesem Start gezählt; später gestartete Prozesse ab ihrer eigenen Erstellungszeit.
+
+**Prozessidentität und numerische Sortierung.** Aktualisieren, Filtern und Sortieren setzen den Zähler nicht zurück. Wiederverwendete PIDs werden anhand der Prozessidentität unterschieden; derselbe Prozess auf mehreren GPUs hat dieselbe Laufzeit. Ein VRAM-Neustart beginnt eine neue Zählung. Fehlende oder ungültige Erstellungszeiten erscheinen als **—**.
+
+Bei Diensten gilt die Zeit des zugehörigen Prozesses, nicht ein eigener Timer für einen im gemeinsamen Host neu gestarteten Dienst. Der gemeinsame Controller aus 1.28, die erzwungene Mehrfachfreigabe und konfigurierbare Schnellschaltflächen bleiben erhalten. Erzwungenes Schließen kann ungespeicherte Daten verlieren.
+
+Synthetische Demonstration: Laufzeitspalte und aktivierte Netzteilkarte mit Leistung und Strömen beider Anschlüsse.
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+
 # VRAM GPU Desk 1.28
 
 ## Neu in 1.28 — ein gemeinsamer Controller, keine doppelten Helfer

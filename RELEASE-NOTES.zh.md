@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.29
+
+## 1.29 新功能 — GPU 进程列表中的运行时间
+
+**每个进程的小时和分钟。** 独立的运行时间列显示每个应用或服务宿主进程在本次 VRAM 会话中的运行时长。启动 VRAM 前已运行的进程从 VRAM 启动时开始计时；之后启动的进程从自身创建时开始计时。
+
+**进程身份与数值排序。** 刷新、筛选和排序不会重置计时器。通过进程身份区分重复使用的 PID；同一进程在多个 GPU 上的行共享相同运行时间。重启 VRAM 后重新计时；创建时间不可用或无效时显示 **—**。
+
+对于服务，该值属于宿主进程，并非共享宿主内部重启服务的独立计时器。保留 1.28 的统一控制器、多行强制释放及可配置快捷按钮。强制关闭可能丢失未保存的工作。
+
+合成演示：运行时间列，以及显示功率和两个接口电流的已启用电源卡片。
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+
 # VRAM GPU Desk 1.28
 
 ## 1.28 新功能 — 统一控制器与更少的进程

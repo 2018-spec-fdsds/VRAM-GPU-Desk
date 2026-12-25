@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.28
+# VRAM GPU Desk 1.29
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **過熱時の緊急モード。** 任意のモードを有効にすると、過熱の検出時に GPU 負荷の高いアプリを強制終了し、負荷を下げることができます。起動のたびに無効になり、強制終了により未保存の作業が失われる場合があります。
 
 ## 主な機能
+
+- 時間と分を示す独立した稼働時間列。数値で並べ替えでき、更新しても計測はリセットされません。
 
 - 重複する補助プロセスを統合した共通コントローラー。検証済みの単一GPU環境では、プロセス数が15から4に減りました。
 
@@ -37,7 +39,7 @@
 - 独立設定を持つ2つの NVIDIA パネル。2基目の GPU 制御は実験的機能です。
 - 制御喪失の警告と手動再試行。新しい設定では復旧が有効になり、明示的に保存した無効設定は維持されます。
 
-[Windows インストーラー](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [インストーラー ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+[Windows インストーラー](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [インストーラー ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
 
 
 **RAM、CPU、任意のスマート/AI電源監視**
@@ -50,6 +52,20 @@
 
 ![VRAM GPU Desk — グラファイトテーマ](images/dashboard-graphite.png)
 
+
+## 1.29 の新機能 — GPU プロセス一覧の稼働時間
+
+**プロセスごとの時間と分。** 独立した列に、今回の VRAM セッション中の各アプリまたはサービスホストプロセスの稼働時間を表示します。VRAM 起動前から動作していたプロセスは VRAM 起動時から、その後のプロセスは自身の作成時刻から計測します。
+
+**プロセス識別と数値順の並べ替え。** 更新、絞り込み、並べ替えで計測はリセットされません。再利用された PID はプロセスの識別情報で区別し、複数 GPU に表示される同じプロセスは同じ時間を共有します。VRAM 再起動後は新たに計測します。作成時刻が不明または無効なら **—** を表示します。
+
+サービスではホストプロセスの時間を示し、共有ホスト内で再起動されたサービスの個別タイマーではありません。1.28 の統合コントローラー、複数行の強制解放、設定可能なクイックボタンは維持されます。強制終了すると未保存の作業が失われる場合があります。
+
+合成デモ：稼働時間列と、電力および両コネクターの電流を示す有効な電源カード。
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
 
 ## 1.28 の新機能 — 共通コントローラーとプロセス削減
 

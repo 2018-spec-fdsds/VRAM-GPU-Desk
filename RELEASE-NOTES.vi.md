@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.29
+
+## Mới trong 1.29 — thời gian chạy trong danh sách tiến trình GPU
+
+**Giờ và phút cho từng tiến trình.** Cột riêng hiển thị thời gian mỗi ứng dụng hoặc tiến trình chủ dịch vụ chạy trong phiên VRAM hiện tại. Tiến trình đã chạy trước khi mở VRAM được tính từ lúc mở VRAM; tiến trình mới được tính từ thời điểm tạo riêng của nó.
+
+**Danh tính tiến trình và sắp xếp theo số.** Làm mới, lọc và sắp xếp không đặt lại bộ đếm. PID được tái sử dụng được phân biệt bằng danh tính tiến trình; các dòng cùng một tiến trình trên nhiều GPU có cùng thời gian. Khởi động lại VRAM bắt đầu lượt đếm mới. Thời điểm tạo không có hoặc không hợp lệ sẽ hiển thị **—**.
+
+Với dịch vụ, giá trị thuộc tiến trình chủ, không phải bộ đếm riêng của dịch vụ được khởi động lại trong máy chủ dùng chung. Bộ điều khiển hợp nhất từ 1.28, giải phóng cưỡng bức nhiều dòng và các nút nhanh tùy chỉnh vẫn được giữ. Đóng cưỡng bức có thể làm mất công việc chưa lưu.
+
+Ví dụ tổng hợp: cột thời gian và thẻ PSU đang bật với công suất và dòng điện của cả hai đầu nối.
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+
 # VRAM GPU Desk 1.28
 
 ## Mới trong 1.28 — bộ điều khiển thống nhất và loại bỏ tiến trình trùng lặp

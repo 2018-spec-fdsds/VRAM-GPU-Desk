@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.28
+# VRAM GPU Desk 1.29
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Chế độ khẩn cấp khi quá nhiệt.** Một chế độ tùy chọn có thể buộc đóng ứng dụng tải nặng GPU để giảm tải. Chế độ này TẮT ở mỗi lần mở; việc buộc đóng có thể làm mất công việc chưa lưu.
 
 ## Tính năng chính
+
+- Cột thời gian riêng theo giờ và phút, sắp xếp theo số và giữ bộ đếm khi làm mới.
 
 - Một tiến trình điều khiển chung, loại bỏ các tiến trình phụ trùng lặp trước đây.
 
@@ -37,7 +39,7 @@
 - Hai bảng NVIDIA với thiết lập độc lập; điều khiển GPU thứ hai là tính năng thử nghiệm.
 - Cảnh báo mất điều khiển và thử lại thủ công; khôi phục BẬT cho cài đặt mới, giữ lựa chọn TẮT đã lưu.
 
-Phiên bản **1.28** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+Phiên bản **1.29** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
 
 
 **RAM, CPU và giám sát nguồn thông minh/AI tùy chọn**
@@ -50,6 +52,20 @@ Tương thích: cảm biến MSI MPG Ai1300TS đã được xác minh trên ph�
 
 ![VRAM GPU Desk — giao diện graphite](images/dashboard-graphite.png)
 
+
+## Mới trong 1.29 — thời gian chạy trong danh sách tiến trình GPU
+
+**Giờ và phút cho từng tiến trình.** Cột riêng hiển thị thời gian mỗi ứng dụng hoặc tiến trình chủ dịch vụ chạy trong phiên VRAM hiện tại. Tiến trình đã chạy trước khi mở VRAM được tính từ lúc mở VRAM; tiến trình mới được tính từ thời điểm tạo riêng của nó.
+
+**Danh tính tiến trình và sắp xếp theo số.** Làm mới, lọc và sắp xếp không đặt lại bộ đếm. PID được tái sử dụng được phân biệt bằng danh tính tiến trình; các dòng cùng một tiến trình trên nhiều GPU có cùng thời gian. Khởi động lại VRAM bắt đầu lượt đếm mới. Thời điểm tạo không có hoặc không hợp lệ sẽ hiển thị **—**.
+
+Với dịch vụ, giá trị thuộc tiến trình chủ, không phải bộ đếm riêng của dịch vụ được khởi động lại trong máy chủ dùng chung. Bộ điều khiển hợp nhất từ 1.28, giải phóng cưỡng bức nhiều dòng và các nút nhanh tùy chỉnh vẫn được giữ. Đóng cưỡng bức có thể làm mất công việc chưa lưu.
+
+Ví dụ tổng hợp: cột thời gian và thẻ PSU đang bật với công suất và dòng điện của cả hai đầu nối.
+
+![Graphite — 1.29](images/process-runtime-1.29-graphite.png)
+
+[System — 1.29](images/process-runtime-1.29-system.png)
 
 ## Mới trong 1.28 — bộ điều khiển thống nhất và loại bỏ tiến trình trùng lặp
 

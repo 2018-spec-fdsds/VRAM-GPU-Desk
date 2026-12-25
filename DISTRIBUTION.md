@@ -1,13 +1,19 @@
 # Distribution
 
-Current version: **1.28**, Windows x64.
+Current version: **1.29**, Windows x64.
 
-- [EXE installer](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe)
-- [Installer ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+- [EXE installer](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe)
+- [Installer ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
 - [SHA-256 index](SHA256SUMS.txt)
 - [Release notes](RELEASE-NOTES.md)
 
 The ZIP contains the same EXE installer, checksum, instructions and license. Java is included. It is an installer bundle; copying the archive does not register the protected Windows control component.
+
+## Process runtime in 1.29
+
+The process table now has a separate runtime column in hours and minutes, sorted numerically. A process already running when VRAM starts is counted from VRAM startup. A process created later is counted from its own creation time. Refresh, sorting and filtering do not reset the count; reopening VRAM starts a new counting session. Unknown or invalid creation times display **—**. A service row uses the containing process lifetime, not a separately measured service-restart timestamp.
+
+The unified controller, four-process architecture, independent control recovery, optional PSU power and connector-current readings, configurable quick buttons and batch context-menu release are retained. Forced closure can lose unsaved work.
 
 ## Unified control in 1.28
 
