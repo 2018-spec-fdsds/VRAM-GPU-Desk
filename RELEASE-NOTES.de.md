@@ -1,3 +1,23 @@
+# VRAM GPU Desk 2.0
+
+## Neu in 2.0 — Turbo-Ansicht
+
+Die **Turbo-Ansicht** kombiniert Anzeigen für VRAM-Belegung, GPU-Auslastung und Temperatur mit kleinen Verlaufsdiagrammen. Jeder Lüfter hat ein eigenes Symbol und eine Drehzahlanzeige in U/min.
+
+**Eine oder zwei NVIDIA-Grafikkarten.** Messwerte, Verlauf und Kühlungseinstellungen stehen im selben Fenster. Jede Karte hat eigene Anzeigen und Einstellungen. Die gemeinsamen Werte für RAM, CPU und das optionale Netzteilmonitoring erscheinen nur einmal.
+
+**Stromstärke am Netzteilanschluss.** Bei unterstützten Netzteilen wie dem MSI MPG Ai1300TS zeigt die Ansicht den höchsten Strom eines einzelnen Pins oder, falls diese Daten fehlen, den Gesamtstrom des Anschlusses. Bei **12 A** erscheint eine orangefarbene Flamme. Über **12 A** werden Flamme und Messwert rot. Die Anzeige lässt Hardwaregrenzwerte und Schutzeinstellungen unverändert.
+
+_Die Bildschirmfotos zeigen simulierte Messwerte._
+
+![Eine NVIDIA-Grafikkarte · Graphite](images/turbo-2.0-graphite.png)
+
+[Eine NVIDIA-Grafikkarte · System](images/turbo-2.0-system.png)
+
+![Zwei NVIDIA-Grafikkarten · Graphite](images/turbo-2.0-dual.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
+
 # VRAM GPU Desk 1.29.1
 
 ## Neu in 1.29.1 — Laufzeit aus echten Windows-Prozessdaten
@@ -32,7 +52,7 @@ Synthetische Demonstration: Laufzeitspalte und aktivierte Netzteilkarte mit Leis
 
 [System — 1.29](images/process-runtime-1.29-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Installer.zip)
 
 # VRAM GPU Desk 1.28
 

@@ -1,3 +1,23 @@
+# VRAM GPU Desk 2.0
+
+## Новое в 2.0 — панель «Турбо»
+
+На панели **«Турбо»** рядом со шкалами занятости VRAM, загрузки и температуры GPU видны мини-графики. У каждого вентилятора есть своя иконка и показания оборотов в минуту.
+
+**Одна или две видеокарты NVIDIA.** Текущие показатели, графики и настройки охлаждения собраны в одном окне. У каждой видеокарты свои шкалы и настройки. Общие показатели оперативной памяти, процессора и совместимого блока питания выводятся один раз.
+
+**Ток на разъёмах БП.** Для совместимых блоков питания, включая MSI MPG Ai1300TS, панель показывает максимальный ток на одном из контактов, а при отсутствии таких данных — общий ток разъёма. При **12 А** появляется оранжевый огонёк. **Выше 12 А** огонёк и цифры становятся красными. Эта индикация не меняет аппаратные лимиты и настройки защиты.
+
+_На снимках экрана показаны демонстрационные данные._
+
+![Одна видеокарта NVIDIA · Graphite](images/turbo-2.0-graphite-ru.png)
+
+[Одна видеокарта NVIDIA · System](images/turbo-2.0-system.png)
+
+![Две видеокарты NVIDIA · Graphite](images/turbo-2.0-dual-ru.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
+
 # VRAM GPU Desk 1.29.1
 
 ## Новое в 1.29.1 — время работы реальных процессов Windows
@@ -32,7 +52,7 @@
 
 [System — 1.29](images/process-runtime-1.29-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Installer.zip)
 
 # VRAM GPU Desk 1.28
 

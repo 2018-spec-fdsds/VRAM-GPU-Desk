@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29.1
+# VRAM GPU Desk 2.0
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Notfallmodus bei Überhitzung.** Ein optionaler Modus kann GPU-intensive Anwendungen zwangsweise schließen, um die Last zu senken. Er ist bei jedem Start AUS; das erzwungene Schließen kann zum Verlust ungespeicherter Arbeit führen.
 
 ## Wichtigste Funktionen
+
+- Die **Turbo-Ansicht** kombiniert Anzeigen für VRAM-Belegung, GPU-Auslastung und Temperatur mit kleinen Verlaufsdiagrammen. Jeder Lüfter hat ein eigenes Symbol und eine Drehzahlanzeige in U/min.
 
 - Eigene Laufzeitspalte in Stunden und Minuten, numerisch sortierbar und ohne Zurücksetzen beim Aktualisieren.
 
@@ -39,7 +41,7 @@
 - Zwei NVIDIA-Bereiche mit unabhängigen Einstellungen; die Steuerung der zweiten GPU ist experimentell.
 - Warnung bei Steuerungsverlust und manuelle Wiederholung; Wiederherstellung ist für neue Einstellungen EIN, gespeichertes AUS bleibt erhalten.
 
-Version **1.29.1** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+Version **2.0** · [Windows-Installer](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
 
 
 **RAM, CPU und optionale Überwachung intelligenter/AI-Netzteile**
@@ -50,7 +52,19 @@ Version **1.29.1** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.29.1-Setup-x
 
 Kompatibilität: Sensorabfragen mit MSI MPG Ai1300TS an Hardware geprüft; für Ai1600TS, ausgewählte Corsair HXi/RMi und Thermaltake DPS G/iRGB PLUS sind Protokollleser implementiert, deren Hardwareprüfung noch aussteht.
 
-![VRAM GPU Desk — Graphitdesign](images/dashboard-graphite.png)
+## Neu in 2.0 — Turbo-Ansicht
+
+**Eine oder zwei NVIDIA-Grafikkarten.** Messwerte, Verlauf und Kühlungseinstellungen stehen im selben Fenster. Jede Karte hat eigene Anzeigen und Einstellungen. Die gemeinsamen Werte für RAM, CPU und das optionale Netzteilmonitoring erscheinen nur einmal.
+
+**Stromstärke am Netzteilanschluss.** Bei unterstützten Netzteilen wie dem MSI MPG Ai1300TS zeigt die Ansicht den höchsten Strom eines einzelnen Pins oder, falls diese Daten fehlen, den Gesamtstrom des Anschlusses. Bei **12 A** erscheint eine orangefarbene Flamme. Über **12 A** werden Flamme und Messwert rot. Die Anzeige lässt Hardwaregrenzwerte und Schutzeinstellungen unverändert.
+
+_Die Bildschirmfotos zeigen simulierte Messwerte._
+
+![Eine NVIDIA-Grafikkarte · Graphite](images/dashboard-graphite.png)
+
+[Eine NVIDIA-Grafikkarte · System](images/turbo-2.0-system.png)
+
+![Zwei NVIDIA-Grafikkarten · Graphite](images/turbo-2.0-dual.png)
 
 ## Neu in 1.29.1 — Laufzeit aus echten Windows-Prozessdaten
 
@@ -342,7 +356,7 @@ Die Leerlauftemperatur ist **nicht** die Grenze unter Dauerlast. Umgebung, Firmw
 
 Für NVIDIA GeForce **RTX 30 / 40 / 50**. Messungen und Regelmöglichkeiten hängen von GPU und Treiber ab; nicht unterstützte Funktionen bleiben nicht verfügbar, statt simuliert zu werden.
 
-Windows 10/11 x64, .NET Framework 4.8 und unterstützter NVIDIA-Treiber. Java ist enthalten; separate Installation ist unnötig. Der angemeldete Benutzer muss Administrator mit normalem gefiltertem Desktop-Token sein. Setup fragt einmal UAC an und installiert in einem festen geschützten Program-Files-Verzeichnis. Anmeldedaten eines anderen Administrators werden nicht unterstützt. Zwei geschützte Aufgaben ohne automatische Trigger verwenden feste Steuerstarter und typisierte lokale Kommunikation. Der installierte Kanal soll Regelung ohne weitere UAC-Abfrage starten; bei fehlgeschlagener Authentifizierung bleibt sie nicht verfügbar, ohne andere Rechteerhöhung.
+Windows 10/11 x64, .NET Framework 4.8 und unterstützter NVIDIA-Treiber. Java ist enthalten; separate Installation ist unnötig. Der angemeldete Benutzer muss Administrator mit normalem gefiltertem Desktop-Token sein. Setup fragt einmal UAC an und installiert in einem festen geschützten Program-Files-Verzeichnis. Anmeldedaten eines anderen Administrators werden nicht unterstützt. Eine geschützte Windows-Aufgabe startet den gemeinsamen Controller bei Bedarf mit einem festen Starter und typisierter lokaler Kommunikation. Der installierte Kanal soll Regelung ohne weitere UAC-Abfrage starten; bei fehlgeschlagener Authentifizierung bleibt sie nicht verfügbar, ohne andere Rechteerhöhung.
 
 Treiberversionen und DLL-Hashes werden nicht per Zulassungsliste eingeschränkt. System-NVML muss die Offline-Signaturprüfung von Windows mit bestätigtem NVIDIA-Corporation-Unterzeichner, sicheren Pfaden und erforderlichen APIs bestehen. Treiberupdates brauchen keinen neuen Versions-/Hash-Eintrag. Fehlende lokale Vertrauensdaten können die Offline-Prüfung verhindern; die Anwendung lädt keine Zertifikate oder Treiber.
 

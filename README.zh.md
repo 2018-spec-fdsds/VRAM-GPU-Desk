@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29.1
+# VRAM GPU Desk 2.0
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **过热应急模式。** 可选模式可在检测到过热时强制关闭高 GPU 负载应用，以降低负载。每次启动时均为关闭状态；强制关闭可能导致未保存的数据丢失。
 
 ## 主要功能
+
+- **Turbo** 将显存占用率、GPU 负载和温度的仪表与迷你趋势图并排显示。每个风扇都有独立的图标和转速读数（RPM）。
 
 - 新增独立的小时和分钟运行时间列，支持数值排序，刷新时不会重置计时。
 
@@ -39,7 +41,7 @@
 - 两个独立设置的 NVIDIA 面板；第二块 GPU 的控制功能为实验性功能。
 - 控制丢失警告与手动重试；新设置默认开启恢复，保留已明确保存的关闭选择。
 
-[下载 Windows 安装程序](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [安装程序 ZIP 包](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+[下载 Windows 安装程序](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [安装程序 ZIP 包](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
 
 
 **RAM、CPU 与可选智能/AI 电源监测**
@@ -50,8 +52,19 @@
 
 兼容性：MSI MPG Ai1300TS 已通过实机传感器读取验证；Ai1600TS、部分 Corsair HXi/RMi 与 Thermaltake DPS G/iRGB PLUS 已有经过协议确认的读取模块，尚待实机验证。
 
-![VRAM GPU Desk — 石墨深色主题](images/dashboard-graphite.png)
+## 2.0 更新 — Turbo 仪表板
 
+**支持一张或两张 NVIDIA 显卡。** 可以在同一窗口中查看当前读数和近期变化，并调整散热设置。每张显卡都有独立的仪表和设置。整机的内存、CPU 和可选的电源监测数据只显示一次。
+
+**电源接口电流。** 对于 MSI MPG Ai1300TS 等受支持的电源，面板显示各针脚电流中的最大值。没有单个针脚的数据时，显示该接口的总电流。电流为 **12 A** 时会出现橙色火焰图标，超过 **12 A** 时，火焰和数字都变为红色。这项视觉提示不会更改硬件限值或保护设置。
+
+_截图采用模拟数据。_
+
+![一张 NVIDIA 显卡 · Graphite](images/dashboard-graphite.png)
+
+[一张 NVIDIA 显卡 · System](images/turbo-2.0-system.png)
+
+![两张 NVIDIA 显卡 · Graphite](images/turbo-2.0-dual.png)
 
 ## 1.29.1 更新 — 使用真实 Windows 进程日期计算运行时间
 
@@ -346,7 +359,7 @@ RAM 按现有刷新间隔更新，无需 UAC。缺失、无效或超过六秒的
 
 需要 Windows 10/11 x64、.NET Framework 4.8 和受支持的 NVIDIA 驱动。安装包已包含 Java 运行时，无需单独安装 Java。当前登录的 Windows 用户必须是管理员，并使用普通的受限桌面令牌。安装程序请求一次 UAC，将控制组件安装到固定且受保护的 Program Files 目录；不支持输入另一位管理员的凭据。
 
-两项受保护的任务仅按需启动，使用固定的控制启动器和类型明确的本地通信。安装后的通道设计为之后启动控制时无需再次显示 UAC；若无法通过身份验证，控制保持不可用，不会退回到另一次提权请求。
+一项受保护的 Windows 任务按需启动共享控制器，使用固定的启动器和类型明确的本地通信。安装后的通道设计为之后启动控制时无需再次显示 UAC；若无法通过身份验证，控制保持不可用，不会退回到另一次提权请求。
 
 驱动版本和 DLL 哈希不采用白名单。系统安装的 NVML 库必须通过离线 Windows 签名验证，签名者须为经过验证的 NVIDIA Corporation，并满足安全路径及所需 API 检查。驱动更新无需添加新版本或哈希。若所需信任数据未保存在本机，离线信任验证可能失败；应用不会下载证书或驱动。
 

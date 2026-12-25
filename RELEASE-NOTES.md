@@ -1,3 +1,23 @@
+# VRAM GPU Desk 2.0
+
+## New in 2.0 — Turbo dashboard
+
+**Turbo** pairs VRAM, GPU load and temperature gauges with mini-graphs. Each fan has its own icon and RPM reading.
+
+**One or two NVIDIA GPUs.** Compare current readings with recent trends and adjust cooling in the same window. With two cards, each has its own gauges and settings. The computer’s RAM, CPU and optional power supply readings appear once.
+
+**PSU connector current.** On supported power supplies such as the MSI MPG Ai1300TS, the panel shows the highest current on any pin when available, otherwise the connector total. At **12 A** an orange flame appears. Above **12 A** both the flame and the reading turn red. These visual cues leave hardware limits and protection settings unchanged.
+
+_The screenshots use simulated readings._
+
+![One NVIDIA GPU · Graphite](images/turbo-2.0-graphite.png)
+
+[One NVIDIA GPU · System](images/turbo-2.0-system.png)
+
+![Two NVIDIA GPUs · Graphite](images/turbo-2.0-dual.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
+
 # VRAM GPU Desk 1.29.1
 
 ## New in 1.29.1 — runtime values from real Windows process dates
@@ -32,7 +52,7 @@ Synthetic demonstration: the runtime column and enabled PSU card with power and 
 
 [System — 1.29](images/process-runtime-1.29-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Installer.zip)
 
 # VRAM GPU Desk 1.28
 

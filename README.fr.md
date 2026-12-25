@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29.1
+# VRAM GPU Desk 2.0
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Mode d’urgence en cas de surchauffe.** Un mode facultatif peut forcer la fermeture d’applications sollicitant fortement le GPU pour réduire la charge. Il est DÉSACTIVÉ à chaque lancement ; la fermeture forcée peut faire perdre du travail non enregistré.
 
 ## Fonctionnalités principales
+
+- Le tableau de bord **Turbo** associe des jauges de mémoire vidéo, de charge du GPU et de température à des mini-graphiques. Chaque ventilateur a son icône et sa vitesse en tr/min.
 
 - Colonne distincte en heures et minutes, avec tri numérique et compteur conservé lors des actualisations.
 
@@ -39,7 +41,7 @@
 - Deux panneaux NVIDIA avec des réglages indépendants ; le contrôle du second GPU est expérimental.
 - Avertissement de perte de contrôle et nouvelle tentative manuelle ; récupération ACTIVÉE pour les nouveaux réglages, arrêt enregistré respecté.
 
-Version **1.29.1** · [Installation Windows](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+Version **2.0** · [Installation Windows](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
 
 
 **RAM, CPU et surveillance facultative des alimentations intelligentes/AI**
@@ -50,7 +52,19 @@ Version **1.29.1** · [Installation Windows](downloads/VRAM-GPU-Desk-1.29.1-Setu
 
 Compatibilité : capteurs MSI MPG Ai1300TS vérifiés sur matériel réel ; lecteurs qualifiés pour Ai1600TS et certains Corsair HXi/RMi et Thermaltake DPS G/iRGB PLUS, dont la validation matérielle reste à faire.
 
-![VRAM GPU Desk — thème graphite](images/dashboard-graphite.png)
+## Nouveautés de la version 2.0 — tableau de bord Turbo
+
+**Une ou deux cartes NVIDIA.** Suivez les mesures et leur évolution tout en réglant le refroidissement dans la même fenêtre. Chaque carte dispose de ses propres jauges et réglages. Les données de la RAM, du processeur et du bloc d’alimentation, si son suivi est activé, ne s’affichent qu’une fois.
+
+**Intensité du courant aux connecteurs du bloc d’alimentation.** Avec un bloc compatible comme le MSI MPG Ai1300TS, le tableau affiche l’intensité la plus élevée parmi les broches ou, à défaut, l’intensité totale du connecteur. À **12 A**, une flamme orange apparaît. Au-delà de **12 A**, la flamme et les chiffres deviennent rouges. Ce repère visuel ne modifie ni les seuils matériels ni les réglages de protection.
+
+_Les captures d’écran présentent des mesures simulées._
+
+![Une carte NVIDIA · Graphite](images/dashboard-graphite.png)
+
+[Une carte NVIDIA · System](images/turbo-2.0-system.png)
+
+![Deux cartes NVIDIA · Graphite](images/turbo-2.0-dual.png)
 
 ## Nouveautés de 1.29.1 — durée avec les dates réelles des processus Windows
 
@@ -342,7 +356,7 @@ La température au repos **n’est pas** la limite en charge soutenue. Ambiance,
 
 Pour NVIDIA GeForce **RTX 30 / 40 / 50**. Mesures et commandes dépendent du GPU et du pilote ; les commandes non prises en charge restent indisponibles, sans simulation.
 
-Windows 10/11 x64, .NET Framework 4.8 et pilote NVIDIA compatible. Le runtime Java est inclus, sans installation séparée. L’utilisateur Windows connecté doit être administrateur avec un jeton de bureau filtré normal. L’installation demande UAC une fois et utilise un répertoire Program Files fixe et protégé. Les identifiants d’un autre administrateur ne sont pas pris en charge. Deux tâches protégées, uniquement à la demande, utilisent des lanceurs fixes et une communication locale typée. Le canal installé vise un démarrage sans nouvelle demande UAC ; si l’authentification échoue, la régulation reste indisponible sans autre élévation.
+Windows 10/11 x64, .NET Framework 4.8 et pilote NVIDIA compatible. Le runtime Java est inclus, sans installation séparée. L’utilisateur Windows connecté doit être administrateur avec un jeton de bureau filtré normal. L’installation demande UAC une fois et utilise un répertoire Program Files fixe et protégé. Les identifiants d’un autre administrateur ne sont pas pris en charge. Une tâche Windows protégée démarre le contrôleur commun à la demande, avec un lanceur fixe et une communication locale typée. Le canal installé vise un démarrage sans nouvelle demande UAC ; si l’authentification échoue, la régulation reste indisponible sans autre élévation.
 
 Pas de liste d’autorisation limitant versions de pilote ou empreintes DLL. NVML système doit réussir la vérification hors ligne de signature Windows avec signataire NVIDIA Corporation confirmé, chemins sûrs et API requises. Un nouveau pilote ne nécessite pas d’ajouter version/empreinte. L’absence de données de confiance locales peut empêcher la vérification ; l’application ne télécharge ni certificats ni pilotes.
 

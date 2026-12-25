@@ -1,3 +1,23 @@
+# VRAM GPU Desk 2.0
+
+## 2.0 업데이트 — Turbo 대시보드
+
+**Turbo** 대시보드는 VRAM 사용률, GPU 부하, 온도 계기판과 미니 그래프를 함께 표시합니다. 각 팬의 아이콘과 회전 속도(RPM)도 따로 볼 수 있습니다.
+
+**NVIDIA 그래픽 카드 한 장 또는 두 장.** 한 창에서 현재 수치와 최근 추이를 비교하고 냉각 설정을 조절할 수 있습니다. 각 카드에 별도의 계기판과 설정이 있습니다. 시스템 RAM과 CPU, 선택적으로 모니터링하는 전원 공급 장치의 수치는 한 번만 표시됩니다.
+
+**전원 공급 장치 커넥터 전류.** MSI MPG Ai1300TS 등 지원되는 전원 공급 장치에서는 핀별 전류 중 가장 높은 값을 표시합니다. 핀별 데이터가 없으면 커넥터의 총전류를 표시합니다. **12 A**에서 주황색 불꽃이 나타나고 **12 A를 초과**하면 불꽃과 숫자가 모두 빨간색으로 바뀝니다. 이 시각적 표시는 하드웨어 한도나 보호 설정을 변경하지 않습니다.
+
+_스크린샷에는 모의 측정값이 사용되었습니다._
+
+![NVIDIA 그래픽 카드 한 장 · Graphite](images/turbo-2.0-graphite.png)
+
+[NVIDIA 그래픽 카드 한 장 · System](images/turbo-2.0-system.png)
+
+![NVIDIA 그래픽 카드 두 장 · Graphite](images/turbo-2.0-dual.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
+
 # VRAM GPU Desk 1.29.1
 
 ## 1.29.1 업데이트 — 실제 Windows 프로세스 날짜로 실행 시간 표시
@@ -32,7 +52,7 @@
 
 [System — 1.29](images/process-runtime-1.29-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Installer.zip)
 
 # VRAM GPU Desk 1.28
 

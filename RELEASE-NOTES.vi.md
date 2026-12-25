@@ -1,3 +1,23 @@
+# VRAM GPU Desk 2.0
+
+## Điểm mới trong 2.0 — bảng điều khiển Turbo
+
+Bảng điều khiển **Turbo** hiển thị biểu đồ nhỏ bên cạnh các đồng hồ đo mức sử dụng VRAM, tải GPU và nhiệt độ. Mỗi quạt có biểu tượng riêng và số vòng quay mỗi phút (RPM).
+
+**Một hoặc hai card NVIDIA.** Bạn có thể so sánh số liệu hiện tại với xu hướng gần đây và điều chỉnh chế độ làm mát trong cùng một cửa sổ. Mỗi card có đồng hồ và cài đặt riêng. Các chỉ số chung của RAM, CPU và bộ nguồn nếu bật theo dõi chỉ xuất hiện một lần.
+
+**Dòng điện tại đầu nối bộ nguồn.** Với các bộ nguồn tương thích như MSI MPG Ai1300TS, bảng hiển thị giá trị dòng điện cao nhất trong số các chân cắm hoặc tổng dòng điện của đầu nối nếu không có dữ liệu từng chân. Ở mức **12 A**, biểu tượng ngọn lửa màu cam xuất hiện. Khi vượt **12 A**, cả ngọn lửa và chữ số đều chuyển sang màu đỏ. Dấu hiệu này không thay đổi giới hạn phần cứng hay cài đặt bảo vệ.
+
+_Ảnh chụp màn hình sử dụng số liệu mô phỏng._
+
+![Một card NVIDIA · Graphite](images/turbo-2.0-graphite.png)
+
+[Một card NVIDIA · System](images/turbo-2.0-system.png)
+
+![Hai card NVIDIA · Graphite](images/turbo-2.0-dual.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
+
 # VRAM GPU Desk 1.29.1
 
 ## Mới trong 1.29.1 — thời gian chạy từ ngày tiến trình Windows thực tế
@@ -32,7 +52,7 @@ Ví dụ tổng hợp: cột thời gian và thẻ PSU đang bật với công s
 
 [System — 1.29](images/process-runtime-1.29-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Installer.zip)
 
 # VRAM GPU Desk 1.28
 

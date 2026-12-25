@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29.1
+# VRAM GPU Desk 2.0
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Modalità di emergenza per surriscaldamento.** Una modalità facoltativa può forzare la chiusura di applicazioni che caricano molto la GPU per ridurne il carico. È DISATTIVATA a ogni avvio; la chiusura forzata può causare la perdita del lavoro non salvato.
 
 ## Funzionalità principali
+
+- Il pannello **Turbo** affianca minigrafici agli indicatori di occupazione della VRAM, carico e temperatura della GPU. Ogni ventola ha un’icona e indica la velocità in giri/min.
 
 - Colonna separata in ore e minuti, ordinamento numerico e contatore conservato durante gli aggiornamenti.
 
@@ -39,7 +41,7 @@
 - Due pannelli NVIDIA con impostazioni indipendenti; il controllo della seconda GPU è sperimentale.
 - Avviso di perdita del controllo e nuovo tentativo manuale; ripristino ATTIVO per le nuove impostazioni, disattivazione salvata rispettata.
 
-Versione **1.29.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+Versione **2.0** · [Installer Windows](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
 
 
 **RAM, CPU e monitoraggio opzionale di alimentatori intelligenti/AI**
@@ -50,7 +52,19 @@ Versione **1.29.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.29.1-Setup-
 
 Compatibilità: sensori MSI MPG Ai1300TS verificati su hardware reale; lettori qualificati per Ai1600TS e alcuni Corsair HXi/RMi e Thermaltake DPS G/iRGB PLUS, con verifica fisica ancora da effettuare.
 
-![VRAM GPU Desk — tema grafite](images/dashboard-graphite.png)
+## Novità della versione 2.0 — pannello Turbo
+
+**Una o due schede NVIDIA.** Puoi confrontare i valori attuali con l’andamento recente e regolare il raffreddamento nella stessa finestra. Ogni scheda ha indicatori e impostazioni indipendenti. I dati di RAM, CPU e alimentatore, se monitorato, compaiono una volta sola.
+
+**Corrente sui connettori dell’alimentatore.** Con alimentatori compatibili come MSI MPG Ai1300TS, il pannello mostra la corrente più alta tra i singoli pin oppure, in assenza di questi dati, il totale del connettore. A **12 A** compare una fiamma arancione. Oltre **12 A** la fiamma e le cifre diventano rosse. Questa indicazione visiva lascia invariati i limiti hardware e le impostazioni di protezione.
+
+_Le schermate mostrano dati simulati._
+
+![Una scheda NVIDIA · Graphite](images/dashboard-graphite.png)
+
+[Una scheda NVIDIA · System](images/turbo-2.0-system.png)
+
+![Due schede NVIDIA · Graphite](images/turbo-2.0-dual.png)
 
 ## Novità in 1.29.1 — durata con date reali dei processi Windows
 
@@ -342,7 +356,7 @@ La temperatura a riposo **non** è il limite sotto carico prolungato. Ambiente, 
 
 Per NVIDIA GeForce **RTX 30 / 40 / 50**. Monitoraggio e controlli dipendono da GPU e driver; quelli non supportati restano indisponibili, senza simulazione.
 
-Windows 10/11 x64, .NET Framework 4.8 e driver NVIDIA compatibile. Java è incluso, senza installazione separata. L’utente Windows connesso deve essere amministratore con normale token desktop filtrato. L’installer chiede UAC una volta e installa il componente in una cartella Program Files fissa e protetta; non supporta credenziali di un altro amministratore. Due attività protette, solo su richiesta, usano launcher fissi e comunicazione locale tipizzata. Il canale installato è progettato per avviare il controllo senza altre richieste UAC; se l’autenticazione fallisce, resta indisponibile senza altra elevazione.
+Windows 10/11 x64, .NET Framework 4.8 e driver NVIDIA compatibile. Java è incluso, senza installazione separata. L’utente Windows connesso deve essere amministratore con normale token desktop filtrato. L’installer chiede UAC una volta e installa il componente in una cartella Program Files fissa e protetta; non supporta credenziali di un altro amministratore. Un’attività protetta di Windows avvia il controller condiviso su richiesta, con un launcher fisso e comunicazione locale tipizzata. Il canale installato è progettato per avviare il controllo senza altre richieste UAC; se l’autenticazione fallisce, resta indisponibile senza altra elevazione.
 
 Versioni del driver e hash DLL non sono limitati da una lista autorizzata. NVML di sistema deve superare firma Windows offline con firmatario NVIDIA Corporation verificato, percorsi sicuri e API richieste. Aggiornare il driver non richiede nuovi hash/versioni. La verifica può fallire se mancano dati locali di attendibilità; l’app non scarica certificati o driver.
 

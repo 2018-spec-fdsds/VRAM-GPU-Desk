@@ -1,3 +1,23 @@
+# VRAM GPU Desk 2.0
+
+## 2.0 में नया — Turbo डैशबोर्ड
+
+**Turbo** डैशबोर्ड पर VRAM के उपयोग, GPU के लोड और तापमान के मीटर के साथ छोटे ग्राफ़ दिखते हैं। हर पंखे का अपना आइकन है और उसकी गति RPM में दिखती है।
+
+**एक या दो NVIDIA ग्राफ़िक्स कार्ड।** एक ही विंडो में मौजूदा आँकड़ों की तुलना हाल के रुझान से करें और कूलिंग की सेटिंग बदलें। हर कार्ड के मीटर और सेटिंग अलग हैं। सिस्टम की RAM, CPU और वैकल्पिक पावर सप्लाई मॉनिटर के आँकड़े सिर्फ़ एक बार दिखते हैं।
+
+**पावर सप्लाई के कनेक्टर का करंट।** MSI MPG Ai1300TS जैसी समर्थित पावर सप्लाई में पैनल सभी पिनों में से सबसे ज़्यादा करंट वाली पिन की रीडिंग दिखाता है। अलग-अलग पिनों का डेटा उपलब्ध न होने पर कनेक्टर का कुल करंट दिखता है। **12 A** पर नारंगी लौ दिखती है। **12 A से ज़्यादा** होने पर लौ और अंक दोनों लाल हो जाते हैं। इस संकेत से हार्डवेयर की सीमाएँ या सुरक्षा सेटिंग नहीं बदलतीं।
+
+_स्क्रीनशॉट में उदाहरण के लिए काल्पनिक आँकड़े दिखाए गए हैं।_
+
+![एक NVIDIA ग्राफ़िक्स कार्ड · Graphite](images/turbo-2.0-graphite.png)
+
+[एक NVIDIA ग्राफ़िक्स कार्ड · System](images/turbo-2.0-system.png)
+
+![दो NVIDIA ग्राफ़िक्स कार्ड · Graphite](images/turbo-2.0-dual.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
+
 # VRAM GPU Desk 1.29.1
 
 ## 1.29.1 में नया — वास्तविक Windows प्रक्रिया तिथियों से चलने का समय
@@ -32,7 +52,7 @@
 
 [System — 1.29](images/process-runtime-1.29-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Installer.zip)
 
 # VRAM GPU Desk 1.28
 

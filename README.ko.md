@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29.1
+# VRAM GPU Desk 2.0
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **과열 비상 모드.** 선택 사항인 이 모드는 과열이 감지되면 GPU 부하가 높은 앱을 강제로 종료하여 부하를 줄일 수 있습니다. 앱을 시작할 때마다 꺼져 있으며, 강제 종료 시 저장하지 않은 작업이 손실될 수 있습니다.
 
 ## 주요 기능
+
+- **Turbo** 대시보드는 VRAM 사용률, GPU 부하, 온도 계기판과 미니 그래프를 함께 표시합니다. 각 팬의 아이콘과 회전 속도(RPM)도 따로 볼 수 있습니다.
 
 - 시간과 분으로 표시하는 별도 실행 시간 열: 숫자 정렬을 지원하며 새로 고쳐도 초기화되지 않습니다.
 
@@ -39,7 +41,7 @@
 - 독립 설정을 갖춘 NVIDIA 패널 두 개; 두 번째 GPU 제어는 실험 기능입니다.
 - 제어 손실 경고와 수동 재시도; 새 설정은 복구가 켜지며 명시적으로 저장한 끄기는 유지됩니다.
 
-[Windows 설치 프로그램 다운로드](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [설치 프로그램 ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+[Windows 설치 프로그램 다운로드](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [설치 프로그램 ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
 
 
 **RAM, CPU 및 선택적 스마트/AI 전원 모니터링**
@@ -50,8 +52,19 @@
 
 호환성: MSI MPG Ai1300TS 센서 읽기를 실물에서 검증했습니다. Ai1600TS와 일부 Corsair HXi/RMi 및 Thermaltake DPS G/iRGB PLUS는 프로토콜 리더가 구현되었지만 실물 검증은 남아 있습니다.
 
-![VRAM GPU Desk — 그래파이트 테마](images/dashboard-graphite.png)
+## 2.0 업데이트 — Turbo 대시보드
 
+**NVIDIA 그래픽 카드 한 장 또는 두 장.** 한 창에서 현재 수치와 최근 추이를 비교하고 냉각 설정을 조절할 수 있습니다. 각 카드에 별도의 계기판과 설정이 있습니다. 시스템 RAM과 CPU, 선택적으로 모니터링하는 전원 공급 장치의 수치는 한 번만 표시됩니다.
+
+**전원 공급 장치 커넥터 전류.** MSI MPG Ai1300TS 등 지원되는 전원 공급 장치에서는 핀별 전류 중 가장 높은 값을 표시합니다. 핀별 데이터가 없으면 커넥터의 총전류를 표시합니다. **12 A**에서 주황색 불꽃이 나타나고 **12 A를 초과**하면 불꽃과 숫자가 모두 빨간색으로 바뀝니다. 이 시각적 표시는 하드웨어 한도나 보호 설정을 변경하지 않습니다.
+
+_스크린샷에는 모의 측정값이 사용되었습니다._
+
+![NVIDIA 그래픽 카드 한 장 · Graphite](images/dashboard-graphite.png)
+
+[NVIDIA 그래픽 카드 한 장 · System](images/turbo-2.0-system.png)
+
+![NVIDIA 그래픽 카드 두 장 · Graphite](images/turbo-2.0-dual.png)
 
 ## 1.29.1 업데이트 — 실제 Windows 프로세스 날짜로 실행 시간 표시
 
@@ -346,7 +359,7 @@ NVIDIA GeForce **RTX 30 / 40 / 50** GPU용입니다. 모니터링과 사용 가�
 
 Windows 10/11 x64, .NET Framework 4.8, 지원되는 NVIDIA 드라이버가 필요합니다. 설치 프로그램에 Java 런타임이 포함되어 별도 Java 설치는 필요하지 않습니다. 현재 Windows 로그인 사용자는 일반적인 필터링된 데스크톱 토큰을 사용하는 관리자여야 합니다. 설치는 UAC를 한 번 요청하고 고정된 보호 Program Files 폴더에 제어 구성 요소를 설치합니다. 다른 관리자의 자격 증명을 입력하는 방식은 지원하지 않습니다.
 
-보호된 두 작업은 요청이 있을 때만 실행되며 고정 제어 런처와 형식이 지정된 로컬 통신을 사용합니다. 설치된 채널은 이후 제어 시작 시 추가 UAC 없이 동작하도록 설계되었습니다. 인증할 수 없으면 다른 권한 상승 창으로 전환하지 않고 제어를 사용할 수 없게 유지합니다.
+보호된 Windows 작업 하나가 요청 시 공유 컨트롤러를 시작하며 고정 런처와 형식이 지정된 로컬 통신을 사용합니다. 설치된 채널은 이후 제어 시작 시 추가 UAC 없이 동작하도록 설계되었습니다. 인증할 수 없으면 다른 권한 상승 창으로 전환하지 않고 제어를 사용할 수 없게 유지합니다.
 
 드라이버 버전과 DLL 해시는 허용 목록으로 제한하지 않습니다. 시스템에 설치된 NVML 라이브러리는 검증된 NVIDIA Corporation 서명자의 오프라인 Windows 서명 검사, 안전한 경로 검사, 필요한 API 검사를 통과해야 합니다. 드라이버 업데이트 때 새 버전이나 해시를 추가할 필요는 없습니다. 필요한 신뢰 데이터가 로컬에 없으면 오프라인 검증이 실패할 수 있으며, 앱은 인증서나 드라이버를 다운로드하지 않습니다.
 

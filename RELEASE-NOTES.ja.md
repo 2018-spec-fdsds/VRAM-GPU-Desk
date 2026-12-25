@@ -1,3 +1,23 @@
+# VRAM GPU Desk 2.0
+
+## 2.0 の新機能 — Turbo ダッシュボード
+
+**Turbo** ダッシュボードでは、VRAM 使用率、GPU 負荷、温度の各メーターにミニグラフを併記します。ファンごとにアイコンと回転数（RPM）を表示します。
+
+**NVIDIA GPU が 1 枚でも 2 枚でも。** 同じウィンドウで現在の値と最近の推移を見比べながら、冷却設定を調整できます。各 GPU に専用のメーターと設定があり、共通のメモリ、CPU、オプションの電源モニターの値は 1 か所にまとめて表示します。
+
+**電源コネクターの電流。** MSI MPG Ai1300TS などの対応電源では、各ピンの電流のうち最大の値を表示します。ピンごとのデータがない場合はコネクターの合計電流を表示します。**12 A** でオレンジ色の炎が現れ、**12 A を超える**と炎と数字が赤くなります。この表示でハードウェアの上限や保護設定が変わることはありません。
+
+_スクリーンショットには模擬データを使用しています。_
+
+![NVIDIA GPU 1 枚 · Graphite](images/turbo-2.0-graphite.png)
+
+[NVIDIA GPU 1 枚 · System](images/turbo-2.0-system.png)
+
+![NVIDIA GPU 2 枚 · Graphite](images/turbo-2.0-dual.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
+
 # VRAM GPU Desk 1.29.1
 
 ## 1.29.1 の更新 — 実際の Windows プロセス日時による稼働時間
@@ -32,7 +52,7 @@
 
 [System — 1.29](images/process-runtime-1.29-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Installer.zip)
 
 # VRAM GPU Desk 1.28
 

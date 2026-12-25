@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29.1
+# VRAM GPU Desk 2.0
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Emergency mode for overheating.** An optional mode can force-close GPU-intensive applications to reduce load when overheating is detected. It is OFF at every launch; forced closure can lose unsaved work.
 
 ## Key features
+
+- **Turbo** pairs VRAM, GPU load and temperature gauges with mini-graphs. Each fan has its own icon and RPM reading.
 
 - A separate hours-and-minutes runtime column, with numeric sorting and stable values across refreshes.
 
@@ -39,7 +41,7 @@
 - Two NVIDIA GPU panels with independent settings; second GPU control is experimental.
 - Control-loss warning and manual retry; forced recovery is ON for new settings, with saved OFF choices preserved.
 
-Version **1.29.1** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+Version **2.0** · [Download Windows installer](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
 
 
 **RAM, CPU and optional smart/AI PSU monitoring**
@@ -50,7 +52,19 @@ Version **1.29.1** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.29.
 
 Compatibility: MSI MPG Ai1300TS sensor reads verified on hardware; Ai1600TS, selected Corsair HXi/RMi and Thermaltake DPS G/iRGB PLUS have qualified readers, with physical validation still pending for those models.
 
-![VRAM GPU Desk — graphite theme](images/dashboard-graphite.png)
+## New in 2.0 — Turbo dashboard
+
+**One or two NVIDIA GPUs.** Compare current readings with recent trends and adjust cooling in the same window. With two cards, each has its own gauges and settings. The computer’s RAM, CPU and optional power supply readings appear once.
+
+**PSU connector current.** On supported power supplies such as the MSI MPG Ai1300TS, the panel shows the highest current on any pin when available, otherwise the connector total. At **12 A** an orange flame appears. Above **12 A** both the flame and the reading turn red. These visual cues leave hardware limits and protection settings unchanged.
+
+_The screenshots use simulated readings._
+
+![One NVIDIA GPU · Graphite](images/dashboard-graphite.png)
+
+[One NVIDIA GPU · System](images/turbo-2.0-system.png)
+
+![Two NVIDIA GPUs · Graphite](images/turbo-2.0-dual.png)
 
 ## New in 1.29.1 — runtime values from real Windows process dates
 
@@ -345,7 +359,7 @@ Idle temperature is **not** the temperature limit under sustained load. Ambient 
 
 For NVIDIA GeForce **RTX 30 / 40 / 50** GPUs. Monitoring and available controls depend on the GPU and driver; unsupported controls remain unavailable rather than being simulated.
 
-Windows 10/11 x64, .NET Framework 4.8 and a supported NVIDIA driver. The installer includes its Java runtime, so a separate Java installation is not required. The signed-in Windows user must be an administrator using a normal filtered desktop token. Setup requests UAC once and installs the control component in a fixed protected Program Files directory; entering credentials for a different administrator is not supported. Two GPU-control tasks and a separate read-only PSU task use protected, demand-only fixed launchers and typed local communication. The installed channel is designed to start control without a further UAC prompt; if it cannot be authenticated, control stays unavailable instead of falling back to another elevation prompt. Driver versions and DLL hashes are not allowlisted. The installed system NVML library must pass offline Windows signature verification with a verified NVIDIA Corporation signer, safe-path checks and the required API checks. Driver updates do not require adding a new version or hash. Offline trust verification can fail when required trust data is not available locally; no certificates or drivers are downloaded by the application.
+Windows 10/11 x64, .NET Framework 4.8 and a supported NVIDIA driver. The installer includes its Java runtime, so a separate Java installation is not required. The signed-in Windows user must be an administrator using a normal filtered desktop token. Setup requests UAC once and installs the control component in a fixed protected Program Files directory; entering credentials for a different administrator is not supported. One protected Windows task starts the shared controller on demand using a fixed launcher and typed local communication. The installed channel is designed to start control without a further UAC prompt; if it cannot be authenticated, control stays unavailable instead of falling back to another elevation prompt. Driver versions and DLL hashes are not allowlisted. The installed system NVML library must pass offline Windows signature verification with a verified NVIDIA Corporation signer, safe-path checks and the required API checks. Driver updates do not require adding a new version or hash. Offline trust verification can fail when required trust data is not available locally; no certificates or drivers are downloaded by the application.
 
 ## Installation and privacy
 

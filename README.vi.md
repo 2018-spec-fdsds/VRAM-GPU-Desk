@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29.1
+# VRAM GPU Desk 2.0
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -12,6 +12,8 @@
 - **Chế độ khẩn cấp khi quá nhiệt.** Một chế độ tùy chọn có thể buộc đóng ứng dụng tải nặng GPU để giảm tải. Chế độ này TẮT ở mỗi lần mở; việc buộc đóng có thể làm mất công việc chưa lưu.
 
 ## Tính năng chính
+
+- Bảng điều khiển **Turbo** hiển thị biểu đồ nhỏ bên cạnh các đồng hồ đo mức sử dụng VRAM, tải GPU và nhiệt độ. Mỗi quạt có biểu tượng riêng và số vòng quay mỗi phút (RPM).
 
 - Cột thời gian riêng theo giờ và phút, sắp xếp theo số và giữ bộ đếm khi làm mới.
 
@@ -39,7 +41,7 @@
 - Hai bảng NVIDIA với thiết lập độc lập; điều khiển GPU thứ hai là tính năng thử nghiệm.
 - Cảnh báo mất điều khiển và thử lại thủ công; khôi phục BẬT cho cài đặt mới, giữ lựa chọn TẮT đã lưu.
 
-Phiên bản **1.29.1** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+Phiên bản **2.0** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
 
 
 **RAM, CPU và giám sát nguồn thông minh/AI tùy chọn**
@@ -50,8 +52,19 @@ Phiên bản **1.29.1** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.29.1-Se
 
 Tương thích: cảm biến MSI MPG Ai1300TS đã được xác minh trên phần cứng; Ai1600TS và một số Corsair HXi/RMi, Thermaltake DPS G/iRGB PLUS có bộ đọc giao thức đủ điều kiện nhưng chưa kiểm chứng phần cứng.
 
-![VRAM GPU Desk — giao diện graphite](images/dashboard-graphite.png)
+## Điểm mới trong 2.0 — bảng điều khiển Turbo
 
+**Một hoặc hai card NVIDIA.** Bạn có thể so sánh số liệu hiện tại với xu hướng gần đây và điều chỉnh chế độ làm mát trong cùng một cửa sổ. Mỗi card có đồng hồ và cài đặt riêng. Các chỉ số chung của RAM, CPU và bộ nguồn nếu bật theo dõi chỉ xuất hiện một lần.
+
+**Dòng điện tại đầu nối bộ nguồn.** Với các bộ nguồn tương thích như MSI MPG Ai1300TS, bảng hiển thị giá trị dòng điện cao nhất trong số các chân cắm hoặc tổng dòng điện của đầu nối nếu không có dữ liệu từng chân. Ở mức **12 A**, biểu tượng ngọn lửa màu cam xuất hiện. Khi vượt **12 A**, cả ngọn lửa và chữ số đều chuyển sang màu đỏ. Dấu hiệu này không thay đổi giới hạn phần cứng hay cài đặt bảo vệ.
+
+_Ảnh chụp màn hình sử dụng số liệu mô phỏng._
+
+![Một card NVIDIA · Graphite](images/dashboard-graphite.png)
+
+[Một card NVIDIA · System](images/turbo-2.0-system.png)
+
+![Hai card NVIDIA · Graphite](images/turbo-2.0-dual.png)
 
 ## Mới trong 1.29.1 — thời gian chạy từ ngày tiến trình Windows thực tế
 
@@ -345,7 +358,7 @@ Nhiệt độ nhàn rỗi **không phải** giới hạn khi tải kéo dài. M�
 
 Dành cho NVIDIA GeForce **RTX 30 / 40 / 50**. Theo dõi và điều khiển phụ thuộc GPU và driver; chức năng không được hỗ trợ sẽ không khả dụng thay vì được mô phỏng.
 
-Windows 10/11 x64, .NET Framework 4.8 và driver NVIDIA phù hợp. Có sẵn Java runtime, không cần cài Java riêng. Người dùng Windows đang đăng nhập phải là quản trị viên với token desktop được lọc thông thường. Bộ cài yêu cầu UAC một lần, đặt thành phần điều khiển trong thư mục Program Files cố định được bảo vệ; không hỗ trợ thông tin quản trị viên khác. Hai tác vụ được bảo vệ, chỉ theo yêu cầu, dùng trình khởi chạy cố định và giao tiếp cục bộ có kiểu dữ liệu. Kênh đã cài được thiết kế để khởi động điều khiển không hỏi UAC lần nữa; nếu không xác thực được, điều khiển không khả dụng thay vì yêu cầu nâng quyền khác.
+Windows 10/11 x64, .NET Framework 4.8 và driver NVIDIA phù hợp. Có sẵn Java runtime, không cần cài Java riêng. Người dùng Windows đang đăng nhập phải là quản trị viên với token desktop được lọc thông thường. Bộ cài yêu cầu UAC một lần, đặt thành phần điều khiển trong thư mục Program Files cố định được bảo vệ; không hỗ trợ thông tin quản trị viên khác. Một tác vụ Windows được bảo vệ khởi động bộ điều khiển chung theo yêu cầu, với trình khởi chạy cố định và giao tiếp cục bộ có kiểu dữ liệu. Kênh đã cài được thiết kế để khởi động điều khiển không hỏi UAC lần nữa; nếu không xác thực được, điều khiển không khả dụng thay vì yêu cầu nâng quyền khác.
 
 Không có danh sách cho phép theo phiên bản driver hoặc hash DLL. NVML hệ thống phải vượt qua kiểm tra chữ ký Windows ngoại tuyến với bên ký NVIDIA Corporation đã xác minh, đường dẫn an toàn và API cần thiết. Cập nhật driver không cần thêm phiên bản/hash. Thiếu dữ liệu tin cậy cục bộ có thể làm kiểm tra thất bại; ứng dụng không tải chứng chỉ hoặc driver.
 

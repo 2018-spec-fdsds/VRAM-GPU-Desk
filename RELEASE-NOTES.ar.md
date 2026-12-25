@@ -1,3 +1,23 @@
+# VRAM GPU Desk 2.0
+
+## الجديد في 2.0 — لوحة Turbo
+
+تجمع لوحة **Turbo** بين عدّادات استخدام ذاكرة الفيديو وحمل المعالج الرسومي وحرارته ورسوم بيانية مصغّرة. لكل مروحة رمز مستقل وقراءة لسرعتها بالدورات في الدقيقة.
+
+**بطاقة NVIDIA واحدة أو بطاقتان.** يمكنك مقارنة القراءات الحالية بالقراءات الأخيرة وضبط التبريد في النافذة نفسها. لكل بطاقة عدّادات وإعدادات مستقلة. تظهر بيانات ذاكرة النظام والمعالج المركزي ومزوّد الطاقة عند تفعيل مراقبته مرة واحدة فقط.
+
+**تيار موصلات مزوّد الطاقة.** مع المزوّدات المدعومة مثل MSI MPG Ai1300TS، تعرض اللوحة أعلى تيار بين أطراف الموصل، أو التيار الكلي للموصل إذا لم تتوفر بيانات لكل طرف. عند **12 أمبير** تظهر شعلة برتقالية. وعند تجاوز **12 أمبير** تتحول الشعلة والأرقام إلى اللون الأحمر. لا تغيّر هذه الإشارة المرئية حدود العتاد أو إعدادات الحماية.
+
+_تستخدم لقطات الشاشة قراءات محاكاة._
+
+![بطاقة NVIDIA واحدة · Graphite](images/turbo-2.0-graphite.png)
+
+[بطاقة NVIDIA واحدة · System](images/turbo-2.0-system.png)
+
+![بطاقتا NVIDIA · Graphite](images/turbo-2.0-dual.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
+
 # VRAM GPU Desk 1.29.1
 
 ## الجديد في 1.29.1 — مدة التشغيل من تواريخ عمليات Windows الفعلية
@@ -32,7 +52,7 @@
 
 [System — 1.29](images/process-runtime-1.29-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Installer.zip)
 
 # VRAM GPU Desk 1.28
 

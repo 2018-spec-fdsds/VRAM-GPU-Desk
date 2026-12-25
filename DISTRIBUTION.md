@@ -1,15 +1,23 @@
 # Distribution
 
-Current version: **1.29.1**, Windows x64.
+Current version: **2.0**, Windows x64.
 
-- [EXE installer](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe)
-- [Installer ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+- [EXE installer](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe)
+- [Installer ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
 - [SHA-256 index](SHA256SUMS.txt)
 - [Release notes](RELEASE-NOTES.md)
 
-The ZIP contains the same EXE installer, checksum, instructions and license. Java is included. It is an installer bundle; copying the archive does not register the protected Windows control component.
+The ZIP contains the same EXE installer, checksum, instructions and license. Java is included. Run the installer and approve the Windows prompt to register the protected control component.
 
-## Windows runtime-date fix in1.29.1
+## Turbo dashboard in 2.0
+
+**Turbo** pairs VRAM, GPU load and temperature gauges with mini-graphs. Each fan has its own icon and RPM reading.
+
+**One or two NVIDIA GPUs.** Compare current readings with recent trends and adjust cooling in the same window. With two cards, each has its own gauges and settings. The computer’s RAM, CPU and optional power supply readings appear once.
+
+**PSU connector current.** On supported power supplies such as the MSI MPG Ai1300TS, the panel shows the highest current on any pin when available, otherwise the connector total. At **12 A** an orange flame appears. Above **12 A** both the flame and the reading turn red. These visual cues leave hardware limits and protection settings unchanged.
+
+## Windows runtime-date fix in 1.29.1
 
 The native Windows collector emits Microsoft JSON dates. The runtime parser now accepts this actual wire format as well as ISO, fixing dashes for processes with a verified creation time. The raw identity string used by process actions is unchanged.
 
@@ -128,4 +136,3 @@ Compare the downloaded file's SHA-256 with [SHA256SUMS.txt](SHA256SUMS.txt) or i
 ## License and contents
 
 The repository distributes the current compiled application binaries, documentation and synthetic demonstration screenshots. Application sources are not published. Use is governed by [PolyForm Noncommercial 1.0.0](LICENSE.md); commercial use requires separate permission. Preserve the terms and notices. Third-party components retain their own runtime license notices.
-

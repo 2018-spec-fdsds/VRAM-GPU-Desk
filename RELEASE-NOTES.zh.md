@@ -1,3 +1,23 @@
+# VRAM GPU Desk 2.0
+
+## 2.0 更新 — Turbo 仪表板
+
+**Turbo** 将显存占用率、GPU 负载和温度的仪表与迷你趋势图并排显示。每个风扇都有独立的图标和转速读数（RPM）。
+
+**支持一张或两张 NVIDIA 显卡。** 可以在同一窗口中查看当前读数和近期变化，并调整散热设置。每张显卡都有独立的仪表和设置。整机的内存、CPU 和可选的电源监测数据只显示一次。
+
+**电源接口电流。** 对于 MSI MPG Ai1300TS 等受支持的电源，面板显示各针脚电流中的最大值。没有单个针脚的数据时，显示该接口的总电流。电流为 **12 A** 时会出现橙色火焰图标，超过 **12 A** 时，火焰和数字都变为红色。这项视觉提示不会更改硬件限值或保护设置。
+
+_截图采用模拟数据。_
+
+![一张 NVIDIA 显卡 · Graphite](images/turbo-2.0-graphite.png)
+
+[一张 NVIDIA 显卡 · System](images/turbo-2.0-system.png)
+
+![两张 NVIDIA 显卡 · Graphite](images/turbo-2.0-dual.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
+
 # VRAM GPU Desk 1.29.1
 
 ## 1.29.1 更新 — 使用真实 Windows 进程日期计算运行时间
@@ -32,7 +52,7 @@
 
 [System — 1.29](images/process-runtime-1.29-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Installer.zip)
 
 # VRAM GPU Desk 1.28
 

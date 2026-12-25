@@ -1,3 +1,23 @@
+# VRAM GPU Desk 2.0
+
+## Nouveautés de la version 2.0 — tableau de bord Turbo
+
+Le tableau de bord **Turbo** associe des jauges de mémoire vidéo, de charge du GPU et de température à des mini-graphiques. Chaque ventilateur a son icône et sa vitesse en tr/min.
+
+**Une ou deux cartes NVIDIA.** Suivez les mesures et leur évolution tout en réglant le refroidissement dans la même fenêtre. Chaque carte dispose de ses propres jauges et réglages. Les données de la RAM, du processeur et du bloc d’alimentation, si son suivi est activé, ne s’affichent qu’une fois.
+
+**Intensité du courant aux connecteurs du bloc d’alimentation.** Avec un bloc compatible comme le MSI MPG Ai1300TS, le tableau affiche l’intensité la plus élevée parmi les broches ou, à défaut, l’intensité totale du connecteur. À **12 A**, une flamme orange apparaît. Au-delà de **12 A**, la flamme et les chiffres deviennent rouges. Ce repère visuel ne modifie ni les seuils matériels ni les réglages de protection.
+
+_Les captures d’écran présentent des mesures simulées._
+
+![Une carte NVIDIA · Graphite](images/turbo-2.0-graphite.png)
+
+[Une carte NVIDIA · System](images/turbo-2.0-system.png)
+
+![Deux cartes NVIDIA · Graphite](images/turbo-2.0-dual.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-2.0-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-2.0-Installer.zip)
+
 # VRAM GPU Desk 1.29.1
 
 ## Nouveautés de 1.29.1 — durée avec les dates réelles des processus Windows
@@ -32,7 +52,7 @@ Démonstration synthétique : colonne de durée et carte d’alimentation activ�
 
 [System — 1.29](images/process-runtime-1.29-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.29/VRAM-GPU-Desk-1.29-Installer.zip)
 
 # VRAM GPU Desk 1.28
 
