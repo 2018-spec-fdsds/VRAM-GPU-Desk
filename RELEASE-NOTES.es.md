@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.29.1
+
+## Novedades de 1.29.1 — duración con fechas reales de procesos Windows
+
+**Corregidos los tiempos de procesos reales.** El analizador acepta ahora el formato de fecha Microsoft/.NET devuelto por el asistente de Windows, además de marcas ISO. Antes, una fecha de creación válida de Windows podía aparecer como **—** en la columna de tiempo.
+
+Se mantienen las reglas: los procesos ya activos al iniciar VRAM se cuentan desde ese inicio; los posteriores, desde su creación. Siguen las horas y minutos, la ordenación numérica y las actualizaciones sin reinicio del contador. Se conservan el formato nativo de identidad y las acciones sobre procesos.
+
+Demostración sintética de la columna corregida, con potencia de la fuente y corrientes de los conectores activadas.
+
+**Comparar instancias de una misma aplicación.** Para las iniciadas durante la sesión actual de VRAM, una duración mayor ayuda a identificar cuál empezó antes. Si ambas ya estaban activas antes de abrir VRAM, los tiempos mostrados son iguales y no permiten conocer su orden real de inicio.
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+
 # VRAM GPU Desk 1.29
 
 ## Novedades de 1.29 — tiempo de ejecución en la lista de procesos GPU
@@ -32,7 +50,7 @@ Las imágenes muestran la interfaz actual con valores sintéticos. El número re
 
 [System — 1.28](images/control-processes-1.28-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.28/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.28/VRAM-GPU-Desk-1.28-Installer.zip)
 
 # VRAM GPU Desk 1.27
 

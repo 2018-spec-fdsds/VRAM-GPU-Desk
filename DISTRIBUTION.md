@@ -1,13 +1,21 @@
 # Distribution
 
-Current version: **1.29**, Windows x64.
+Current version: **1.29.1**, Windows x64.
 
-- [EXE installer](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe)
-- [Installer ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+- [EXE installer](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe)
+- [Installer ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
 - [SHA-256 index](SHA256SUMS.txt)
 - [Release notes](RELEASE-NOTES.md)
 
 The ZIP contains the same EXE installer, checksum, instructions and license. Java is included. It is an installer bundle; copying the archive does not register the protected Windows control component.
+
+## Windows runtime-date fix in1.29.1
+
+The native Windows collector emits Microsoft JSON dates. The runtime parser now accepts this actual wire format as well as ISO, fixing dashes for processes with a verified creation time. The raw identity string used by process actions is unchanged.
+
+Timing helps compare instances of the same application during the current VRAM session. Longer duration indicates an earlier start within that session. If both instances predate VRAM, both counters start with VRAM and cannot reveal the original launch order.
+
+Validation includes the real .NET serializer through production JSON parsing, the table and UTF-8 CSV, plus read-only checks against live Windows process telemetry using the installed build.
 
 ## Process runtime in 1.29
 

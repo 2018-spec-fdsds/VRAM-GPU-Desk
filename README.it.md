@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29
+# VRAM GPU Desk 1.29.1
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -39,7 +39,7 @@
 - Due pannelli NVIDIA con impostazioni indipendenti; il controllo della seconda GPU è sperimentale.
 - Avviso di perdita del controllo e nuovo tentativo manuale; ripristino ATTIVO per le nuove impostazioni, disattivazione salvata rispettata.
 
-Versione **1.29** · [Installer Windows](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+Versione **1.29.1** · [Installer Windows](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP di installazione](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
 
 
 **RAM, CPU e monitoraggio opzionale di alimentatori intelligenti/AI**
@@ -51,6 +51,20 @@ Versione **1.29** · [Installer Windows](downloads/VRAM-GPU-Desk-1.29-Setup-x64.
 Compatibilità: sensori MSI MPG Ai1300TS verificati su hardware reale; lettori qualificati per Ai1600TS e alcuni Corsair HXi/RMi e Thermaltake DPS G/iRGB PLUS, con verifica fisica ancora da effettuare.
 
 ![VRAM GPU Desk — tema grafite](images/dashboard-graphite.png)
+
+## Novità in 1.29.1 — durata con date reali dei processi Windows
+
+**Corretti i tempi dei processi reali.** Il parser accetta ora il formato data Microsoft/.NET restituito dall’helper Windows, oltre ai timestamp ISO. Prima, una data di creazione Windows valida poteva apparire come **—** nella colonna del tempo.
+
+Le regole restano uguali: i processi già attivi all’avvio di VRAM sono conteggiati da tale avvio; quelli successivi dalla propria creazione. Restano ore e minuti, ordinamento numerico e aggiornamenti senza azzeramento. Formato nativo dell’identità e azioni sui processi sono preservati.
+
+Dimostrazione sintetica della colonna corretta, con potenza dell’alimentatore e correnti dei connettori attive.
+
+**Confrontare istanze della stessa applicazione.** Per quelle avviate nella sessione VRAM corrente, una durata maggiore aiuta a individuare l’istanza avviata prima. Se entrambe erano già attive prima di VRAM, i tempi visualizzati sono uguali e non indicano il reale ordine di avvio.
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
 
 ## Novità in 1.29 — tempo di esecuzione nell’elenco dei processi GPU
 

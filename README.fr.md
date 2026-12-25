@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29
+# VRAM GPU Desk 1.29.1
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -39,7 +39,7 @@
 - Deux panneaux NVIDIA avec des réglages indépendants ; le contrôle du second GPU est expérimental.
 - Avertissement de perte de contrôle et nouvelle tentative manuelle ; récupération ACTIVÉE pour les nouveaux réglages, arrêt enregistré respecté.
 
-Version **1.29** · [Installation Windows](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+Version **1.29.1** · [Installation Windows](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP d’installation](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
 
 
 **RAM, CPU et surveillance facultative des alimentations intelligentes/AI**
@@ -51,6 +51,20 @@ Version **1.29** · [Installation Windows](downloads/VRAM-GPU-Desk-1.29-Setup-x6
 Compatibilité : capteurs MSI MPG Ai1300TS vérifiés sur matériel réel ; lecteurs qualifiés pour Ai1600TS et certains Corsair HXi/RMi et Thermaltake DPS G/iRGB PLUS, dont la validation matérielle reste à faire.
 
 ![VRAM GPU Desk — thème graphite](images/dashboard-graphite.png)
+
+## Nouveautés de 1.29.1 — durée avec les dates réelles des processus Windows
+
+**Durées des processus réels corrigées.** Le parseur accepte désormais le format de date Microsoft/.NET renvoyé par l’assistant Windows, ainsi que les horodatages ISO. Auparavant, une date de création Windows valide pouvait apparaître sous la forme **—** dans la colonne de durée.
+
+Les règles restent identiques : les processus déjà actifs au démarrage de VRAM sont comptés depuis ce démarrage ; les suivants, depuis leur création. Heures et minutes, tri numérique et actualisation sans remise à zéro sont conservés. Le format natif d’identité et les actions sur les processus sont préservés.
+
+Démonstration synthétique de la colonne corrigée, avec puissance de l’alimentation et courants des connecteurs activés.
+
+**Comparer les instances d’une même application.** Pour celles lancées pendant la session VRAM actuelle, une durée plus longue aide à repérer celle démarrée en premier. Si les deux étaient déjà actives avant VRAM, leurs durées affichées sont identiques et ne révèlent pas leur véritable ordre de lancement.
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
 
 ## Nouveautés de 1.29 — durée dans la liste des processus GPU
 

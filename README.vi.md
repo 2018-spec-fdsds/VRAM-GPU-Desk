@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29
+# VRAM GPU Desk 1.29.1
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -39,7 +39,7 @@
 - Hai bảng NVIDIA với thiết lập độc lập; điều khiển GPU thứ hai là tính năng thử nghiệm.
 - Cảnh báo mất điều khiển và thử lại thủ công; khôi phục BẬT cho cài đặt mới, giữ lựa chọn TẮT đã lưu.
 
-Phiên bản **1.29** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+Phiên bản **1.29.1** · [Bộ cài Windows](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP bộ cài](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
 
 
 **RAM, CPU và giám sát nguồn thông minh/AI tùy chọn**
@@ -52,6 +52,20 @@ Tương thích: cảm biến MSI MPG Ai1300TS đã được xác minh trên ph�
 
 ![VRAM GPU Desk — giao diện graphite](images/dashboard-graphite.png)
 
+
+## Mới trong 1.29.1 — thời gian chạy từ ngày tiến trình Windows thực tế
+
+**Sửa thời gian của tiến trình thực tế.** Bộ phân tích nay chấp nhận định dạng ngày Microsoft/.NET do trình hỗ trợ Windows trả về, cùng dấu thời gian ISO. Trước đây, thời điểm tạo Windows hợp lệ có thể xuất hiện thành **—** trong cột thời gian.
+
+Quy tắc đếm được giữ nguyên: tiến trình đã chạy khi mở VRAM được tính từ lúc mở VRAM; tiến trình sau đó được tính từ lúc tạo. Vẫn hiển thị giờ và phút, sắp xếp theo số và làm mới không đặt lại bộ đếm. Định dạng nhận dạng tiến trình gốc và các thao tác tiến trình được giữ nguyên.
+
+Ví dụ tổng hợp về cột thời gian đã sửa, với công suất PSU và dòng điện các đầu nối được bật.
+
+**So sánh các phiên bản chạy của cùng một ứng dụng.** Với các phiên được mở trong phiên VRAM hiện tại, thời gian chạy dài hơn giúp nhận biết phiên bắt đầu sớm hơn. Nếu cả hai đã chạy trước khi mở VRAM, thời gian hiển thị bằng nhau và không cho biết thứ tự khởi động thực tế.
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
 
 ## Mới trong 1.29 — thời gian chạy trong danh sách tiến trình GPU
 

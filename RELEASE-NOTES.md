@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.29.1
+
+## New in 1.29.1 — runtime values from real Windows process dates
+
+**Fixed runtime values on real processes.** The runtime parser now accepts the Microsoft/.NET date format returned by the Windows helper, as well as ISO timestamps. Previously, a valid Windows creation time could appear as **—** in the runtime column.
+
+Counting rules are unchanged: processes already running at VRAM startup are counted from that startup; later processes from their creation time. Values remain in hours and minutes, with numeric sorting and stable refreshes. The native process-identity format and process actions are preserved.
+
+Synthetic demonstration of the corrected runtime column, with PSU power and connector currents enabled.
+
+**Compare instances of the same application.** For instances started during the current VRAM session, a longer runtime helps identify the one started earlier. If both were already running before VRAM started, their displayed times are the same and cannot reveal their actual startup order.
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+
 # VRAM GPU Desk 1.29
 
 ## New in 1.29 — application runtime in the GPU process list
@@ -32,7 +50,7 @@ Current interface in Graphite and System themes, using synthetic demonstration r
 
 [System — 1.28](images/control-processes-1.28-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.28/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.28/VRAM-GPU-Desk-1.28-Installer.zip)
 
 # VRAM GPU Desk 1.27
 

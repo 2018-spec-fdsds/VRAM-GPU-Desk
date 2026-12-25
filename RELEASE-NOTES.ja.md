@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.29.1
+
+## 1.29.1 の更新 — 実際の Windows プロセス日時による稼働時間
+
+**実際のプロセスの稼働時間を修正。** パーサーが Windows ヘルパーの返す Microsoft/.NET 日時形式と ISO タイムスタンプに対応しました。以前は有効な Windows 作成日時でも、稼働時間列に **—** と表示される場合がありました。
+
+計測ルールは維持されます。VRAM 起動前から動作するプロセスは VRAM 起動時から、その後のプロセスは自身の作成時刻から計測します。時間・分の表示、数値順の並べ替え、更新時の計測維持に加え、ネイティブのプロセス識別形式とプロセス操作も維持されます。
+
+修正した稼働時間列の合成デモです。電源の電力とコネクター電流も表示しています。
+
+**同じアプリの複数インスタンスを比較。** 今回の VRAM セッション中に起動したインスタンスでは、稼働時間が長い方から先に起動したものを判断できます。両方とも VRAM 起動前から動作していた場合、表示時間は同じになり、実際の起動順序は判別できません。
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+
 # VRAM GPU Desk 1.29
 
 ## 1.29 の新機能 — GPU プロセス一覧の稼働時間
@@ -32,7 +50,7 @@ Graphite と System テーマの現在のインターフェース。表示値は
 
 [System — 1.28](images/control-processes-1.28-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.28/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.28/VRAM-GPU-Desk-1.28-Installer.zip)
 
 # VRAM GPU Desk 1.27
 

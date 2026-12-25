@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29
+# VRAM GPU Desk 1.29.1
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -39,7 +39,7 @@
 - 독립 설정을 갖춘 NVIDIA 패널 두 개; 두 번째 GPU 제어는 실험 기능입니다.
 - 제어 손실 경고와 수동 재시도; 새 설정은 복구가 켜지며 명시적으로 저장한 끄기는 유지됩니다.
 
-[Windows 설치 프로그램 다운로드](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [설치 프로그램 ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows 설치 프로그램 다운로드](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [설치 프로그램 ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
 
 
 **RAM, CPU 및 선택적 스마트/AI 전원 모니터링**
@@ -52,6 +52,20 @@
 
 ![VRAM GPU Desk — 그래파이트 테마](images/dashboard-graphite.png)
 
+
+## 1.29.1 업데이트 — 실제 Windows 프로세스 날짜로 실행 시간 표시
+
+**실제 프로세스의 실행 시간 수정.** 파서가 이제 Windows 도우미에서 반환하는 Microsoft/.NET 날짜 형식과 ISO 타임스탬프를 모두 지원합니다. 이전에는 유효한 Windows 생성 시간이 실행 시간 열에서 **—**로 표시될 수 있었습니다.
+
+계산 규칙은 유지됩니다. VRAM 시작 전에 실행 중인 프로세스는 VRAM 시작부터, 이후 프로세스는 자신의 생성 시점부터 계산합니다. 시간·분 표시, 숫자 정렬, 새로 고침 시 카운터 유지가 보존됩니다. 네이티브 프로세스 식별 형식과 프로세스 동작도 유지됩니다.
+
+수정된 실행 시간 열의 합성 데모이며 PSU 전력과 커넥터 전류 표시가 활성화되어 있습니다.
+
+**같은 앱의 여러 인스턴스 비교.** 현재 VRAM 세션 중 시작한 인스턴스는 실행 시간이 더 긴 쪽이 먼저 시작했음을 파악하는 데 도움이 됩니다. 둘 다 VRAM 시작 전에 실행 중이었다면 표시 시간이 같으므로 실제 시작 순서를 알 수 없습니다.
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
 
 ## 1.29의 새 기능 — GPU 프로세스 목록의 실행 시간
 

@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.29.1
+
+## 1.29.1 更新 — 使用真实 Windows 进程日期计算运行时间
+
+**修复真实进程的运行时间。** 时间解析器现支持 Windows 辅助程序返回的 Microsoft/.NET 日期格式以及 ISO 时间戳。此前，有效的 Windows 创建时间可能在运行时间列中显示为 **—**。
+
+计时规则保持不变：VRAM 启动前已运行的进程从 VRAM 启动时计时，之后启动的进程从自身创建时计时。保留小时和分钟显示、数值排序及刷新时不重置计时。原生进程身份格式和进程操作保持不变。
+
+修正后运行时间列的合成演示，已启用电源功率和接口电流显示。
+
+**比较同一应用的多个实例。** 对于在当前 VRAM 会话中启动的实例，较长的运行时间有助于识别哪个启动得更早。如果两者在 VRAM 启动前就已运行，显示时间相同，无法据此确定其实际启动顺序。
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+
 # VRAM GPU Desk 1.29
 
 ## 1.29 新功能 — GPU 进程列表中的运行时间
@@ -32,7 +50,7 @@
 
 [System — 1.28](images/control-processes-1.28-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.28/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.28/VRAM-GPU-Desk-1.28-Installer.zip)
 
 # VRAM GPU Desk 1.27
 

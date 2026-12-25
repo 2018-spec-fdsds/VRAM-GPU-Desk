@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29
+# VRAM GPU Desk 1.29.1
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -39,7 +39,7 @@
 - 独立設定を持つ2つの NVIDIA パネル。2基目の GPU 制御は実験的機能です。
 - 制御喪失の警告と手動再試行。新しい設定では復旧が有効になり、明示的に保存した無効設定は維持されます。
 
-[Windows インストーラー](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [インストーラー ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+[Windows インストーラー](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [インストーラー ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
 
 
 **RAM、CPU、任意のスマート/AI電源監視**
@@ -52,6 +52,20 @@
 
 ![VRAM GPU Desk — グラファイトテーマ](images/dashboard-graphite.png)
 
+
+## 1.29.1 の更新 — 実際の Windows プロセス日時による稼働時間
+
+**実際のプロセスの稼働時間を修正。** パーサーが Windows ヘルパーの返す Microsoft/.NET 日時形式と ISO タイムスタンプに対応しました。以前は有効な Windows 作成日時でも、稼働時間列に **—** と表示される場合がありました。
+
+計測ルールは維持されます。VRAM 起動前から動作するプロセスは VRAM 起動時から、その後のプロセスは自身の作成時刻から計測します。時間・分の表示、数値順の並べ替え、更新時の計測維持に加え、ネイティブのプロセス識別形式とプロセス操作も維持されます。
+
+修正した稼働時間列の合成デモです。電源の電力とコネクター電流も表示しています。
+
+**同じアプリの複数インスタンスを比較。** 今回の VRAM セッション中に起動したインスタンスでは、稼働時間が長い方から先に起動したものを判断できます。両方とも VRAM 起動前から動作していた場合、表示時間は同じになり、実際の起動順序は判別できません。
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
 
 ## 1.29 の新機能 — GPU プロセス一覧の稼働時間
 

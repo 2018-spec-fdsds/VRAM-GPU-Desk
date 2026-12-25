@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29
+# VRAM GPU Desk 1.29.1
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -39,7 +39,7 @@
 - Two NVIDIA GPU panels with independent settings; second GPU control is experimental.
 - Control-loss warning and manual retry; forced recovery is ON for new settings, with saved OFF choices preserved.
 
-Version **1.29** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+Version **1.29.1** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [Installer ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
 
 
 **RAM, CPU and optional smart/AI PSU monitoring**
@@ -51,6 +51,20 @@ Version **1.29** · [Download Windows installer](downloads/VRAM-GPU-Desk-1.29-Se
 Compatibility: MSI MPG Ai1300TS sensor reads verified on hardware; Ai1600TS, selected Corsair HXi/RMi and Thermaltake DPS G/iRGB PLUS have qualified readers, with physical validation still pending for those models.
 
 ![VRAM GPU Desk — graphite theme](images/dashboard-graphite.png)
+
+## New in 1.29.1 — runtime values from real Windows process dates
+
+**Fixed runtime values on real processes.** The runtime parser now accepts the Microsoft/.NET date format returned by the Windows helper, as well as ISO timestamps. Previously, a valid Windows creation time could appear as **—** in the runtime column.
+
+Counting rules are unchanged: processes already running at VRAM startup are counted from that startup; later processes from their creation time. Values remain in hours and minutes, with numeric sorting and stable refreshes. The native process-identity format and process actions are preserved.
+
+Synthetic demonstration of the corrected runtime column, with PSU power and connector currents enabled.
+
+**Compare instances of the same application.** For instances started during the current VRAM session, a longer runtime helps identify the one started earlier. If both were already running before VRAM started, their displayed times are the same and cannot reveal their actual startup order.
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
 
 ## New in 1.29 — application runtime in the GPU process list
 

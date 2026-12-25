@@ -1,3 +1,21 @@
+# VRAM GPU Desk 1.29.1
+
+## 1.29.1 업데이트 — 실제 Windows 프로세스 날짜로 실행 시간 표시
+
+**실제 프로세스의 실행 시간 수정.** 파서가 이제 Windows 도우미에서 반환하는 Microsoft/.NET 날짜 형식과 ISO 타임스탬프를 모두 지원합니다. 이전에는 유효한 Windows 생성 시간이 실행 시간 열에서 **—**로 표시될 수 있었습니다.
+
+계산 규칙은 유지됩니다. VRAM 시작 전에 실행 중인 프로세스는 VRAM 시작부터, 이후 프로세스는 자신의 생성 시점부터 계산합니다. 시간·분 표시, 숫자 정렬, 새로 고침 시 카운터 유지가 보존됩니다. 네이티브 프로세스 식별 형식과 프로세스 동작도 유지됩니다.
+
+수정된 실행 시간 열의 합성 데모이며 PSU 전력과 커넥터 전류 표시가 활성화되어 있습니다.
+
+**같은 앱의 여러 인스턴스 비교.** 현재 VRAM 세션 중 시작한 인스턴스는 실행 시간이 더 긴 쪽이 먼저 시작했음을 파악하는 데 도움이 됩니다. 둘 다 VRAM 시작 전에 실행 중이었다면 표시 시간이 같으므로 실제 시작 순서를 알 수 없습니다.
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
+
+[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
+
 # VRAM GPU Desk 1.29
 
 ## 1.29의 새 기능 — GPU 프로세스 목록의 실행 시간
@@ -32,7 +50,7 @@ Graphite 및 System 테마의 현재 인터페이스이며 표시 값은 합성 
 
 [System — 1.28](images/control-processes-1.28-system.png)
 
-[Windows x64 EXE](downloads/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](downloads/VRAM-GPU-Desk-1.28-Installer.zip)
+[Windows x64 EXE](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.28/VRAM-GPU-Desk-1.28-Setup-x64.exe) · [ZIP](https://github.com/2018-spec-fdsds/VRAM-GPU-Desk/releases/download/v1.28/VRAM-GPU-Desk-1.28-Installer.zip)
 
 # VRAM GPU Desk 1.27
 

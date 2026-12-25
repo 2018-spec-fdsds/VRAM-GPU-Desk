@@ -1,4 +1,4 @@
-# VRAM GPU Desk 1.29
+# VRAM GPU Desk 1.29.1
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md)
 
@@ -39,7 +39,7 @@
 - Zwei NVIDIA-Bereiche mit unabhängigen Einstellungen; die Steuerung der zweiten GPU ist experimentell.
 - Warnung bei Steuerungsverlust und manuelle Wiederholung; Wiederherstellung ist für neue Einstellungen EIN, gespeichertes AUS bleibt erhalten.
 
-Version **1.29** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.29-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.29-Installer.zip)
+Version **1.29.1** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.29.1-Setup-x64.exe) · [Installations-ZIP](downloads/VRAM-GPU-Desk-1.29.1-Installer.zip)
 
 
 **RAM, CPU und optionale Überwachung intelligenter/AI-Netzteile**
@@ -51,6 +51,20 @@ Version **1.29** · [Windows-Installer](downloads/VRAM-GPU-Desk-1.29-Setup-x64.e
 Kompatibilität: Sensorabfragen mit MSI MPG Ai1300TS an Hardware geprüft; für Ai1600TS, ausgewählte Corsair HXi/RMi und Thermaltake DPS G/iRGB PLUS sind Protokollleser implementiert, deren Hardwareprüfung noch aussteht.
 
 ![VRAM GPU Desk — Graphitdesign](images/dashboard-graphite.png)
+
+## Neu in 1.29.1 — Laufzeit aus echten Windows-Prozessdaten
+
+**Laufzeitwerte realer Prozesse korrigiert.** Der Parser akzeptiert jetzt das vom Windows-Helfer gelieferte Microsoft/.NET-Datumsformat sowie ISO-Zeitstempel. Zuvor konnte eine gültige Windows-Erstellungszeit in der Laufzeitspalte als **—** erscheinen.
+
+Die Zählregeln bleiben erhalten: bereits beim VRAM-Start laufende Prozesse werden ab diesem Start gezählt, spätere Prozesse ab ihrer Erstellung. Stunden und Minuten, numerische Sortierung und stabile Aktualisierungen bleiben erhalten. Natives Prozessidentitätsformat und Prozessaktionen bleiben bestehen.
+
+Synthetische Demonstration der korrigierten Laufzeitspalte mit aktivierter Netzteilleistung und Anschlussströmen.
+
+**Instanzen derselben Anwendung vergleichen.** Bei Instanzen, die während der aktuellen VRAM-Sitzung gestartet wurden, hilft eine längere Laufzeit, die früher gestartete zu erkennen. Liefen beide bereits vor dem VRAM-Start, sind ihre angezeigten Zeiten gleich und zeigen die tatsächliche Startreihenfolge nicht.
+
+![Graphite — 1.29.1](images/process-runtime-1.29.1-graphite.png)
+
+[System — 1.29.1](images/process-runtime-1.29.1-system.png)
 
 ## Neu in 1.29 — Laufzeit in der GPU-Prozessliste
 
